@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#d97742">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Takeout Reviews">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon.svg">
+  <title>Animal Restaurant - Takeout Photo Review Checklist</title>
+  <style>
+    :root {
+      --bg: #faf6f0;
+      --card: #ffffff;
+      --primary: #d97742;
+      --primary-dark: #b85d2c;
+      --text: #3a2e25;
+      --muted: #7a6a5d;
+      --border: #e6dcd2;
+      --stripe: #fcf9f5;
+      --highlight: #fff3e6;
+      --checked-bg: #f4f1ed;
+      --checked-text: #9c8e82;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(58, 46, 37, 0.08);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+    header {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 1.5rem 1.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    header h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+    }
+    header p {
+      font-size: 0.9rem;
+      opacity: 0.92;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+    .progress-badge {
+      background: rgba(255, 255, 255, 0.2);
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    #installBtn {
+      display: none;
+      background: #ffffff;
+      color: var(--primary-dark);
+      border: none;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+      transition: background-color 0.15s;
+    }
+    #installBtn:hover {
+      background: #fff3e6;
+    }
+    .controls {
+      padding: 1.15rem 1.75rem;
+      background: var(--stripe);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .search-wrapper {
+      position: relative;
+      flex: 1 1 240px;
+    }
+    #searchInput {
+      width: 100%;
+      padding: 0.6rem 2.25rem 0.6rem 0.9rem;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #ffffff;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    #searchInput:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(217, 119, 66, 0.18);
+    }
+    #clearBtn {
+      position: absolute;
+      right: 0.6rem;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 1.1rem;
+      cursor: pointer;
+      display: none;
+      padding: 0.2rem 0.4rem;
+    }
+    #clearBtn:hover {
+      color: var(--text);
+    }
+    .filter-group {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    select {
+      padding: 0.6rem 0.75rem;
+      font-size: 0.9rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #ffffff;
+      color: var(--text);
+      cursor: pointer;
+      outline: none;
+    }
+    select:focus {
+      border-color: var(--primary);
+    }
+    .count {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .table-wrap {
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+    th {
+      background: #f5ede3;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.8rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+    th.check-col, td.check-col {
+      width: 56px;
+      text-align: center;
+      padding-left: 1.25rem;
+      padding-right: 0.5rem;
+    }
+    td {
+      padding: 0.65rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+      vertical-align: middle;
+      transition: background-color 0.15s, color 0.15s;
+    }
+    tbody tr:nth-child(even) {
+      background-color: var(--stripe);
+    }
+    tbody tr:hover {
+      background-color: var(--highlight);
+    }
+    tbody tr.completed {
+      background-color: var(--checked-bg);
+      color: var(--checked-text);
+    }
+    tbody tr.completed .cust-cell,
+    tbody tr.completed .item-cell a {
+      text-decoration: line-through;
+      color: var(--checked-text);
+    }
+    tbody tr.completed .item-icon img {
+      opacity: 0.5;
+      filter: grayscale(40%);
+    }
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+    input[type="checkbox"].item-check {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--primary);
+      cursor: pointer;
+      vertical-align: middle;
+    }
+    .item-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .item-icon {
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #fdf9f3;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .item-icon img {
+      width: 30px;
+      height: 30px;
+      object-fit: contain;
+      display: none;
+    }
+    .item-icon img.loaded {
+      display: block;
+    }
+    .item-cell a {
+      color: var(--primary-dark);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .item-cell a:hover {
+      text-decoration: underline;
+    }
+    .no-results {
+      display: none;
+      padding: 2.5rem 1.75rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Takeout Photo Review Checklist</h1>
+        <p>Track unlocked photo reviews by customer and required item</p>
+      </div>
+      <div class="header-actions">
+        <button id="installBtn" type="button">Install App</button>
+        <div class="progress-badge" id="progressBadge">0 / 54 Collected</div>
+      </div>
+    </header>
+    <div class="controls">
+      <div class="search-wrapper">
+        <input type="text" id="searchInput" placeholder="Filter by customer or item..." autocomplete="off">
+        <button id="clearBtn" title="Clear search" aria-label="Clear search">&times;</button>
+      </div>
+      <div class="filter-group">
+        <select id="statusFilter" aria-label="Filter by status">
+          <option value="all">All Entries</option>
+          <option value="unchecked">Needed Only</option>
+          <option value="checked">Collected Only</option>
+        </select>
+        <div class="count" id="resultCount">Showing 54 of 54</div>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table id="reviewTable">
+        <thead>
+          <tr>
+            <th class="check-col">Have</th>
+            <th>Customer</th>
+            <th>Required Item</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr data-id="entry-0"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-0" aria-label="Mark Abi - Childhood Ice Cream as obtained"></td><td class="cust-cell">Abi</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Childhood_Ice_Cream" data-files="File:Childhood_Ice_Cream.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Childhood_Ice_Cream" target="_blank" rel="noopener noreferrer">Childhood Ice Cream</a></div></td></tr>
+        <tr data-id="entry-1"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-1" aria-label="Mark Badger - Fresh Milk as obtained"></td><td class="cust-cell">Badger</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Fresh_Milk" data-files="File:Fresh_Milk.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Fresh_Milk" target="_blank" rel="noopener noreferrer">Fresh Milk</a></div></td></tr>
+        <tr data-id="entry-2"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-2" aria-label="Mark Bean - Blueberry Jelly Drink as obtained"></td><td class="cust-cell">Bean</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Blueberry_Jelly_Drink" data-files="File:Blueberry_Jelly_Drink.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Blueberry_Jelly_Drink" target="_blank" rel="noopener noreferrer">Blueberry Jelly Drink</a></div></td></tr>
+        <tr data-id="entry-3"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-3" aria-label="Mark Beancurd - Strawberries as obtained"></td><td class="cust-cell">Beancurd</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Strawberries" data-files="File:Strawberries.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Strawberries" target="_blank" rel="noopener noreferrer">Strawberries</a></div></td></tr>
+        <tr data-id="entry-4"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-4" aria-label="Mark Berry Hedgehog - Red Apple as obtained"></td><td class="cust-cell">Berry Hedgehog</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Red_Apple" data-files="File:Red_Apple.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Red_Apple" target="_blank" rel="noopener noreferrer">Red Apple</a></div></td></tr>
+        <tr data-id="entry-5"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-5" aria-label="Mark Boston Terrier - Cola as obtained"></td><td class="cust-cell">Boston Terrier</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img src="https://static.wikia.nocookie.net/animalrestaurant/images/d/df/Cola.png/revision/latest?cb=20200110110837" referrerpolicy="no-referrer" class="loaded" alt="" loading="lazy" onerror="this.remove();"></span><a href="https://animalrestaurant.fandom.com/wiki/Cola" target="_blank" rel="noopener noreferrer">Cola</a></div></td></tr>
+        <tr data-id="entry-6"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-6" aria-label="Mark Brown Horse - Spicy Strips as obtained"></td><td class="cust-cell">Brown Horse</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Spicy_Strips" data-files="File:Spicy_Strips.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Spicy_Strips" target="_blank" rel="noopener noreferrer">Spicy Strips</a></div></td></tr>
+        <tr data-id="entry-7"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-7" aria-label="Mark Brown Wolf - Banana as obtained"></td><td class="cust-cell">Brown Wolf</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Banana" data-files="File:Banana.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Banana" target="_blank" rel="noopener noreferrer">Banana</a></div></td></tr>
+        <tr data-id="entry-8"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-8" aria-label="Mark Corgi - Fresh Milk as obtained"></td><td class="cust-cell">Corgi</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Fresh_Milk" data-files="File:Fresh_Milk.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Fresh_Milk" target="_blank" rel="noopener noreferrer">Fresh Milk</a></div></td></tr>
+        <tr data-id="entry-9"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-9" aria-label="Mark Dorkie - Pomelo as obtained"></td><td class="cust-cell">Dorkie</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Pomelo" data-files="File:Pomelo.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Pomelo" target="_blank" rel="noopener noreferrer">Pomelo</a></div></td></tr>
+        <tr data-id="entry-10"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-10" aria-label="Mark Field Dog - Frozen Sweet Dumplings as obtained"></td><td class="cust-cell">Field Dog</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Frozen_Sweet_Dumplings" data-files="File:Frozen_Sweet_Dumplings.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Frozen_Sweet_Dumplings" target="_blank" rel="noopener noreferrer">Frozen Sweet Dumplings</a></div></td></tr>
+        <tr data-id="entry-11"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-11" aria-label="Mark Field Dog - Green Apple as obtained"></td><td class="cust-cell">Field Dog</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Green_Apple" data-files="File:Green_Apple.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Green_Apple" target="_blank" rel="noopener noreferrer">Green Apple</a></div></td></tr>
+        <tr data-id="entry-12"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-12" aria-label="Mark French Bulldog - Banana Milk as obtained"></td><td class="cust-cell">French Bulldog</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Banana_Milk" data-files="File:Banana_Milk.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Banana_Milk" target="_blank" rel="noopener noreferrer">Banana Milk</a></div></td></tr>
+        <tr data-id="entry-13"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-13" aria-label="Mark Ghoul - Teddy Biscuit as obtained"></td><td class="cust-cell">Ghoul</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Teddy_Biscuit" data-files="File:Teddy_biscuit.png,File:Teddy_Biscuit.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Teddy_Biscuit" target="_blank" rel="noopener noreferrer">Teddy Biscuit</a></div></td></tr>
+        <tr data-id="entry-14"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-14" aria-label="Mark Glamourous Lady - Self-heating Hot Pot as obtained"></td><td class="cust-cell">Glamourous Lady</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Self-heating_Hot_Pot" data-files="File:Self-heating_Hot_Pot.png,File:Self-Heating_Hot_Pot.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Self-heating_Hot_Pot" target="_blank" rel="noopener noreferrer">Self-heating Hot Pot</a></div></td></tr>
+        <tr data-id="entry-15"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-15" aria-label="Mark Gnome - Fresh Milk as obtained"></td><td class="cust-cell">Gnome</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Fresh_Milk" data-files="File:Fresh_Milk.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Fresh_Milk" target="_blank" rel="noopener noreferrer">Fresh Milk</a></div></td></tr>
+        <tr data-id="entry-16"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-16" aria-label="Mark Granny Wolf - Corn Ice Cream as obtained"></td><td class="cust-cell">Granny Wolf</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Corn_Ice_Cream" data-files="File:Corn_Ice_Cream.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Corn_Ice_Cream" target="_blank" rel="noopener noreferrer">Corn Ice Cream</a></div></td></tr>
+        <tr data-id="entry-17"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-17" aria-label="Mark Hamster - Chocolate Biscuit Sticks as obtained"></td><td class="cust-cell">Hamster</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Chocolate_Biscuit_Sticks" data-files="File:Chocolate_Biscuit_Sticks.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Chocolate_Biscuit_Sticks" target="_blank" rel="noopener noreferrer">Chocolate Biscuit Sticks</a></div></td></tr>
+        <tr data-id="entry-18"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-18" aria-label="Mark Husky - Corn Ice Cream as obtained"></td><td class="cust-cell">Husky</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Corn_Ice_Cream" data-files="File:Corn_Ice_Cream.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Corn_Ice_Cream" target="_blank" rel="noopener noreferrer">Corn Ice Cream</a></div></td></tr>
+        <tr data-id="entry-19"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-19" aria-label="Mark Indoor Toad - Cola as obtained"></td><td class="cust-cell">Indoor Toad</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img src="https://static.wikia.nocookie.net/animalrestaurant/images/d/df/Cola.png/revision/latest?cb=20200110110837" referrerpolicy="no-referrer" class="loaded" alt="" loading="lazy" onerror="this.remove();"></span><a href="https://animalrestaurant.fandom.com/wiki/Cola" target="_blank" rel="noopener noreferrer">Cola</a></div></td></tr>
+        <tr data-id="entry-20"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-20" aria-label="Mark Indoor Toad - Corn Snack as obtained"></td><td class="cust-cell">Indoor Toad</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Corn_Snack" data-files="File:Corn_Snack.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Corn_Snack" target="_blank" rel="noopener noreferrer">Corn Snack</a></div></td></tr>
+        <tr data-id="entry-21"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-21" aria-label="Mark Influencer Flamingo - Salted Egg Yolk Ice Cream as obtained"></td><td class="cust-cell">Influencer Flamingo</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Salted_Egg_Yolk_Ice_Cream" data-files="File:Salted_Egg_Yolk_Ice_Cream.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Salted_Egg_Yolk_Ice_Cream" target="_blank" rel="noopener noreferrer">Salted Egg Yolk Ice Cream</a></div></td></tr>
+        <tr data-id="entry-22"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-22" aria-label="Mark Little Black Dog - Dragon Fruit as obtained"></td><td class="cust-cell">Little Black Dog</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Dragon_Fruit" data-files="File:Dragon_Fruit.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Dragon_Fruit" target="_blank" rel="noopener noreferrer">Dragon Fruit</a></div></td></tr>
+        <tr data-id="entry-23"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-23" aria-label="Mark Little Fox - Yogurt Drink as obtained"></td><td class="cust-cell">Little Fox</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Yogurt_Drink" data-files="File:Yogurt_Drink_Takeout.png,File:Yogurt_Drink.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Yogurt_Drink" target="_blank" rel="noopener noreferrer">Yogurt Drink</a></div></td></tr>
+        <tr data-id="entry-24"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-24" aria-label="Mark Little Koala - Green Apple as obtained"></td><td class="cust-cell">Little Koala</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Green_Apple" data-files="File:Green_Apple.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Green_Apple" target="_blank" rel="noopener noreferrer">Green Apple</a></div></td></tr>
+        <tr data-id="entry-25"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-25" aria-label="Mark Little Turtle - Banana as obtained"></td><td class="cust-cell">Little Turtle</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Banana" data-files="File:Banana.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Banana" target="_blank" rel="noopener noreferrer">Banana</a></div></td></tr>
+        <tr data-id="entry-26"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-26" aria-label="Mark Little Turtle - Strawberry Cone as obtained"></td><td class="cust-cell">Little Turtle</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Strawberry_Cone" data-files="File:Strawberry_Cone.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Strawberry_Cone" target="_blank" rel="noopener noreferrer">Strawberry Cone</a></div></td></tr>
+        <tr data-id="entry-27"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-27" aria-label="Mark Mister Gecko - Popping Candy as obtained"></td><td class="cust-cell">Mister Gecko</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Popping_Candy" data-files="File:Popping_Candy.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Popping_Candy" target="_blank" rel="noopener noreferrer">Popping Candy</a></div></td></tr>
+        <tr data-id="entry-28"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-28" aria-label="Mark Old Collie - Grapes as obtained"></td><td class="cust-cell">Old Collie</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Grapes" data-files="File:Grapes.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Grapes" target="_blank" rel="noopener noreferrer">Grapes</a></div></td></tr>
+        <tr data-id="entry-29"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-29" aria-label="Mark One-Eyed Papillon - Watermelon as obtained"></td><td class="cust-cell">One-Eyed Papillon</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Watermelon" data-files="File:Watermelon.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Watermelon" target="_blank" rel="noopener noreferrer">Watermelon</a></div></td></tr>
+        <tr data-id="entry-30"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-30" aria-label="Mark Otter - Strawberry Biscuit Sticks as obtained"></td><td class="cust-cell">Otter</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Strawberry_Biscuit_Sticks" data-files="File:Strawberry_Biscuit_Sticks.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Strawberry_Biscuit_Sticks" target="_blank" rel="noopener noreferrer">Strawberry Biscuit Sticks</a></div></td></tr>
+        <tr data-id="entry-31"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-31" aria-label="Mark Pangolin Baby - Frozen Dumplings as obtained"></td><td class="cust-cell">Pangolin Baby</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Frozen_Dumplings" data-files="File:Frozen_Dumplings.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Frozen_Dumplings" target="_blank" rel="noopener noreferrer">Frozen Dumplings</a></div></td></tr>
+        <tr data-id="entry-32"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-32" aria-label="Mark Pangolin Baby - Yogurt as obtained"></td><td class="cust-cell">Pangolin Baby</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Yogurt" data-files="File:Yogurt.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Yogurt" target="_blank" rel="noopener noreferrer">Yogurt</a></div></td></tr>
+        <tr data-id="entry-33"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-33" aria-label="Mark Pangolin Mama - Childhood Ice Cream as obtained"></td><td class="cust-cell">Pangolin Mama</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Childhood_Ice_Cream" data-files="File:Childhood_Ice_Cream.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Childhood_Ice_Cream" target="_blank" rel="noopener noreferrer">Childhood Ice Cream</a></div></td></tr>
+        <tr data-id="entry-34"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-34" aria-label="Mark Penguin - Lemon-lime Soda as obtained"></td><td class="cust-cell">Penguin</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Lemon-lime_Soda" data-files="File:Lemon-lime_Soda.png,File:Lemon-Lime_Soda.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Lemon-lime_Soda" target="_blank" rel="noopener noreferrer">Lemon-lime Soda</a></div></td></tr>
+        <tr data-id="entry-35"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-35" aria-label="Mark Penniless Toad - Strawberry Cone as obtained"></td><td class="cust-cell">Penniless Toad</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Strawberry_Cone" data-files="File:Strawberry_Cone.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Strawberry_Cone" target="_blank" rel="noopener noreferrer">Strawberry Cone</a></div></td></tr>
+        <tr data-id="entry-36"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-36" aria-label="Mark Pig - Chocolate Cone as obtained"></td><td class="cust-cell">Pig</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Chocolate_Cone" data-files="File:Chocolate_Cone.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Chocolate_Cone" target="_blank" rel="noopener noreferrer">Chocolate Cone</a></div></td></tr>
+        <tr data-id="entry-37"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-37" aria-label="Mark Pink Piggy - Orange Soda as obtained"></td><td class="cust-cell">Pink Piggy</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Orange_Soda" data-files="File:Orange_Soda.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Orange_Soda" target="_blank" rel="noopener noreferrer">Orange Soda</a></div></td></tr>
+        <tr data-id="entry-38"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-38" aria-label="Mark Polar Bear - Strawberries as obtained"></td><td class="cust-cell">Polar Bear</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Strawberries" data-files="File:Strawberries.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Strawberries" target="_blank" rel="noopener noreferrer">Strawberries</a></div></td></tr>
+        <tr data-id="entry-39"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-39" aria-label="Mark Pug - Coffee as obtained"></td><td class="cust-cell">Pug</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Coffee" data-files="File:Coffee.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Coffee" target="_blank" rel="noopener noreferrer">Coffee</a></div></td></tr>
+        <tr data-id="entry-40"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-40" aria-label="Mark Raccoon - Frozen Sweet Dumplings as obtained"></td><td class="cust-cell">Raccoon</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Frozen_Sweet_Dumplings" data-files="File:Frozen_Sweet_Dumplings.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Frozen_Sweet_Dumplings" target="_blank" rel="noopener noreferrer">Frozen Sweet Dumplings</a></div></td></tr>
+        <tr data-id="entry-41"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-41" aria-label="Mark Rice Cake - Red Apple as obtained"></td><td class="cust-cell">Rice Cake</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Red_Apple" data-files="File:Red_Apple.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Red_Apple" target="_blank" rel="noopener noreferrer">Red Apple</a></div></td></tr>
+        <tr data-id="entry-42"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-42" aria-label="Mark Scarred Bear - Teddy Biscuit as obtained"></td><td class="cust-cell">Scarred Bear</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Teddy_Biscuit" data-files="File:Teddy_biscuit.png,File:Teddy_Biscuit.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Teddy_Biscuit" target="_blank" rel="noopener noreferrer">Teddy Biscuit</a></div></td></tr>
+        <tr data-id="entry-43"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-43" aria-label="Mark Scotch Collie - Taiyaki Ice Cream as obtained"></td><td class="cust-cell">Scotch Collie</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Taiyaki_Ice_Cream" data-files="File:Taiyaki_Ice_Cream.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Taiyaki_Ice_Cream" target="_blank" rel="noopener noreferrer">Taiyaki Ice Cream</a></div></td></tr>
+        <tr data-id="entry-44"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-44" aria-label="Mark Sheep - Lemon-lime Soda as obtained"></td><td class="cust-cell">Sheep</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Lemon-lime_Soda" data-files="File:Lemon-lime_Soda.png,File:Lemon-Lime_Soda.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Lemon-lime_Soda" target="_blank" rel="noopener noreferrer">Lemon-lime Soda</a></div></td></tr>
+        <tr data-id="entry-45"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-45" aria-label="Mark Sheep - Popping Candy as obtained"></td><td class="cust-cell">Sheep</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Popping_Candy" data-files="File:Popping_Candy.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Popping_Candy" target="_blank" rel="noopener noreferrer">Popping Candy</a></div></td></tr>
+        <tr data-id="entry-46"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-46" aria-label="Mark Shiba Puppy - Popsicle as obtained"></td><td class="cust-cell">Shiba Puppy</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Popsicle" data-files="File:Popsicle.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Popsicle" target="_blank" rel="noopener noreferrer">Popsicle</a></div></td></tr>
+        <tr data-id="entry-47"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-47" aria-label="Mark Slim White Dog - Strawberry Milk as obtained"></td><td class="cust-cell">Slim White Dog</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Strawberry_Milk" data-files="File:Strawberry_Milk.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Strawberry_Milk" target="_blank" rel="noopener noreferrer">Strawberry Milk</a></div></td></tr>
+        <tr data-id="entry-48"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-48" aria-label="Mark Sloth - Chocolate Cone as obtained"></td><td class="cust-cell">Sloth</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Chocolate_Cone" data-files="File:Chocolate_Cone.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Chocolate_Cone" target="_blank" rel="noopener noreferrer">Chocolate Cone</a></div></td></tr>
+        <tr data-id="entry-49"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-49" aria-label="Mark Tapir - Blueberry Jelly Drink as obtained"></td><td class="cust-cell">Tapir</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Blueberry_Jelly_Drink" data-files="File:Blueberry_Jelly_Drink.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Blueberry_Jelly_Drink" target="_blank" rel="noopener noreferrer">Blueberry Jelly Drink</a></div></td></tr>
+        <tr data-id="entry-50"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-50" aria-label="Mark Tiger - Frozen Dumplings as obtained"></td><td class="cust-cell">Tiger</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Frozen_Dumplings" data-files="File:Frozen_Dumplings.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Frozen_Dumplings" target="_blank" rel="noopener noreferrer">Frozen Dumplings</a></div></td></tr>
+        <tr data-id="entry-51"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-51" aria-label="Mark White Bunny - Strawberry Jelly Drink as obtained"></td><td class="cust-cell">White Bunny</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Strawberry_Jelly_Drink" data-files="File:Strawberry_Jelly_Drink.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Strawberry_Jelly_Drink" target="_blank" rel="noopener noreferrer">Strawberry Jelly Drink</a></div></td></tr>
+        <tr data-id="entry-52"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-52" aria-label="Mark Wood-chuckin&#x27; Beaver - Spicy Strips as obtained"></td><td class="cust-cell">Wood-chuckin&#x27; Beaver</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Spicy_Strips" data-files="File:Spicy_Strips.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Spicy_Strips" target="_blank" rel="noopener noreferrer">Spicy Strips</a></div></td></tr>
+        <tr data-id="entry-53"><td class="check-col"><input type="checkbox" class="item-check" data-id="entry-53" aria-label="Mark Yannis - Banana as obtained"></td><td class="cust-cell">Yannis</td><td class="item-cell"><div class="item-wrap"><span class="item-icon"><img data-page="Banana" data-files="File:Banana.png" referrerpolicy="no-referrer" alt=""></span><a href="https://animalrestaurant.fandom.com/wiki/Banana" target="_blank" rel="noopener noreferrer">Banana</a></div></td></tr>
+        </tbody>
+      </table>
+      <div class="no-results" id="noResults">No matching customers or items found.</div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'ar_takeout_photo_reviews_v1';
+    const searchInput = document.getElementById('searchInput');
+    const clearBtn = document.getElementById('clearBtn');
+    const statusFilter = document.getElementById('statusFilter');
+    const table = document.getElementById('reviewTable');
+    const tbody = table.querySelector('tbody');
+    const rows = Array.from(tbody.querySelectorAll('tr'));
+    const resultCount = document.getElementById('resultCount');
+    const progressBadge = document.getElementById('progressBadge');
+    const installBtn = document.getElementById('installBtn');
+    const noResults = document.getElementById('noResults');
+    const total = rows.length;
+
+    let savedState = {};
+    try {
+      savedState = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    } catch (e) {
+      savedState = {};
+    }
+
+    function updateProgress() {
+      const checkedCount = rows.filter(r => r.querySelector('.item-check').checked).length;
+      progressBadge.textContent = `${checkedCount} / ${total} Collected`;
+    }
+
+    function applyRowState(row, isChecked) {
+      const cb = row.querySelector('.item-check');
+      cb.checked = isChecked;
+      row.classList.toggle('completed', isChecked);
+    }
+
+    rows.forEach(row => {
+      const id = row.dataset.id;
+      const cb = row.querySelector('.item-check');
+      if (savedState[id]) {
+        applyRowState(row, true);
+      }
+
+      cb.addEventListener('change', () => {
+        applyRowState(row, cb.checked);
+        savedState[id] = cb.checked;
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(savedState));
+        } catch (e) {}
+        updateProgress();
+        filterTable();
+      });
+    });
+
+    function filterTable() {
+      const query = searchInput.value.trim().toLowerCase();
+      const status = statusFilter.value;
+      clearBtn.style.display = query ? 'block' : 'none';
+      let visible = 0;
+
+      rows.forEach(row => {
+        const text = row.textContent.toLowerCase();
+        const isChecked = row.querySelector('.item-check').checked;
+        const matchesQuery = text.includes(query);
+        const matchesStatus =
+          status === 'all' ||
+          (status === 'checked' && isChecked) ||
+          (status === 'unchecked' && !isChecked);
+
+        const show = matchesQuery && matchesStatus;
+        row.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+
+      resultCount.textContent = `Showing ${visible} of ${total}`;
+      table.style.display = visible > 0 ? 'table' : 'none';
+      noResults.style.display = visible > 0 ? 'none' : 'block';
+    }
+
+    searchInput.addEventListener('input', filterTable);
+    statusFilter.addEventListener('change', filterTable);
+    clearBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      filterTable();
+      searchInput.focus();
+    });
+
+    // Query MediaWiki API for exact imageinfo URLs of File: pages (and pageimages as backup)
+    async function loadWikiImages() {
+      const imgs = Array.from(document.querySelectorAll('.item-icon img[data-files]'));
+      if (imgs.length === 0) return;
+
+      const allFileTitles = new Set();
+      const allPageTitles = new Set();
+
+      imgs.forEach(img => {
+        (img.dataset.files || '').split(',').filter(Boolean).forEach(f => allFileTitles.add(f));
+        if (img.dataset.page) allPageTitles.add(img.dataset.page);
+      });
+
+      const fileUrlMap = new Map();
+      const pageUrlMap = new Map();
+
+      const fileList = Array.from(allFileTitles);
+      for (let i = 0; i < fileList.length; i += 40) {
+        const batch = fileList.slice(i, i + 40);
+        try {
+          const apiUrl = `https://animalrestaurant.fandom.com/api.php?action=query&titles=${encodeURIComponent(batch.join('|'))}&prop=imageinfo&iiprop=url&redirects=1&format=json&origin=*`;
+          const res = await fetch(apiUrl);
+          if (res.ok) {
+            const json = await res.json();
+            const q = json.query || {};
+            const normMap = new Map();
+            (q.normalized || []).forEach(n => normMap.set(n.from, n.to));
+            const redirMap = new Map();
+            (q.redirects || []).forEach(r => redirMap.set(r.from, r.to));
+
+            const titleToUrl = new Map();
+            Object.values(q.pages || {}).forEach(p => {
+              if (p.imageinfo && p.imageinfo[0] && p.imageinfo[0].url) {
+                titleToUrl.set(p.title, p.imageinfo[0].url);
+              }
+            });
+
+            batch.forEach(orig => {
+              const n1 = normMap.get(orig) || orig.replace(/_/g, ' ');
+              const n2 = redirMap.get(n1) || n1;
+              if (titleToUrl.has(n2)) {
+                fileUrlMap.set(orig, titleToUrl.get(n2));
+              }
+            });
+          }
+        } catch (e) {}
+      }
+
+      const pageList = Array.from(allPageTitles);
+      for (let i = 0; i < pageList.length; i += 40) {
+        const batch = pageList.slice(i, i + 40);
+        try {
+          const apiUrl = `https://animalrestaurant.fandom.com/api.php?action=query&titles=${encodeURIComponent(batch.join('|'))}&prop=pageimages&piprop=original|thumbnail&pithumbsize=120&redirects=1&format=json&origin=*`;
+          const res = await fetch(apiUrl);
+          if (res.ok) {
+            const json = await res.json();
+            const q = json.query || {};
+            const normMap = new Map();
+            (q.normalized || []).forEach(n => normMap.set(n.from, n.to));
+            const redirMap = new Map();
+            (q.redirects || []).forEach(r => redirMap.set(r.from, r.to));
+
+            const titleToUrl = new Map();
+            Object.values(q.pages || {}).forEach(p => {
+              const src = (p.original && p.original.source) || (p.thumbnail && p.thumbnail.source);
+              if (src && p.title) titleToUrl.set(p.title, src);
+            });
+
+            batch.forEach(orig => {
+              const n1 = normMap.get(orig) || orig.replace(/_/g, ' ');
+              const n2 = redirMap.get(n1) || n1;
+              if (titleToUrl.has(n2)) {
+                pageUrlMap.set(orig, titleToUrl.get(n2));
+              }
+            });
+          }
+        } catch (e) {}
+      }
+
+      imgs.forEach(img => {
+        const candidates = [];
+        const files = (img.dataset.files || '').split(',').filter(Boolean);
+        files.forEach(f => {
+          if (fileUrlMap.has(f)) candidates.push(fileUrlMap.get(f));
+        });
+        if (img.dataset.page && pageUrlMap.has(img.dataset.page)) {
+          candidates.push(pageUrlMap.get(img.dataset.page));
+        }
+        files.forEach(f => {
+          const cleanName = f.replace(/^File:/, '');
+          candidates.push(`https://animalrestaurant.fandom.com/wiki/Special:FilePath/${cleanName}`);
+        });
+
+        let attempt = 0;
+        function tryNext() {
+          if (attempt >= candidates.length) {
+            img.remove();
+            return;
+          }
+          img.src = candidates[attempt++];
+        }
+        img.onload = () => img.classList.add('loaded');
+        img.onerror = tryNext;
+        tryNext();
+      });
+    }
+
+    // PWA Service Worker & Install Prompt
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+
+    let deferredPrompt = null;
+    window.addEventListener('beforeinstallprompt', e => {
+      e.preventDefault();
+      deferredPrompt = e;
+      installBtn.style.display = 'inline-block';
+    });
+
+    installBtn.addEventListener('click', async () => {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt();
+      await deferredPrompt.userChoice;
+      deferredPrompt = null;
+      installBtn.style.display = 'none';
+    });
+
+    window.addEventListener('appinstalled', () => {
+      deferredPrompt = null;
+      installBtn.style.display = 'none';
+    });
+
+    updateProgress();
+    loadWikiImages();
+  </script>
+</body>
+</html>
