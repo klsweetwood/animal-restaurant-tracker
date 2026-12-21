@@ -1,0 +1,19 @@
+{
+  "name": "Animal Restaurant Takeout Photo Review Checklist",
+  "short_name": "Takeout Reviews",
+  "description": "Track unlocked Animal Restaurant takeout photo reviews by customer and required item.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf6f0",
+  "theme_color": "#d97742",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
