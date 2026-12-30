@@ -1,0 +1,420 @@
+﻿Unlocked,,0,Yet-to-Unlock,,398,Staff Upgrades,,0/25,,,,,CPM: Cod Per Minute,,
+Bought,Facility,Picture,Name,Requirements ,Required Star Rating,Price (Cod),Price (Diamonds),Increases Rating,Increases Tips - CPM (Passive),Effect,Unlocks,,ROI Stars (Price/Stars),CPM (Active),ROI CPM (Price/CPM)
+Last Updated: 29/Jan/2024,,,Latest Version: v10.8.0.g,,,,,,,,,,,,
+Stove 1,,,,,,,,,,,,,,,
+False,Stove 1,,Small Stone Stove,,,150.0,,3.0,1.0,,,,50,,150
+False,Stove 1,,Fine Stone Stove,,100.0,9000.0,,5.0,,+5% Cooking Efficiency,,,1800,,
+False,Stove 1,,Modern Stove,,260.0,62000.0,,8.0,,+10% Cooking Efficiency,,,7750,,
+False,Stove 1,,Advanced Stove,,1050.0,240000.0,,10.0,,+15% Cooking Efficiency,,,24000,,
+False,Stove 1,,Imported Stove,,10500.0,3500000.0,,35.0,,+20% Cooking Efficiency,,,100000,,
+False,Stove 1,,Bone Oven,,20000.0,4300000.0,,40.0,,+22% Cooking Efficiency,,,107500,,
+False,Stove 1,,Beach Oven,,30000.0,4600000.0,,45.0,,+24% Cooking Efficiency,,,102222.2222,,
+False,Stove 1,,Fruity Stove,,10000.0,1200000.0,,22.0,,+15% Cooking Efficiency,,,54545.45455,,
+False,Stove 1,,Firewood Stove,,,1800000.0,,28.0,,+20% Cooking Efficiency,,,64285.71429,,
+False,Stove 1,,Cotton Candy Stove,Sold During Children's Day Event,,600000.0,,12.0,,+12% Cooking Efficiency,,,50000,,
+False,Stove 1,,Butterfly Stove,,50000.0,8000000.0,,60.0,,+30% Cooking Efficiency,,,133333.3333,,
+False,Stove 1,,Cast Iron Stove,,,1500000.0,,20.0,,+15% Cooking Efficiency,,,75000,,
+False,Stove 1,,Colorful Stove,Sold During Christmas Event,,1600000.0,,18.0,,+15% Cooking Efficiency,,,88888.88889,,
+False,Stove 1,,King's Stove,,,3000000.0,,35.0,,+22% Cooking Efficiency,,,85714.28571,,
+False,Stove 1,,Midnight Stove,,,1500000.0,,100.0,,+20% Cooking Efficiency,,,15000,,
+False,Stove 1,,Earthly Life,Sold During Chinese New Year Event,,5500000.0,,50.0,,+25% Cookiing Efficiency,,,110000,,
+False,Stove 1,,Teddy Bear Stove,Complete Aromatic Acorn Entrance Exam,,5000000.0,,2.0,4.0,,,,2500000,,1250000
+False,Stove 1,,Midsummer Flames,Sold During Children's Day Event,,1200000.0,,28.0,,+15% Cooking Efficiency,,,42857.14286,,
+False,Stove 1,,Creamy Mini Stove,,,3600000.0,,42.0,,+22% Cooking Efficiency,,,85714.28571,,
+False,Stove 1,,Searing Kiss,,,6000000.0,,62.0,,+35% Cooking Efficiency,,,96774.19355,,
+False,Stove 1,,Glimmering Mini Stove,Complete Aromatic Acorn Entrance Exam,,TBA,,2.0,4.0,,,,#VALUE!,,#VALUE!
+False,Stove 1,,Echoes of Winter,Sold During Christmas Event,,3000000.0,,35.0,,+10% Cooking Efficiency,,,85714.28571,,
+False,Stove 1,,Mini Bone Stove,,,4200000.0,,60.0,,+28% Cooking Efficiency,,,70000,,
+False,Stove 1,,Seafood Oven,Obtain from Deep-sea Ballad's Normal Reward,,TBA,,2.0,4.0,,,,#VALUE!,,#VALUE!
+Stove 2,,,,,,,,,,,,,,,
+False,Stove 2,,Small Stone Stove,,,800.0,,3.0,1.0,,,,266.6666667,,800
+False,Stove 2,,Fine Stone Stove,,110.0,12000.0,,5.0,,+5% Cooking Efficiency,,,2400,,
+False,Stove 2,,Modern Stove,,280.0,67000.0,,8.0,,+10% Cooking Efficiency,,,8375,,
+False,Stove 2,,Advanced Stove,,1100.0,260000.0,,10.0,,+15% Cooking Efficiency,,,26000,,
+False,Stove 2,,Imported Stove,,11500.0,5500000.0,,45.0,,+20% Cooking Efficiency,,,122222.2222,,
+False,Stove 2,,Bone Oven,,20000.0,7500000.0,,50.0,,+22% Cooking Efficiency,,,150000,,
+False,Stove 2,,Beach Oven,,30000.0,8900000.0,,55.0,,+24% Cooking Efficiency,,,161818.1818,,
+False,Stove 2,,Fruity Stove,,12000.0,1500000.0,,24.0,,+15% Cooking Efficiency,,,62500,,
+False,Stove 2,,Firewood Stove,,,2800000.0,,28.0,,+20% Cooking Efficiency,,,100000,,
+False,Stove 2,,Cotton Candy Stove,Sold During Children's Day Event,,800000.0,,12.0,,+12% Cooking Efficiency ,,,66666.66667,,
+False,Stove 2,,Butterfly Stove,,55000.0,10000000.0,,65.0,,+30% Cooking Efficiency,,,153846.1538,,
+False,Stove 2,,Cast Iron Stove,,,2000000.0,,25.0,,+15% Cooking Efficiency,,,80000,,
+False,Stove 2,,Colorful Stove,Sold During Christmas Event,,1800000.0,,18.0,,+15% Cooking Efficiency,,,100000,,
+False,Stove 2,,King's Stove,,,3500000.0,,35.0,,+22% Cooking Efficiency,,,100000,,
+False,Stove 2,,Midnight Stove,,,3000000.0,,100.0,,+20% Cooking Efficiency,,,30000,,
+False,Stove 2,,Earthly Life,Sold During Chinese New Year Event,,6500000.0,,50.0,,+25% Cookiing Efficiency,,,130000,,
+False,Stove 2,,Teddy Bear Stove,Complete Aromatic Acorn Entrance Exam,,5400000.0,,2.0,4.0,,,,2700000,,1350000
+False,Stove 2,,Midsummer Flames,Sold During Children's Day Event,,1600000.0,,28.0,,+15% Cooking Efficiency,,,57142.85714,,
+False,Stove 2,,Creamy Mini Stove,,,4200000.0,,42.0,,+22% Cooking Efficiency,,,100000,,
+False,Stove 2,,Searing Kiss,,,7000000.0,,62.0,,+35% Cooking Efficiency,,,112903.2258,,
+False,Stove 2,,Glimmering Mini Stove,Complete Aromatic Acorn Entrance Exam,,5500000.0,,2.0,4.0,,,,2750000,,1375000
+False,Stove 2,,Echoes of Winter,Sold During Christmas Event,,3300000.0,,35.0,,+10% Cooking Efficiency,,,94285.71429,,
+False,Stove 2,,Mini Bone Stove,,,4800000.0,,60.0,,+28% Cooking Efficiency,,,80000,,
+False,Stove 2,,Seafood Oven,Obtain from Deep-sea Ballad's Normal Reward,,TBA,,2.0,4.0,,,,#VALUE!,,#VALUE!
+Stove 3,,,,,,,,,,,,,,,
+False,Stove 3,,Small Stone Stove,,,1500.0,,3.0,1.0,,,,500,,1500
+False,Stove 3,,Fine Stone Stove,,120.0,18000.0,,5.0,,+5% Cooking Efficiency,,,3600,,
+False,Stove 3,,Modern Stove,,300.0,70000.0,,8.0,,+10% Cooking Efficiency,,,8750,,
+False,Stove 3,,Advanced Stove,,1150.0,280000.0,,10.0,,+15% Cooking Efficiency,,,28000,,
+False,Stove 3,,Imported Stove,,12500.0,7500000.0,,55.0,,+20% Cooking Efficiency,,,136363.6364,,
+False,Stove 3,,Bone Oven,,22500.0,8200000.0,,58.0,,+22% Cooking Efficiency,,,141379.3103,,
+False,Stove 3,,Beach Oven,,35000.0,13500000.0,,62.0,,+24% Cooking Efficiency,,,217741.9355,,
+False,Stove 3,,Fruity Stove,,14000.0,1800000.0,,26.0,,+15% Cooking Efficiency,,,69230.76923,,
+False,Stove 3,,Firewood Stove,,,3800000.0,,28.0,,+20% Cooking Efficiency,,,135714.2857,,
+False,Stove 3,,Cotton Candy Stove,Sold During Children's Day Event,,1000000.0,,12.0,,+12% Cooking Efficiency,,,83333.33333,,
+False,Stove 3,,Butterfly Stove,,60000.0,12000000.0,,70.0,,+30% Cooking Efficiency,,,171428.5714,,
+False,Stove 3,,Cast Iron Stove,,,2500000.0,,30.0,,+15% Cooking Efficiency,,,83333.33333,,
+False,Stove 3,,Colorful Stove,Unlocks from Dec 8 - Jan 21,,2000000.0,,18.0,,+15% Cooking Efficiency,,,111111.1111,,
+False,Stove 3,,King's Stove,,,4000000.0,,35.0,,+22% Cooking Efficiency,,,114285.7143,,
+False,Stove 3,,Midnight Stove,,,4500000.0,,100.0,,+20% Cooking Efficiency,,,45000,,
+False,Stove 3,,Earthly Life,Sold During Chinese New Year Event,,7500000.0,,50.0,,+25% Cookiing Efficiency,,,150000,,
+False,Stove 3,,Teddy Bear Stove,Complete Aromatic Acorn Entrance Exam,,5800000.0,,2.0,4.0,,,,2900000,,1450000
+False,Stove 3,,Midsummer Flames,Sold During Children's Day Event,,2000000.0,,28.0,,+15% Cooking Efficiency,,,71428.57143,,
+False,Stove 3,,Creamy Mini Stove,,,4800000.0,,42.0,,+22% Cooking Efficiency,,,114285.7143,,
+False,Stove 3,,Searing Kiss,,,8000000.0,,62.0,,+35% Cooking Efficiency,,,129032.2581,,
+False,Stove 3,,Glimmering Mini Stove,Complete Aromatic Acron Entrance Exam,,5500000.0,,2.0,4.0,,,,2750000,,1375000
+False,Stove 3,,Echoes of Winter,Sold During Christmas Event,,3600000.0,,35.0,,+10% Cooking Efficiency,,,102857.1429,,
+False,Stove 3,,Mini Bone Stove,,,5600000.0,,60.0,,+28% Cooking Efficiency,,,93333.33333,,
+False,Stove 3,,Seafood Oven,Obtain from Deep-sea Ballad's Normal Reward,,TBA,,2.0,4.0,,,,#VALUE!,,#VALUE!
+Window,,,,,,,,,,,,,,,
+False,Window,,Small Window,,,2400.0,,4.0,4.0,,,,600,,600
+False,Window,,Blinds,,140.0,12500.0,,8.0,6.0,,Customer: Swan,,1562.5,,2083.333333
+False,Window,,Rustic Window,,380.0,91000.0,,16.0,9.0,,,,5687.5,,10111.11111
+False,Window,,Elegant Window,,980.0,360000.0,,20.0,11.0,,Customer: Chocolate Border Collie,,18000,,32727.27273
+False,Window,,Woodsy Blues,Letter: Border Collie's Postcard,,3000000.0,,50.0,12.0,,,,60000,,250000
+False,Window,,Wishing Window,,16500.0,6500000.0,,110.0,14.0,,,,59090.90909,,464285.7143
+False,Window,,Classic Round Window,Customer: Abi,,12000000.0,,200.0,18.0,,,,60000,,666666.6667
+False,Window,,Magic Mirror,,,12800000.0,,250.0,20.0,,,,51200,,640000
+False,Window,,Cabin Window,,56500.0,18800000.0,,260.0,22.0,,,,72307.69231,,854545.4545
+False,Window,,Orange-flavored Window,,,800000.0,,16.0,6.0,,,,50000,,133333.3333
+False,Window,,Oriental Lattice Window,,,880000.0,,8.0,6.0,,,,110000,,146666.6667
+False,Window,,Donut Eye,Sold During Children's Day Event,,1200000.0,,16.0,6.0,,,,75000,,200000
+False,Window,,Window Rose,,90000.0,31000000.0,,350.0,30.0,,,,88571.42857,,1033333.333
+False,Window,,Gear Window,,,3200000.0,,10.0,6.0,,,,320000,,533333.3333
+False,Window,,Snowy Scenery,Sold During Christmas Event,,1680000.0,,20.0,6.0,,,,84000,,280000
+False,Window,,Cloudy Daydream,Sold During Children's Day Event,,2000000.0,,18.0,6.0,,,,111111.1111,,333333.3333
+False,Window,,Diamonds Windows,,,2400000.0,,20.0,8.0,,,,120000,,300000
+False,Window,,Night Concerto,,,14000000.0,,210.0,20.0,,,,66666.66667,,700000
+False,Window,,Spring Snow,Sold During Chinese New Year Event,,2880000.0,,24.0,14.0,,,,120000,,205714.2857
+False,Window,,Fantasy Daydream,Complete Aromatic Acorn 1-Star Judging,,,135.0,18.0,10.0,,,,7.5,,13.5
+False,Window,,Breezy Fields,Sold During Children's Day Event,,4500000.0,,70.0,14.0,,,,64285.71429,,321428.5714
+False,Window,,Budding Window,,,2800000.0,,24.0,8.0,,,,116666.6667,,350000
+False,Window,,Heartbeat Creed,,,4800000.0,,35.0,13.0,,,,137142.8571,,369230.7692
+False,Window,,Prophetic View,Complete Aromatic Acron 1-Star Judging,,,155.0,20.0,9.0,,,,7.75,,17.22222222
+False,Window,,First Snow Lookout,Sold During Christmas Event,,TBA,,30.0,7.0,,,,#VALUE!,,#VALUE!
+False,Window,,Bellflower Forest,,,3500000.0,,30.0,18.0,,,,116666.6667,,194444.4444
+False,Window,,Romantic Window,Obtain from Deep-Sea Ballad's Super Reward,,,TBA,20.0,9.0,,,,#VALUE!,,#VALUE!
+Trash Can,,,,,,,,,,,,,,,
+False,Trash Can,,Stump Bin,,,1800.0,,3.0,4.0,,,,600,,450
+False,Trash Can,,Wicker Basket,,120.0,10000.0,,6.0,6.0,,,,1666.666667,,1666.666667
+False,Trash Can,,Fancy Bin,,290.0,50000.0,,12.0,9.0,,,,4166.666667,,5555.555556
+False,Trash Can,,Modern Trash Can,,800.0,315000.0,,18.0,13.0,,,,17500,,24230.76923
+False,Trash Can,,Elegant Blues,Letter: Border Collie's Letter,,4800000.0,,80.0,14.0,,,,60000,,342857.1429
+False,Trash Can,,Piggy's Help,,21000.0,8800000.0,,150.0,16.0,,,,58666.66667,,550000
+False,Trash Can,,Gluttonous Tube,Customer: Cici,,15000000.0,,260.0,18.0,,,,57692.30769,,833333.3333
+False,Trash Can,,Wisp,Letter: Beaver's Letter 1,,17000000.0,,260.0,38.0,,,,65384.61538,,447368.4211
+False,Trash Can,,Puff,,1100.0,165000.0,,32.0,12.0,,,,5156.25,,13750
+False,Trash Can,,Fish Mouth Bin,,,12200000.0,,250.0,18.0,,,,48800,,677777.7778
+False,Trash Can,,Watermelon Pail,,,3600000.0,,85.0,10.0,,,,42352.94118,,360000
+False,Trash Can,,Handicraft Bamboo Basket,,20000.0,6600000.0,,148.0,12.0,,,,44594.59459,,550000
+False,Trash Can,,Strange Ice Cream,Sold During Children's Day Event,,950000.0,,10.0,4.0,,,,95000,,237500
+False,Trash Can,,Butterfly Strapping,,80000.0,20000000.0,,200.0,20.0,,,,100000,,1000000
+False,Trash Can,,Boot Barrel,,,4000000.0,,14.0,8.0,,,,285714.2857,,500000
+False,Trash Can,,Playful Drum,Sold During Christmas Event,,3000000.0,,16.0,10.0,,,,187500,,300000
+False,Trash Can,,Jam Jenga,Sold During Children's Day Event,,3500000.0,,22.0,8.0,,,,159090.9091,,437500
+False,Trash Can,,Old Brush-Cleaning Bucket,,,2800000.0,,22.0,10.0,,,,127272.7273,,280000
+False,Trash Can,,Colored Glass Barrel,,,18500000.0,,250.0,24.0,,,,74000,,770833.3333
+False,Trash Can,,Tinkling Cup,Sold During Chinese New Year Event,,7000000.0,,140.0,12.0,,,,50000,,583333.3333
+False,Trash Can,,Vintage Daisy Bin,Complete Aromatic Acorn 1-Star Judging,,,115.0,15.0,11.0,,,,7.666666667,,10.45454545
+False,Trash Can,,Thriving Wilderness,Sold During Children's Day Event,,TBA,,20.0,10.0,,,,#VALUE!,,#VALUE!
+False,Trash Can,,Cheesy Recycling Station,,,3300000.0,,26.0,10.0,,,,126923.0769,,330000
+False,Trash Can,,Star-recycling Moment,,,5600000.0,,40.0,17.0,,,,140000,,329411.7647
+False,Trash Can,,Stardust Hourglass,Complete Aromatic Acorn 1-Star Judging,,,130.0,16.0,10.0,,,,8.125,,13
+False,Trash Can,,Boot Recycling Area,Sold During Christmas Event,,TBA,,28.0,12.0,,,,#VALUE!,,#VALUE!
+False,Trash Can,,Mobile Recycling Bin,,,4000000.0,,180.0,16.0,,,,22222.22222,,250000
+False,Trash Can,,White Conch Bin,Obtain from Deep-Sea Ballad's Super Reward,,,TBA,16.0,10.0,,,,#VALUE!,,#VALUE!
+Cupboard,,,,,,,,,,,,,,,
+False,Cupboard,,Simple Shelf,,,2900.0,,6.0,6.0,,,,483.3333333,,483.3333333
+False,Cupboard,,Standard Shelf,,,21500.0,,12.0,8.0,,,,1791.666667,,2687.5
+False,Cupboard,,Anti-bacterial Cupboard,,500.0,88000.0,,22.0,11.0,,,,4000,,8000
+False,Cupboard,,Ornate Shelf,,1550.0,570000.0,,30.0,15.0,,,,19000,,38000
+False,Cupboard,,Sweet Love,,8000.0,6000000.0,,120.0,20.0,,Customer: Wild Duck,,50000,,300000
+False,Cupboard,,Bone Shelf,Recipe: Chilled Buckwheat Noodles,,6200000.0,,130.0,25.0,,"Customer: Yorkie Dad, Pink Piggy",,47692.30769,,248000
+False,Cupboard,,Blue-white Memories,,32000.0,6200000.0,,140.0,30.0,,,,44285.71429,,206666.6667
+False,Cupboard,,Cherry Cupboard,,,5800000.0,,25.0,10.0,,,,232000,,580000
+False,Cupboard,,Sandalwood Cupboard,,40000.0,8000000.0,,38.0,16.0,,,,210526.3158,,500000
+False,Cupboard,,Ice Cream Cupboard,Sold During Children's Day Event,,1400000.0,,16.0,8.0,,,,87500,,175000
+False,Cupboard,,Rose Cupboard,,60000.0,10500000.0,,100.0,16.0,,,,105000,,656250
+False,Cupboard,,Iron Patched Cabinet,,,4800000.0,,16.0,8.0,,,,300000,,600000
+False,Cupboard,,Acorn Cupboard,Sold During Christmas Event,,3800000.0,,18.0,12.0,,,,211111.1111,,316666.6667
+False,Cupboard,,Celestial Fantasy,Sold During Children's Day Event,,5500000.0,,18.0,8.0,,,,305555.5556,,687500
+False,Cupboard,,Pigment Cupboard,,,3200000.0,,24.0,11.0,,,,133333.3333,,290909.0909
+False,Cupboard,,Inky Days of Old,,,8500000.0,,160.0,14.0,,,,53125,,607142.8571
+False,Cupboard,,Cabinet of Wonders,Sold During Chinese New Year Event,,10800000.0,,100.0,16.0,,,,108000,,675000
+False,Cupboard,,Bear Cupboard,Complete Aromatic Acorn 1-Star Judging,,,120.0,26.0,13.0,,,,4.615384615,,9.230769231
+False,Cupboard,,Lucky Four-Leaf Clover,Sold During Children's Day Event,,5800000.0,,80.0,16.0,,,,72500,,362500
+False,Cupboard,,The Waltz of Bread,,,3800000.0,,28.0,11.0,,,,135714.2857,,345454.5455
+False,Cupboard,,Little Mouse Glass Cabinet,,,6400000.0,,40.0,18.0,,,,160000,,355555.5556
+False,Cupboard,,Fiery Wings,,,,125.0,30.0,10.0,,,,4.166666667,,12.5
+False,Cupboard,,Winter Night's Lullaby,Sold During Christmas Event,,5500000.0,,26.0,14.0,,,,211538.4615,,392857.1429
+False,Cupboard,,Woof Cupboard,,,4200000.0,,105.0,16.0,,,,40000,,262500
+False,Cupboard,,Storage Seashell,Obtain from Deep-Sea Ballad's Super Reward,,,TBA,35.0,10.0,,,,#VALUE!,,#VALUE!
+Stove 4,,,,,,,,,,,,,,,
+False,Stove 4,,Small Stone Stove,,,3200.0,,3.0,1.0,,,,1066.666667,,3200
+False,Stove 4,,Fine Stone Stove,,130.0,24000.0,,5.0,,+5% Cooking Efficiency,,,4800,,
+False,Stove 4,,Modern Stove,,320.0,85000.0,,8.0,,+10% Cooking Efficiency,,,10625,,
+False,Stove 4,,Advanced Stove,,1200.0,300000.0,,10.0,,+15% Cooking Efficiency,,,30000,,
+False,Stove 4,,Imported Stove,,13500.0,9500000.0,,65.0,,+20% Cooking Efficiency,,,146153.8462,,
+False,Stove 4,,Bone Oven,,28500.0,10020000.0,,70.0,,+22% Cooking Efficiency,,,143142.8571,,
+False,Stove 4,,Beach Oven,,28500.0,16500000.0,,70.0,,+24% Cooking Efficiency,,,235714.2857,,
+False,Stove 4,,Fruity Stove,,16000.0,2100000.0,,28.0,,+15% Cooking Efficiency,,,75000,,
+False,Stove 4,,Firewood Stove,,,4800000.0,,28.0,,+20% Cooking Efficiency,,,171428.5714,,
+False,Stove 4,,Cotton Candy Stove,Sold During Children's Day Event,,1200000.0,,12.0,,+12% Cooking Efficiency,,,100000,,
+False,Stove 4,,Butterfly Stove,,65000.0,14000000.0,,75.0,,+30% Cooking Efficiency,,,186666.6667,,
+False,Stove 4,,Cast Iron Stove,,,3500000.0,,40.0,,+15% Cooking Efficiency,,,87500,,
+False,Stove 4,,Colorful Stove,Sold During Christmas Event,,2200000.0,,18.0,,+15% Cooking Efficiency,,,122222.2222,,
+False,Stove 4,,King's Stove,,,4500000.0,,35.0,,+22% Cooking Efficiency,,,128571.4286,,
+False,Stove 4,,Midnight Stove,,,6500000.0,,100.0,,+20% Cooking Efficiency,,,65000,,
+False,Stove 4,,Earthly Life,Sold During Chinese New Year Event,,8500000.0,,50.0,,+25% Cookiing Efficiency,,,170000,,
+False,Stove 4,,Teddy Bear Stove,Complete Aromatic Acorn Entrance Exam,,6200000.0,,2.0,4.0,,,,3100000,,1550000
+False,Stove 4,,Midsummer Flames,Sold During Children's Day Event,,2400000.0,,28.0,,+15% Cooking Efficiency,,,85714.28571,,
+False,Stove 4,,Creamy Mini Stove,,,5400000.0,,42.0,,+22% Cooking Efficiency,,,128571.4286,,
+False,Stove 4,,Searing Kiss,,,9000000.0,,62.0,,+35% Cooking Efficiency,,,145161.2903,,
+False,Stove 4,,Glimmering Mini Stove,Complete Aromatic Acrorn Entrance Exam,,6500000.0,,2.0,4.0,,,,3250000,,1625000
+False,Stove 4,,Echoes of Winter,Sold During Christmas Event,,4000000.0,,35.0,,+10% Cooking Efficiency,,,114285.7143,,
+False,Stove 4,,Mini Bone Stove,,,6200000.0,,60.0,,+28% Cooking Efficiency,,,103333.3333,,
+False,Stove 4,,Seafood Oven,Obtain from Deep-sea Ballad's Normal Reward,,TBA,,2.0,4.0,,,,#VALUE!,,#VALUE!
+Stove 5,,,,,,,,,,,,,,,
+False,Stove 5,,Small Stone Stove,,,5500.0,,3.0,1.0,,,,1833.333333,,5500
+False,Stove 5,,Fine Stone Stove,,140.0,28000.0,,5.0,,+5% Cooking Efficiency,,,5600,,
+False,Stove 5,,Modern Stove,,340.0,90000.0,,8.0,,+10% Cooking Efficiency,,,11250,,
+False,Stove 5,,Advanced Stove,,1250.0,320000.0,,10.0,,+15% Cooking Efficiency,,,32000,,
+False,Stove 5,,Imported Stove,,14500.0,11500000.0,,75.0,,+20% Cooking Efficiency,,,153333.3333,,
+False,Stove 5,,Bone Oven,,34500.0,12500000.0,,80.0,,+22% Cooking Efficiency,,,156250,,
+False,Stove 5,,Beach Oven,,34500.0,19500000.0,,80.0,,+24% Cooking Efficiency,,,243750,,
+False,Stove 5,,Fruity Stove,,18000.0,2400000.0,,30.0,,+15% Cooking Efficiency,,,80000,,
+False,Stove 5,,Firewood Stove,,,5800000.0,,28.0,,+20% Cooking Efficiency,,,207142.8571,,
+False,Stove 5,,Cotton Candy Stove,Sold During Children's Day Event,,1400000.0,,12.0,,+12% Cooking Efficiency,,,116666.6667,,
+False,Stove 5,,Butterfly Stove,,70000.0,16000000.0,,80.0,,+30% Cooking Efficiency,,,200000,,
+False,Stove 5,,Cast Iron Stove,,,4000000.0,,45.0,,+15% Cooking Efficiency,,,88888.88889,,
+False,Stove 5,,Colorful Stove,Sold During Christmas Event,,2400000.0,,18.0,,+15% Cooking Efficiency,,,133333.3333,,
+False,Stove 5,,King's Stove,,,5000000.0,,35.0,,+22% Cooking Efficiency,,,142857.1429,,
+False,Stove 5,,Midnight Stove,,,8000000.0,,100.0,,+20% Cooking Efficiency,,,80000,,
+False,Stove 5,,Earthly Life,Sold During Chinese New Year Event,,9500000.0,,50.0,,+25% Cookiing Efficiency,,,190000,,
+False,Stove 5,,Teddy Bear Stove,Complete Aromatic Acorn Entrance Exam,,6600000.0,,2.0,4.0,,,,3300000,,1650000
+False,Stove 5,,Midsummer Flames,Sold During Children's Day Event,,2800000.0,,28.0,,+15% Cooking Efficiency,,,100000,,
+False,Stove 5,,Creamy Mini Stove,,,6000000.0,,42.0,,+22% Cooking Efficiency,,,142857.1429,,
+False,Stove 5,,Searing Kiss,,,10000000.0,,62.0,,+35% Cooking Efficiency,,,161290.3226,,
+False,Stove 5,,Glimmering Mini Stove,Complete Aromatic Acrorn Entrance Exam,,7000000.0,,2.0,4.0,,,,3500000,,1750000
+False,Stove 5,,Echoes of Winter,Sold During Christmas Event,,4300000.0,,35.0,,+10% Cooking Efficiency,,,122857.1429,,
+False,Stove 5,,Mini Bone Stove,,,6800000.0,,60.0,,+28% Cooking Efficiency,,,113333.3333,,
+False,Stove 5,,Seafood Oven,Obtain from Deep-sea Ballad's Normal Reward,,TBA,,2.0,4.0,,,,#VALUE!,,#VALUE!
+Stove 6,,,,,,,,,,,,,,,
+False,Stove 6,,Small Stone Stove,,,9000.0,,3.0,1.0,,,,3000,,9000
+False,Stove 6,,Fine Stone Stove,,360.0,37000.0,,5.0,,+5% Cooking Efficiency,,,7400,,
+False,Stove 6,,Modern Stove,,520.0,95000.0,,8.0,,+10% Cooking Efficiency,,,11875,,
+False,Stove 6,,Advanced Stove,,1300.0,340000.0,,10.0,,+15% Cooking Efficiency,,,34000,,
+False,Stove 6,,Imported Stove,,15500.0,13200000.0,,85.0,,+20% Cooking Efficiency,,,155294.1176,,
+False,Stove 6,,Bone Oven,,45000.0,15500000.0,,100.0,,+22% Cooking Efficiency,,,155000,,
+False,Stove 6,,Beach Oven,,45000.0,22500000.0,,100.0,,+24% Cooking Efficiency,,,225000,,
+False,Stove 6,,Fruity Stove,,20000.0,2700000.0,,32.0,,+15% Cooking Efficiency,,,84375,,
+False,Stove 6,,Firewood Stove,,,6800000.0,,28.0,,+20% Cooking Efficiency,,,242857.1429,,
+False,Stove 6,,Cotton Candy Stove,Sold During Children's Day Event,,1600000.0,,12.0,,+12% Cooking Efficiency,,,133333.3333,,
+False,Stove 6,,Butterfly Stove,,75000.0,18000000.0,,85.0,,+30% Cooking Efficiency,,,211764.7059,,
+False,Stove 6,,Cast Iron Stove,,,4500000.0,,50.0,,+15% Cooking Efficiency,,,90000,,
+False,Stove 6,,Colorful Stove,Sold During Christmas Event,,2600000.0,,18.0,,+15% Cooking Efficiency,,,144444.4444,,
+False,Stove 6,,King's Stove,,,5500000.0,,35.0,,+22% Cooking Efficiency,,,157142.8571,,
+False,Stove 6,,Midnight Stove,,,9500000.0,,100.0,,+20% Cooking Efficiency,,,95000,,
+False,Stove 6,,Earthly Life,Sold During Chinese New Year Event,,10500000.0,,50.0,,+25% Cookiing Efficiency,,,210000,,
+False,Stove 6,,Teddy Bear Stove,Complete Aromatic Acorn Entrance Exam,,7000000.0,,2.0,4.0,,,,3500000,,1750000
+False,Stove 6,,Midsummer Flames,Sold During Children's Day Event,,3200000.0,,28.0,,+15% Cooking Efficiency,,,114285.7143,,
+False,Stove 6,,Creamy Mini Stove,,,6600000.0,,42.0,,+22% Cooking Efficiency,,,157142.8571,,
+False,Stove 6,,Searing Kiss,,,11000000.0,,62.0,,+35% Cooking Efficiency,,,177419.3548,,
+False,Stove 6,,Glimmering Mini Stove,Complete Aromatic Acrorn Entrance Exam,,7500000.0,,2.0,4.0,,,,3750000,,1875000
+False,Stove 6,,Echoes of Winter,Sold During Christmas Event,,4600000.0,,35.0,,+10% Cooking Efficiency,,,131428.5714,,
+False,Stove 6,,Mini Bone Stove,,,7600000.0,,60.0,,+28% Cooking Efficiency,,,126666.6667,,
+False,Stove 6,,Seafood Oven,Obtain from Deep-sea Ballad's Normal Reward,,TBA,,2.0,4.0,,,,#VALUE!,,#VALUE!
+Goods,,,,,,,,,,,,,,,
+False,Goods,,Grains,,,3600.0,,7.0,8.0,,,,514.2857143,,450
+False,Goods,,Fresh Potatoes,,,25000.0,,14.0,10.0,,,,1785.714286,,2500
+False,Goods,,Fine Produce,,550.0,100000.0,,24.0,13.0,,Customer: Field Dog,,4166.666667,,7692.307692
+False,Goods,,Full Pantry,,2750.0,840000.0,,35.0,16.0,,,,24000,,52500
+False,Goods,,Coffin Gift,,2000.0,410000.0,,35.0,14.0,,,,11714.28571,,29285.71429
+False,Goods,,Fantasy Carrot,,45000.0,10500000.0,,90.0,20.0,,Customer: Yorkie Mom,,116666.6667,,525000
+False,Goods,,Sailor Bucket,,65000.0,12500000.0,,95.0,22.0,,,,131578.9474,,568181.8182
+False,Goods,,Orange Box,,,7200000.0,,20.0,12.0,,,,360000,,600000
+False,Goods,,Old Enamel Basket,,45000.0,6600000.0,,48.0,10.0,,,,137500,,660000
+False,Goods,,Carrot Van,Sold During Children's Day Event,,800000.0,,8.0,4.0,,,,100000,,200000
+False,Goods,,Playful Basket,,80000.0,21000000.0,,205.0,32.0,,,,102439.0244,,656250
+False,Goods,,Lace Iron Container,,80000.0,8500000.0,,25.0,12.0,,,,340000,,708333.3333
+False,Goods,,From the Abyss,,,6000000.0,,40.0,10.0,,,,150000,,600000
+False,Goods,,Mobile Food Basket,Sold During Christmas Event,,4000000.0,,30.0,10.0,,,,133333.3333,,400000
+False,Goods,,Prized Drawing Tube,,,6800000.0,,110.0,8.0,,,,61818.18182,,850000
+False,Goods,,Rose Realm,,,6000000.0,,125.0,12.0,,,,48000,,500000
+False,Goods,,Seasonal Flavors,Sold During Chinese New Year Event,,1600000.0,,15.0,10.0,,,,106666.6667,,160000
+False,Goods,,Baby Veggie Basket,Complete Aromatic Acorn 1-Star Judging,,,125.0,30.0,15.0,,,,4.166666667,,8.333333333
+False,Goods,,Bees' Collection,Sold During Children's Day Event,,4800000.0,,72.0,15.0,,,,66666.66667,,320000
+False,Goods,,Exquisite Flour,,,8100000.0,,130.0,8.0,,,,62307.69231,,1012500
+False,Goods,,Rock 'n' Roll Memories,,,13600000.0,,195.0,13.0,,,,69743.58974,,1046153.846
+False,Goods,,Verdant Flower Basket,Complete Aromatic Acorn 1-Star Judging,,,130.0,30.0,14.0,,,,4.333333333,,9.285714286
+False,Goods,,Sliding Sleigh,Sold During Christmas Event,,6000000.0,,55.0,12.0,,,,109090.9091,,500000
+False,Goods,,Bone Guard,,,9000000.0,,30.0,14.0,,,,300000,,642857.1429
+False,Goods,,Deep-sea Treasure,Obtain from Deep-sea Ballad's Super Reward,,,TBA,30.0,14.0,,,,#VALUE!,,#VALUE!
+Oven,,,,,,,,,,,,,,,
+False,Oven,,Classic Oven,,,4400.0,,8.0,,32.0,,,550,64,68.75
+False,Oven,,Clay Oven,,200.0,45000.0,,16.0,,58.0,,,2812.5,116,387.9310345
+False,Oven,,Fine Oven,,540.0,115000.0,,26.0,,95.0,Customer: Fox,,4423.076923,190,605.2631579
+False,Oven,,Ornate Oven,,3250.0,920000.0,,40.0,,160.0,Customer: Fox,,23000,320,2875
+False,Oven,,Composite Stove,Customer: Alpaca,,13900000.0,,220.0,,300.0,,,63181.81818,600,23166.66667
+False,Oven,,Mutant Stove,Customer: Alpaca,,16500000.0,,300.0,,380.0,,,55000,760,21710.52632
+False,Oven,,Submarine Stove,,,24500000.0,,300.0,,400.0,,,81666.66667,800,30625
+False,Oven,,Apple Oven,,,8800000.0,,160.0,,280.0,,,55000,560,15714.28571
+False,Oven,,Large Firewood Stove,,30000.0,7200000.0,,128.0,,240.0,,,56250,480,15000
+False,Oven,,Cherry Cake,Sold During Children's Day Event,,2400000.0,,26.0,,70.0,,,92307.69231,140,17142.85714
+False,Oven,,Wonderful Oven,,100000.0,40000000.0,,400.0,,500.0,,,100000,1000,40000
+False,Oven,,Beep-beep Oven,,100.0,10800000.0,,160.0,,280.0,,,67500,560,19285.71429
+False,Oven,,Mini Kingdom,Sold During Christmas Event,,2400000.0,,20.0,,280.0,,,120000,560,4285.714286
+False,Oven,,Half-Cooked Palate,Sold During Children's Day Event,,6000000.0,,100.0,,220.0,,,60000,440,13636.36364
+False,Oven,,Marble Oven,,,7500000.0,,125.0,,240.0,,,60000,480,15625
+False,Oven,,Eternal Oven,,,17500000.0,,230.0,,400.0,,,76086.95652,800,21875
+False,Oven,,Misty Jade,Sold During Chinese New Year Event,,13000000.0,,120.0,,280.0,,,108333.3333,560,23214.28571
+False,Oven,,Small Rotisseries,Complete Aromatic Acorn 1-Star Judging,,,148.0,32.0,,130.0,,,4.625,260,0.5692307692
+False,Oven,,Honeypot Oven,Sold During Children's Day Event,,9000000.0,,130.0,,230.0,,,69230.76923,460,19565.21739
+False,Oven,,Brick Baking Oven,,,9000000.0,,150.0,,240.0,,,60000,480,18750
+False,Oven,,Baking Research ,,,15000000.0,,225.0,,400.0,,,66666.66667,800,18750
+False,Oven,,Magic Blast-quet,Complete Aromatic Acorn 1-Star Judging,,,165.0,28.0,,150.0,,,5.892857143,300,0.55
+False,Oven,,Christmas Eve Surprise,Sold During Christmas Event,,4300000.0,,35.0,,300.0,,,122857.1429,600,7166.666667
+False,Oven,,Houslet Oven,,,10000000.0,,150.0,,320.0,,,66666.66667,640,15625
+False,Oven,,Spiral Conch Stove,Obtain from Deep-Sea Ballad's Super Reward,,,TBA,28.0,,150.0,,,#VALUE!,300,#VALUE!
+Kitchen Rack,,,,,,,,,,,,,,,
+False,Kitchen Rack,,Simple Rope,,,6200.0,,9.0,7.0,,,,688.8888889,,885.7142857
+False,Kitchen Rack,,Wooden Rack,,,32000.0,,11.0,9.0,,,,2909.090909,,3555.555556
+False,Kitchen Rack,,Fine Rack,,360.0,105000.0,,26.0,12.0,,,,4038.461538,,8750
+False,Kitchen Rack,,Advanced Rack,,1850.0,695000.0,,40.0,16.0,,,,17375,,43437.5
+False,Kitchen Rack,,Woodsy Rack,,21500.0,17400000.0,,320.0,18.0,,,,54375,,966666.6667
+False,Kitchen Rack,,Flag of Spoils,,30500.0,20000000.0,,380.0,22.0,,,,52631.57895,,909090.9091
+False,Kitchen Rack,,Oar Rack,,20000.0,9300000.0,,180.0,15.0,,,,51666.66667,,620000
+False,Kitchen Rack,,Banana Hanger,,18000.0,12400000.0,,270.0,14.0,,,,45925.92593,,885714.2857
+False,Kitchen Rack,,Smoked Meat Rack,,25000.0,10800000.0,,228.0,12.0,,,,47368.42105,,900000
+False,Kitchen Rack,,Colorful Rack,Sold During Children's Day Event,,3000000.0,,30.0,10.0,,,,100000,,300000
+False,Kitchen Rack,,Stable Rack,,75000.0,18000000.0,,190.0,20.0,,,,94736.84211,,900000
+False,Kitchen Rack,,Nail Rack,,,14000000.0,,280.0,14.0,,,,50000,,1000000
+False,Kitchen Rack,,Spider Silk Rack,,,2000000.0,,80.0,12.0,,,,25000,,166666.6667
+False,Kitchen Rack,,Starlight Wish,Sold During Christmas Event,,3200000.0,,26.0,10.0,,,,123076.9231,,320000
+False,Kitchen Rack,,Fantastical Stairs,,,9800000.0,,170.0,10.0,,,,57647.05882,,980000
+False,Kitchen Rack,,Inky Elegance,,,22000000.0,,280.0,26.0,,,,78571.42857,,846153.8462
+False,Kitchen Rack,,Joyous Celebrations,Sold During Chinese New Year Event,,980000.0,,6.0,8.0,,,,163333.3333,,122500
+False,Kitchen Rack,,Of Flowers and Pearls,Complete Aromatic Acorn 1-Star Judging,,,118.0,32.0,14.0,,,,3.6875,,8.428571429
+False,Kitchen Rack,,Summer Blooms,Sold During Children's Day Event,,6600000.0,,90.0,18.0,,,,73333.33333,,366666.6667
+False,Kitchen Rack,,Wheat Rack,,,11800000.0,,205.0,10.0,,,,57560.97561,,1180000
+False,Kitchen Rack,,Curvy Musical Notes,,,19600000.0,,300.0,17.0,,,,65333.33333,,1152941.176
+False,Kitchen Rack,,Winged Poetry,Complete Aromatic Acorn 1-Star Judging,,,120.0,35.0,13.0,,,,3.428571429,,9.230769231
+False,Kitchen Rack,,Candy cane Rack,Sold During Christmas Event,,TBA,,40.0,11.0,,,,#VALUE!,,#VALUE!
+False,Kitchen Rack,,Intertwined Hearts,,,15000000.0,,45.0,15.0,,,,333333.3333,,1000000
+False,Kitchen Rack,,Boundless Tide,Obtain from Deep-Sea Ballad's Super Reward,,,TBA,35.0,13.0,,,,#VALUE!,,#VALUE!
+Cabinet,,,,,,,,,,,,,,,
+False,Cabinet,,Simple Log,,,5500.0,,8.0,,30.0,,,687.5,60,91.66666667
+False,Cabinet,,Casual Wooden Cabinets,,150.0,38500.0,,16.0,,55.0,,,2406.25,110,350
+False,Cabinet,,Fine Cabinets,,600.0,110000.0,,26.0,,80.0,,,4230.769231,160,687.5
+False,Cabinet,,Elegant Cabinets,,2350.0,705000.0,,45.0,,140.0,Customer: Chocolate Border Collie,,15666.66667,280,2517.857143
+False,Cabinet,,Blue Rhapsody,,22500.0,24000000.0,,500.0,,320.0,,,48000,640,37500
+False,Cabinet,,Scrumptious Dinner,,28500.0,28000000.0,,600.0,,380.0,"Customer: Yorkie Dad, Pink Piggy",,46666.66667,760,36842.10526
+False,Cabinet,,Starfish Cabinet,,34500.0,33000000.0,,700.0,,450.0,,,47142.85714,900,36666.66667
+False,Cabinet,,Fruity Cabinet,,20000.0,11000000.0,,260.0,,300.0,,,42307.69231,600,18333.33333
+False,Cabinet,,Reunion Cabinet,,40000.0,9900000.0,,188.0,,120.0,,,52659.57447,240,41250
+False,Cabinet,,Crispy Cone,Sold During Children's Day Event,,2800000.0,,28.0,,80.0,,,100000,160,17500
+False,Cabinet,,Star Delicacies,,120000.0,48000000.0,,440.0,,80.0,,,109090.9091,160,300000
+False,Cabinet,,Steam Adventure,,,12500000.0,,260.0,,300.0,,,48076.92308,600,20833.33333
+False,Cabinet,,Little Bear Afternoon Tea,Sold During Christmas Event,,5000000.0,,46.0,,100.0,,,108695.6522,200,25000
+False,Cabinet,,Classic Still Life Table,,,9000000.0,,165.0,,260.0,,,54545.45455,520,17307.69231
+False,Cabinet,,Crystal Glass Cabinet,,,32000000.0,,300.0,,480.0,,,106666.6667,960,33333.33333
+False,Cabinet,,Compendium of Materia Medica,Sold During Chinese New Year Event,,9000000.0,,80.0,,220.0,,,112500,440,20454.54545
+False,Cabinet,,Fantastical Sewing Table,Complete Aromatic Acorn 2-Star Judging,,,175.0,36.0,,110.0,,,4.861111111,220,0.7954545455
+False,Cabinet,,Sweet Summer,Sold During Children's Day Event,,6000000.0,,85.0,,180.0,,,70588.23529,360,16666.66667
+False,Cabinet,,Caramel Wheat,,,10800000.0,,200.0,,260.0,,,54000,520,20769.23077
+False,Cabinet,,Chains and Butterflies,,,18000000.0,,290.0,,440.0,,,62068.96552,880,20454.54545
+False,Cabinet,,Slumberous Dreamland,Complete Aromatic Acorn 2-Star Judging,,,190.0,35.0,,130.0,,,5.428571429,260,0.7307692308
+False,Cabinet,,Candlelight Dream,Sold During Christmas Event,,6600000.0,,60.0,,120.0,,,110000,240,27500
+False,Cabinet,,Macaron Workstation,,,13000000.0,,100.0,,300.0,,,130000,600,21666.66667
+False,Cabinet,,Gilded Antique Cabinet,Obtain from Deep-Sea Ballad's Super Reward,,,TBA,35.0,,130.0,,,#VALUE!,260,#VALUE!
+Fridge,,,,,,,,,,,,,,,
+False,Fridge,,Preserving Jar,,,8500.0,,10.0,9.0,,,,850,,944.4444444
+False,Fridge,,Old-fashioned Fridge,,280.0,68000.0,,20.0,11.0,,,,3400,,6181.818182
+False,Fridge,,Pretty Fridge,,1000.0,155000.0,,35.0,14.0,,Customer: Beaver,,4428.571429,,11071.42857
+False,Fridge,,High-End Fridge,,3800.0,1450000.0,,60.0,18.0,,Customer: Penguin,,24166.66667,,80555.55556
+False,Fridge,,Concealing Lamp,,3000.0,650000.0,,28.0,12.0,,,,23214.28571,,54166.66667
+False,Fridge,,Reverie Fridge,Letter: Newspaper 4,,13050000.0,,300.0,50.0,,"Customer: Yorkie Mom, Pink Piggy",,43500,,261000
+False,Fridge,,Blue-white Fridge,,40000.0,20450000.0,,300.0,55.0,,,,68166.66667,,371818.1818
+False,Fridge,,Avocado Fridge,,35000.0,17000000.0,,290.0,28.0,,,,58620.68966,,607142.8571
+False,Fridge,,90's Fridge,,45000.0,16000000.0,,268.0,28.0,,,,59701.49254,,571428.5714
+False,Fridge,,Taste of Fairy Tales,Sold During Children's Day Event,,3800000.0,,36.0,12.0,,,,105555.5556,,316666.6667
+False,Fridge,,Potion Fridge,,110000.0,34000000.0,,380.0,65.0,,,,89473.68421,,523076.9231
+False,Fridge,,Unkown Journey,,,20000000.0,,300.0,28.0,,,,66666.66667,,714285.7143
+False,Fridge,,Grumpy Fridge,Sold During Christmas Event,,6000000.0,,52.0,16.0,,,,115384.6154,,375000
+False,Fridge,,Elegant Vibe,,,13500000.0,,210.0,14.0,,,,64285.71429,,964285.7143
+False,Fridge,,Nightshade Trove,,,9000000.0,,165.0,14.0,,,,54545.45455,,642857.1429
+False,Fridge,,Treasures of the Rail,Sold During Chinese New Year Event,,8500000.0,,160.0,16.0,,,,53125,,531250
+False,Fridge,,Penguin Blast Chiller,Complete Aromatic Acorn 1-Star Judging,,,158.0,48.0,16.0,,,,3.291666667,,9.875
+False,Fridge,,Golden Flavor,Sold During Children's Day Event,,8500000.0,,125.0,22.0,,,,68000,,386363.6364
+False,Fridge,,Sea Salt Refrigerator,,,26000000.0,,250.0,14.0,,,,104000,,1857142.857
+False,Fridge,,Big-eared Chiller,,,27000000.0,,370.0,23.0,,,,72972.97297,,1173913.043
+False,Fridge,,Midnight Chime,Complete Aromatic Acorn 1-star Judging,,,165.0,50.0,15.0,,,,3.3,,11
+False,Fridge,,Frozen Gingerbread,Sold During Christmas Event,,7700000.0,,65.0,18.0,,,,118461.5385,,427777.7778
+False,Fridge,,Crispy Sweet Delicacy,,,30000000.0,,180.0,18.0,,,,166666.6667,,1666666.667
+False,Fridge,,Underwater Oval Cabinet,Obtain from Deep-Sea Ballad's Super Reward,,,TBA,50.0,15.0,,,,#VALUE!,,#VALUE!
+Counter,,,,,,,,,,,,,,,
+False,Counter,,Log Counter,,,6800.0,,9.0,,34.0,,,755.5555556,68,100
+False,Counter,,Fine Counter,,,48000.0,,18.0,,60.0,,,2666.666667,120,400
+False,Counter,,Elegant Counter,,580.0,120000.0,,28.0,,105.0,,,4285.714286,210,571.4285714
+False,Counter,,Advanced Counter,,3400.0,1150000.0,,45.0,,170.0,Customer: Merle Border Collie,,25555.55556,340,3382.352941
+False,Counter,,The Days of Old,,10000.0,7700000.0,,160.0,,240.0,"Customer: Squirrel, Alaska",,48125,480,16041.66667
+False,Counter,,Mushroom Love,,25000.0,30000000.0,,600.0,,350.0,Customer: Squirrel,,50000,700,42857.14286
+False,Counter,,Mutant Counter ,Recipe: Snail Noodles,,35000000.0,,700.0,,380.0,,,50000,760,46052.63158
+False,Counter,,Yacht Counter,,90000.0,37000000.0,,700.0,,400.0,,,52857.14286,800,46250
+False,Counter,,Fruity Counter,,30000.0,13600000.0,,275.0,,200.0,,,49454.54545,400,34000
+False,Counter,,Practical Counter,,35000.0,12800000.0,,260.0,,180.0,,,49230.76923,360,35555.55556
+False,Counter,,Sweet Counter,Sold During Children's Day Event,,3200000.0,,32.0,,100.0,,,100000,200,16000
+False,Counter,,Tidy Counter,,140000.0,58000000.0,,600.0,,540.0,,,96666.66667,1080,53703.7037
+False,Counter,,Screw Counter,,,15000000.0,,270.0,,200.0,,,55555.55556,400,37500
+False,Counter,,Hiccup Counter,,,7000000.0,,120.0,,150.0,,,58333.33333,300,23333.33333
+False,Counter,,Cozy Counter,Sold During Christmas Event,,4600000.0,,42.0,,120.0,,,109523.8095,240,19166.66667
+False,Counter,,Blended Counter,,,15000000.0,,230.0,,320.0,,,65217.3913,640,23437.5
+False,Counter,,Gloomy Counter,,,38000000.0,,320.0,,500.0,,,118750,1000,38000
+False,Counter,,Bluestone Table,Sold During Chinese New Year Event,,11500000.0,,100.0,,250.0,,,115000,500,23000
+False,Counter,,Magical Counter,Complete Aromatic Acorn 1-Star Judging,,,155.0,36.0,,140.0,,,4.305555556,280,0.5535714286
+False,Counter,,Countryside Style,Sold During Children's Day Event,,7000000.0,,95.0,,190.0,,,73684.21053,380,18421.05263
+False,Counter,,Popping Counter,,,18500000.0,,275.0,,320.0,,,67272.72727,640,28906.25
+False,Counter,,Bubbly March,,,31000000.0,,410.0,,540.0,,,75609.7561,1080,28703.7037
+False,Counter,,Illusory Dream,Complete Aromatic Acorn 1-Star Judging,,,160.0,35.0,,150.0,,,4.571428571,300,0.5333333333
+False,Counter,,Cinnamon Symphony,Sold During Christmas Event,,5000000.0,,45.0,,140.0,,,111111.1111,280,17857.14286
+False,Counter,,Woodsy Counter,,,19500000.0,,120.0,,420.0,,,162500,840,23214.28571
+False,Counter,,Long Curvy Cabinet,Obtain from Deep-Sea Ballad's Super Reward,,,TBA,36.0,,150.0,,,#VALUE!,300,#VALUE!
+Eggy the Handyman (Upgrades),,,,,,,,,,,,,,,
+False,Staff,,Eggy,Have worked 5 min,,8000.0,,2.0,,50.0,,,4000,100.0,
+False,Staff,,Eggy,Have worked 10 min,,4500.0,,2.0,,25.0,,,2250,50.0,
+False,Staff,,Eggy,Have worked 16 min,,5500.0,,2.0,,25.0,,,2750,50.0,
+False,Staff,,Eggy,Have worked 25 min,,6500.0,,2.0,,25.0,,,3250,50.0,
+False,Staff,,Eggy,Have worked 35 min,,7500.0,,2.0,,25.0,,,3750,50.0,
+False,Staff,,Eggy,Have worked 46 min,,8500.0,,2.0,,25.0,,,4250,50.0,
+False,Staff,,Eggy,Have worked 1hr,,9500.0,,2.0,,25.0,,,4750,50.0,
+False,Staff,,Eggy,Have worked 1hr 15 min,,10500.0,,2.0,,25.0,,,5250,50.0,
+False,Staff,,Eggy,Have worked 1hr 31 min,,11500.0,,2.0,,25.0,,,5750,50.0,
+False,Staff,,Eggy,Have worked 1hr 50 min,,12500.0,,2.0,,25.0,,,6250,50.0,
+False,Staff,,Eggy,Have worked 2hrs 10 min,,13500.0,,2.0,,25.0,,,6750,50.0,
+False,Staff,,Eggy,Have worked 2hrs 15 min,,17500.0,,2.0,,25.0,,,8750,50.0,
+False,Staff,,Eggy,Have worked 2hrs 38 min,,27000.0,,2.0,,25.0,,,13500,50.0,
+False,Staff,,Eggy,Have worked 3hrs 3 min,,47000.0,,2.0,,25.0,,,23500,50.0,
+False,Staff,,Eggy,Hve worked 3hrs 28 min,,60000.0,,2.0,,25.0,,,30000,50.0,
+False,Staff,,Eggy,Have worked 3hrs 53 min,,75000.0,,4.0,,40.0,,,18750,80.0,
+False,Staff,,Eggy,Have worked 4hrs 18 min,,90000.0,,4.0,,40.0,,,22500,80.0,
+False,Staff,,Eggy,Have worked 4hrs 43 min,,105000.0,,4.0,,40.0,,,26250,80.0,
+False,Staff,,Eggy,Have worked 5hr 8min,,120000.0,,4.0,,40.0,,,30000,80.0,
+False,Staff,,Eggy,Have worked 5hrs 33 min,,125000.0,,4.0,,40.0,,,31250,80.0,
+False,Staff,,Eggy,Have worked 5hrs 58 min,,150000.0,,4.0,,40.0,,,37500,80.0,
+False,Staff,,Eggy,Have worked 6hrs 23 min,,165000.0,,4.0,,40.0,,,41250,80.0,
+False,Staff,,Eggy,Have worked 6hrs 48 min,,180000.0,,4.0,,40.0,,,45000,80.0,
+False,Staff,,Eggy,Have worked 7hrs 13 min,,195000.0,,4.0,,40.0,,,48750,80.0,
+False,Staff,,Eggy,,,210000.0,,4.0,,40.0,,,52500,80.0,
+Total CPM (Passive),,,,,,,,,,,,,"0/2,299 Cod/min",,
+Total CPM (Active),,,,,,,,,,,,,"0/36,698 Cod/min",,
+STATS,Total Stars Earned,"0/32,359",Total Price (Cod) Spent,"0/2,518,718,250",Total Price (Diamonds) Spent,"0/2,589",Total Cod/min Earned from Eggy,0/0,,,,,,,

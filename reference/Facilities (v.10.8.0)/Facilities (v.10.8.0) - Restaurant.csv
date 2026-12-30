@@ -1,0 +1,470 @@
+﻿Unlocked Facilities,,0,Yet-to-Unlock Facilities,,423,Staff Upgrades,,0/25,,,,,CPM: Cod Per Minute,,
+Bought,Facility,Picture,Name,Requirements ,Required Star Rating,Price (Cod),Price (Diamonds),Increases Rating,Increases Tips - CPM (Passive),Effect,Unlocks,,ROI Stars (Price/Stars),CPM (Active),ROI CPM (Price/CPM)
+Last Updated: 29/Jan/2024,,,Latest Version: v10.8.0.g,,,,,,,,,,,,
+Tip Desk,,,,,,,,,,,,,,,
+False,Tip Desk,,Stone Bowl,,,1000.0,,3.0,5.0,"+10,000 Cod increased tip cap",,,333.3333333,,200
+False,Tip Desk,,Savings Jar,,130.0,14000.0,,6.0,,"+25,000 Cod increased tip cap",,,2333.333333,,
+False,Tip Desk,,Piggy Bank,,240.0,88000.0,,12.0,,"+40,000 Cod increased tip cap",,,7333.333333,,
+False,Tip Desk,,Cash Register,,900.0,200000.0,,32.0,,"+65,000 Cod increased tip cap",,,6250,,
+False,Tip Desk,,Reverie Register,,6600.0,1520000.0,,140.0,,"+180,000 Cod increased tip cap",,,10857.14286,,
+False,Tip Desk,,Pumpkin Tip Desk,,3000.0,540000.0,,32.0,,"+80,000 Cod increased tip cap",,,16875,,
+False,Tip Desk,,Chimney Counter,Sold During Christmas Event,30000.0,4500000.0,,35.0,,"+200,000 Cod increased tip cap",,,128571.4286,,
+False,Tip Desk,,Abacus Counter,,35000.0,5000000.0,,50.0,,"+200,000 Cod increased tip cap",,,100000,,
+False,Tip Desk,,Seashell Counter,,80000.0,21000000.0,,160.0,,"+220,000 Cod increased tip cap",Customer: Moon Rabbit,,131250,,
+False,Tip Desk,,Cod under the Sun,Sold During Children's Day Event,,1000000.0,,38.0,,"+100,000 Cod increased tip cap",Customer: Capybara,,26315.78947,,
+False,Tip Desk,,Cashier Cart,,,2000000.0,,25.0,,"+30,000 Cod increased tip cap",,,80000,,
+False,Tip Desk,,Celestial Scales,,120000.0,35000000.0,,220.0,,"+300,000 Cod increased tip cap",,,159090.9091,,
+False,Tip Desk,,Precious Collection,,,1800000.0,,10.0,,"+25,000 Cod increased tip cap",,,180000,,
+False,Tip Desk,,Ghost Treasure Chest,,,5000000.0,,40.0,,"+100,000 Cod increased tip cap",,,125000,,
+False,Tip Desk,,Treasure Pot,,,12000000.0,,80.0,,"+180,000 Cod increased tip cap",,,150000,,
+False,Tip Desk,,Ding Dong Counter,Complete Aromatic Acorn 1-Star Judging,,,145.0,16.0,,"+50,000 Cod increased tip cap",,,9.0625,,
+False,Tip Desk,,Treasure Cashier,,,1800000.0,,8.0,,"+23,000 Cod increased tip cap",,,225000,,
+False,Tip Desk,,Nocturnal Tip Desk,,,800000.0,,42.0,,"+85,000 Cod increased tip cap",,,19047.61905,,
+False,Tip Desk,,Ice Crystal Tip Desk,Sold During Christmas Event,,1200000.0,,46.0,,"+60,000 Cod increased tip cap",,,26086.95652,,
+False,Tip Desk,,Twisted Honeypot,Sold During Children's Day Event,,2200000.0,,46.0,,"+180,000 Cod increased tip cap",,,47826.08696,,
+False,Tip Desk,,Dozing Dragon Treasure Trove,Complete Aromatic Acorn 1-Star Judging,,,175.0,16.0,,"+50,000 Cod increased tip cap",,,10.9375,,
+False,Tip Desk,,Delicious Baskets of Bread,,,2100000.0,,10.0,,"+23,000 Cod increased tip cap",,,210000,,
+False,Tip Desk,,Magical Stars Counter,,,3600000.0,,15.0,,"+40,000 Cod increased tip cap",,,240000,,
+False,Tip Desk,,Jade Dragon's Treasure Cabinet,Sold During Chinese New Year Event,,1500000.0,,45.0,,"+90,000 Cod increased tip cap",,,33333.33333,,
+False,Tip Desk,,Mysterious Droplets,Obtain from Deep-sea Ballad's Super Reward,,,TBA,16.0,,"+50,000 Cod increased tip cap",,,#VALUE!,,
+False,Tip Desk,,Aqua Tip Desk,,,2300000.0,,50.0,,"+100,000 Cod increased tip cap",,,46000,,
+False,Tip Desk,,Clairvoyant Tip Desk,,,1000000.0,,48.0,,"+90,000 Cod increased tip cap",,,20833.33333,,
+False,Tip Desk,,Platfrom Tip Desk,Sold During Christmas Event,,5800000.0,,52.0,,"+400,000 Cod increased tip cap",,,111538.4615,,
+False,Tip Desk,,Festive Lantern Tip Desk,Sold During Chinese New Year Event,,15000000.0,,92.0,,"+250,000 Cod increased tip cap",,,163043.4783,,
+Table 1,,,,,,,,,,,,,,,
+False,Table 1,,Small Stump,,,150.0,,3.0,4.0,,,,50,,37.5
+False,Table 1,,Small Table,,100.0,9000.0,,5.0,4.0,,,,1800,,2250
+False,Table 1,,Elegant Table,,260.0,62000.0,,8.0,7.0,,,,7750,,8857.142857
+False,Table 1,,VIP Table,,950.0,140000.0,,10.0,11.0,,,,14000,,12727.27273
+False,Table 1,,Blue Dream,,7000.0,800000.0,,220.0,13.0,,,,3636.363636,,61538.46154
+False,Table 1,,Mushroom Table,,20000.0,4000000.0,,480.0,15.0,,,,8333.333333,,266666.6667
+False,Table 1,,Spiderwebbed Table,,3500.0,750000.0,,80.0,12.0,,,,9375,,62500
+False,Table 1,,Jack-o'-Lantern,,25000.0,1550000.0,,200.0,15.0,,,,7750,,103333.3333
+False,Table 1,,Concealing Table,,,460000.0,,230.0,15.0,,,,2000,,30666.66667
+False,Table 1,,Mirrored Table,,,2000000.0,,80.0,17.0,,,,25000,,117647.0588
+False,Table 1,,Mahjong Table,,35000.0,6000000.0,,100.0,17.0,,,,60000,,352941.1765
+False,Table 1,,Sailor Table,,45000.0,8000000.0,,120.0,20.0,,,,66666.66667,,400000
+False,Table 1,,Chocolate Dream,Sold During Children's Day Event,,240000.0,,12.0,,,,,20000,,
+False,Table 1,,Strawberry Candy Table,,5000.0,900000.0,,20.0,,,,,45000,,
+False,Table 1,,Christmas Round Table,Sold During Christmas Event,,1600000.0,,30.0,,,,,53333.33333,,
+False,Table 1,,Divination Table,,60000.0,10000000.0,,140.0,22.0,,,,71428.57143,,454545.4545
+False,Table 1,,Mysterious Iron Trunk,,,1000000.0,,15.0,,,,,66666.66667,,
+False,Table 1,,Tulip Table,Complete Aromatic Acorn Entrance Exam,,4000000.0,,2.0,4.0,,,,2000000,,1000000
+False,Table 1,,Flower Field Stroll,,,1500000.0,,35.0,15.0,,,,42857.14286,,100000
+False,Table 1,,Castle Table,,,900000.0,,100.0,13.0,,,,9000,,69230.76923
+False,Table 1,,Snowflake Table,Sold During Christmas Event,,2000000.0,,25.0,,,,,80000,,
+False,Table 1,,Wintry Hills Stone Table,Sold During Chinese New Year Event,,4000000.0,,90.0,,,,,44444.44444,,
+False,Table 1,,Summer Excrusion,Sold During Children's Day Event,,600000.0,,22.0,5.0,,,,27272.72727,,120000
+False,Table 1,,Verdant Murmurs,Complete Aromatic Acorn Entrance Exam,,4500000.0,,2.0,4.0,,,,2250000,,1125000
+False,Table 1,,Milky Toast,,,1800000.0,,42.0,15.0,,,,42857.14286,,120000
+False,Table 1,,Romance Project,,,1200000.0,,25.0,10.0,,,,48000,,120000
+False,Table 1,,Violet Rhapsody,,,3000000.0,,60.0,25.0,,,,50000,,120000
+False,Table 1,,Seashell Table,Obtain from Deep-sea Ballad's Normal Reward,,TBA,,2.0,4.0,,,,#VALUE!,,#VALUE!
+False,Table 1,,Butter Chocolate Table,,,3000000.0,,95.0,,,,,31578.94737,,
+False,Table 1,,Happy Round Table,,,1200000.0,,120.0,15.0,,,,10000,,80000
+False,Table 1,,Delicious Gingerbread Table,Sold During Christmas Event,,3500000.0,,34.0,,,,,102941.1765,,
+False,Table 1,,Sounds of Ancient Rhyme,Sold During Chinese New Year Event,,5500000.0,,100.0,,,,,55000,,
+Table 2,,,,,,,,,,,,,,,
+False,Table 2,,Small Stump,,,200.0,,3.0,4.0,,,,66.66666667,,50
+False,Table 2,,Small Table,,110.0,12000.0,,5.0,4.0,,,,2400,,3000
+False,Table 2,,Elegant Table,,280.0,67000.0,,8.0,7.0,,,,8375,,9571.428571
+False,Table 2,,VIP Table,,1000.0,160000.0,,10.0,11.0,,,,16000,,14545.45455
+False,Table 2,,Blue Dream,,7500.0,1200000.0,,220.0,13.0,,,,5454.545455,,92307.69231
+False,Table 2,,Mushroom Table,,22000.0,5000000.0,,480.0,15.0,,,,10416.66667,,333333.3333
+False,Table 2,,Spiderwebbed Table,,30000.0,2200000.0,,240.0,18.0,,,,9166.666667,,122222.2222
+False,Table 2,,Jack-o'-Lantern,,35000.0,3200000.0,,250.0,20.0,,,,12800,,160000
+False,Table 2,,Concealing Table,,25000.0,1900000.0,,230.0,18.0,,,,8260.869565,,105555.5556
+False,Table 2,,Mirrored Table,,30000.0,4100000.0,,85.0,16.0,,,,48235.29412,,256250
+False,Table 2,,Mahjong Table,,45000.0,7000000.0,,105.0,17.0,,,,66666.66667,,411764.7059
+False,Table 2,,Sailor Table,,50000.0,9000000.0,,120.0,20.0,,,,75000,,450000
+False,Table 2,,Chocolate Dream,Sold During Children's Day Event,,280000.0,,12.0,,,,,23333.33333,,
+False,Table 2,,Strawberry Candy Table,,6000.0,1200000.0,,22.0,,,,,54545.45455,,
+False,Table 2,,Christmas Round Table,Sold During Christmas Event,,1900000.0,,32.0,,,,,59375,,
+False,Table 2,,Divination Table,,65000.0,12000000.0,,145.0,24.0,,,,82758.62069,,500000
+False,Table 2,,Mysterious Iron Trunk,,,1500000.0,,20.0,,,,,75000,,
+False,Table 2,,Tulip Table,Complete Aromatic Acorn Entrance Exam,,4400000.0,,2.0,4.0,,,,2200000,,1100000
+False,Table 2,,Flower Field Stroll,,,2000000.0,,35.0,15.0,,,,57142.85714,,133333.3333
+False,Table 2,,Caslte Table,,,1500000.0,,100.0,13.0,,,,1,,115384.6154
+False,Table 2,,Snowflake Table,Sold During Christmas Event,,2500000.0,,25.0,,,,,100000,,
+False,Table 2,,Wintry Hills Stone Table,Sold During Chinese New Year Event,,5000000.0,,90.0,,,,,55555.55556,,
+False,Table 2,,Summer Excrusion,Sold During Children's Day Event,,1000000.0,,22.0,5.0,,,,45454.54545,,200000
+False,Table 2,,Verdant Murmurs,Complete Aromatic Acorn Entrance Exam,,5000000.0,,2.0,4.0,,,,2500000,,1250000
+False,Table 2,,Milky Toast,,,2400000.0,,42.0,15.0,,,,57142.85714,,160000
+False,Table 2,,Romance Project,,,1600000.0,,25.0,10.0,,,,64000,,160000
+False,Table 2,,Violet Rhapsody,,,4000000.0,,60.0,25.0,,,,66666.66667,,160000
+False,Table 2,,Seashell Table,Obtain from Deep-sea Ballad's Normal Reward,,TBA,,2.0,4.0,,,,#VALUE!,,#VALUE!
+False,Table 2,,Butter Chocolate Table,,,3200000.0,,95.0,,,,,33684.21053,,
+False,Table 2,,Happy Round Table,,,2800000.0,,120.0,15.0,,,,23333.33333,,186666.6667
+False,Table 2,,,Sold During Christmas Event,,4000000.0,,36.0,,,,,111111.1111,,
+False,Table 2,,Sounds of Ancient Rhyme,Sold During Chinese New Year Event,,6500000.0,,100.0,,,,,65000,,
+Table 3,,,,,,,,,,,,,,,
+False,Table 3,,Small Stump,,,600.0,,3.0,4.0,,,,200,,150
+False,Table 3,,Small Table,,120.0,16000.0,,5.0,4.0,,,,3200,,4000
+False,Table 3,,Elegant Table,,300.0,70000.0,,8.0,7.0,,,,8750,,10000
+False,Table 3,,VIP Table,,1050.0,180000.0,,10.0,11.0,,,,18000,,16363.63636
+False,Table 3,,Blue Dream,,8000.0,1600000.0,,220.0,13.0,,,,7272.727273,,123076.9231
+False,Table 3,,Mushroom Table,,24000.0,5800000.0,,480.0,15.0,,,,12083.33333,,386666.6667
+False,Table 3,,Spiderwebbed Table,,32000.0,5200000.0,,240.0,14.0,,,,21666.66667,,371428.5714
+False,Table 3,,Jack-o'-Lantern,,36000.0,5700000.0,,250.0,15.0,,,,22800,,380000
+False,Table 3,,Concealing Table,,28000.0,4700000.0,,230.0,12.0,,,,20434.78261,,391666.6667
+False,Table 3,,Mirrored Table,,30000.0,5100000.0,,90.0,18.0,,,,56666.66667,,283333.3333
+False,Table 3,,Mahjong Table,,45000.0,7500000.0,,110.0,20.0,,,,68181.81818,,375000
+False,Table 3,,Sailor Table,,55000.0,9500000.0,,125.0,22.0,,,,76000,,431818.1818
+False,Table 3,,Chocolate Dream,Sold During Children's Day Event,,320000.0,,12.0,,,,,26666.66667,,
+False,Table 3,,Strawberry Candy Table,,7000.0,1500000.0,,24.0,,,,,62500,,
+False,Table 3,,Christmas Round Table,Sold During Christmas Event,,2200000.0,,34.0,,,,,64705.88235,,
+False,Table 3,,Divination Table,,70000.0,14000000.0,,150.0,26.0,,,,93333.33333,,538461.5385
+False,Table 3,,Mysterious Iron Trunk,,,2000000.0,,25.0,,,,,80000,,
+False,Table 3,,Tulip Table,Complete Aromatic Acorn Entrance Exam,,4800000.0,,2.0,4.0,,,,2400000,,1200000
+False,Table 3,,Flower Field Stroll,,,2500000.0,,35.0,15.0,,,,71428.57143,,166666.6667
+False,Table 3,,Castle Table,,,3000000.0,,100.0,13.0,,,,1,,230769.2308
+False,Table 3,,Snowflake Table,Sold During Christmas Event,,3000000.0,,25.0,,,,,120000,,
+False,Table 3,,Wintry Hills Stone Table,Sold During Chinese New Year Event,,6000000.0,,90.0,,,,,66666.66667,,
+False,Table 3,,Summer Excrusion,Sold During Children's Day Event,,1400000.0,,22.0,5.0,,,,63636.36364,,280000
+False,Table 3,,Verdant Murmurs,Complete Aromatic Acorn Entrance Exam,,5500000.0,,2.0,4.0,,,,2750000,,1375000
+False,Table 3,,Milky Toast,,,3000000.0,,42.0,15.0,,,,71428.57143,,200000
+False,Table 3,,Romance Project,,,2000000.0,,25.0,10.0,,,,80000,,200000
+False,Table 3,,Violet Rhapsody,,,5000000.0,,60.0,25.0,,,,83333.33333,,200000
+False,Table 3,,Seashell Table,Obtain from Deep-sea Ballad's Normal Reward,,TBA,,,,,,,#VALUE!,,#VALUE!
+False,Table 3,,Butter Chocolate Table,,,3500000.0,,95.0,,,,,36842.10526,,
+False,Table 3,,Happy Round Table,,,4400000.0,,120.0,15.0,,,,36666.66667,,293333.3333
+False,Table 3,,,Sold During Christmas Event,,4500000.0,,36.0,,,,,125000,,
+False,Table 3,,Sounds of Ancient Rhyme,Sold During Chinese New Year Event,,7500000.0,,100.0,,,,,75000,,
+Plant,,,,,,,,,,,,,,,
+False,Plant,,Wild Fern,,,1200.0,,4.0,5.0,,Customer: Mouse,,300,,240
+False,Plant,,Houseplant,,120.0,11000.0,,8.0,7.0,,,,1375,,1571.428571
+False,Plant,,Cactus,,300.0,75000.0,,16.0,10.0,,,,4687.5,,7500
+False,Plant,,Lux Shade,,1800.0,340000.0,,20.0,14.0,,Customer: Husky,,17000,,24285.71429
+False,Plant,,Mushroom Forest,Letter: Insta Pup's Letter,,4200000.0,,320.0,30.0,,"Customer: Wood-chuckin' Beaver, Yorkie Mom",,13125,,140000
+False,Plant,,Tree of Despair,Recipe: Iced Lemon Tea,,820000.0,,50.0,15.0,,"Customer: Brown Horse, Yorkie Dad, Pink Piggy",,16400,,54666.66667
+False,Plant,,Christmas Tree,Sold During Christmas Event,,800000.0,,50.0,15.0,,,,16000,,53333.33333
+False,Plant,,Rock Garden,,,830000.0,,50.0,15.0,,,,16600,,55333.33333
+False,Plant,,Tropical Coconut,,75000.0,23000000.0,,150.0,20.0,,,,153333.3333,,1150000
+False,Plant,,Botanical Ferris Wheel,Sold During Children's Day Event,,3500000.0,,52.0,8.0,,,,67307.69231,,437500
+False,Plant,,Sweet and Sour Lemon Tree,,,2400000.0,,20.0,6.0,,,,120000,,400000
+False,Plant,,Greenhouse Rose,,90000.0,40000000.0,,230.0,34.0,,,,173913.0435,,1176470.588
+False,Plant,,Lightbulb Tree,,,3000000.0,,10.0,6.0,,,,300000,,500000
+False,Plant,,Fragrant Screen,,,18000000.0,,50.0,16.0,,,,360000,,1125000
+False,Plant,,Green Party Tree,Complete Aromatic Acorn 2-Star Judging,,,120.0,18.0,6.0,,,,6.666666667,,20
+False,Plant,,Artistic Vine,,,2200000.0,,12.0,7.0,,,,183333.3333,,314285.7143
+False,Plant,,Rose Blessing,,,1200000.0,,55.0,16.0,,,,21818.18182,,75000
+False,Plant,,Exquisite Christmas Tree,Sold During Christmas Event,,1600000.0,,75.0,18.0,,,,21333.33333,,88888.88889
+False,Plant,,Floral Cat Tree,Sold During Children's Day Event,,TBA,,130.0,16.0,,,,#VALUE!,,#VALUE!
+False,Plant,,Blossoming Mirror,Complete Aromatic Acorn 2-Star Judging,,,135.0,18.0,6.0,,,,7.5,,22.5
+False,Plant,,Memory Door,,,2600000.0,,15.0,7.0,,,,173333.3333,,371428.5714
+False,Plant,,Butterfly Appeal,,,4400000.0,,25.0,12.0,,,,176000,,366666.6667
+False,Plant,,Snowy Landscape,Sold During Chinese New Year Event,,2500000.0,,65.0,20.0,,,,38461.53846,,125000
+False,Plant,,Blue Coral Tree,Obtain from Deep-sea Ballad's Normal Reward,,,TBA,18.0,6.0,,,,#VALUE!,,#VALUE!
+False,Plant,,Melodious Piano,,,3000000.0,,75.0,24.0,,,,40000,,125000
+False,Plant,,Dream Aloft,,,1500000.0,,60.0,20.0,,,,25000,,75000
+False,Plant,,Birdie Tree House,Sold During Christmas Event,,TBA,,82.0,20.0,,,,#VALUE!,,#VALUE!
+False,Plant,,Overhanging Asiatic Apples,Sold During Chinese New Year Event,,TBA,,72.0,18.0,,,,#VALUE!,,#VALUE!
+Dessert Bar,,,,,,,,,,,,,,,
+False,Dessert Bar,,Fruit Platter,,,2000.0,,9.0,,+40 Cod/Purchase,Customer: Spotted Deer,,222.2222222,200,10
+False,Dessert Bar,,Afternoon Tea Table,,,52000.0,,18.0,,+70 Cod/Purchase,,,2888.888889,350,148.5714286
+False,Dessert Bar,,Lavish Cakes,,380.0,125000.0,,28.0,,+110 Cod/Purchase,Customer: Berry Hedgehog,,4464.285714,550,227.2727273
+False,Dessert Bar,,Patisserie Counter,,1200.0,380000.0,,50.0,,+160 Cod/Purchase,Customer: Fennec Fox,,7600,800,475
+False,Dessert Bar,,Candy Hearts Cabinet,Letter: Alice's Storybook 2,,6600000.0,,140.0,,+300 Cod/Purchase,,,47142.85714,1500,4400
+False,Dessert Bar,,Monster Dessert,,,7300000.0,,160.0,,+320 Cod/Purchase,"Customer: Brown Horse, Yorkie Mom",,45625,1600,4562.5
+False,Dessert Bar,,Heartwarming Winter,Sold During Christmas Event,50000.0,10000000.0,,180.0,,+340 Cod/Purchase,,,55555.55556,1700,5882.352941
+False,Dessert Bar,,Pastry Table,,60000.0,13500000.0,,190.0,,+350 Cod/Purchase,,,71052.63158,1750,7714.285714
+False,Dessert Bar,,See Breeze Dessert,,80000.0,38500000.0,,250.0,,+390 Cod/Purchase,,,154000,1950,19743.58974
+False,Dessert Bar,,Cooling Summer,Sold During Children's Day Event,,480000.0,,24.0,,+180 Cod/Purchase,,,20000,900,533.3333333
+False,Dessert Bar,,Fruit Cart,,,600000.0,,18.0,,+140 Cod/Purchase,,,33333.33333,700,857.1428571
+False,Dessert Bar,,Delicious Magic,,120000.0,58000000.0,,320.0,,+500 Cod/Purchase,,,181250,2500,23200
+False,Dessert Bar,,Mechanical Heart,,,3500000.0,,120.0,,+140 Cod/Purchase,,,29166.66667,700,5000
+False,Dessert Bar,,Graceful Table,,,22000000.0,,200.0,,+400 Cod/Purchase,,,110000,2000,11000
+False,Dessert Bar,,Sweet Dreams,Sold During Children's Day Event,,6500000.0,,110.0,,+260 Cod/Purchase,,,59090.90909,1300,5000
+False,Dessert Bar,,Energetic Sweetness,Complete Aromatic Acorn 1-Star Judging,,,150.0,30.0,,+140 Cod/Purchase,,,5,700,0.2142857143
+False,Dessert Bar,,Hues of Sweetness,,,2400000.0,,20.0,,+65 Cod/Purchase,,,120000,325,7384.615385
+False,Dessert Bar,,Midnight Invitation,,,9000000.0,,160.0,,+300 Cod/Purchase,,,56250,1500,6000
+False,Dessert Bar,,Snow-white Fluffy Cabinet,Sold During Christmas Event,,8000000.0,,160.0,,+320 Cod/Purchase,,,50000,1600,5000
+False,Dessert Bar,,Sprout Counter,Sold During Children's Day Event,,8000000.0,,120.0,,+260 Cod/Purchase,,,66666.66667,1300,6153.846154
+False,Dessert Bar,,Hypnotic Sigh,Complete Aromatic Acorn 1-Star Judging,,,155.0,30.0,,+140 Cod/Purchase,,,5.166666667,700,0.2214285714
+False,Dessert Bar,,Fluffy Bread Counter,,,2800000.0,,25.0,,+65 Cod/Purchase,,,112000,325,8615.384615
+False,Dessert Bar,,Delicious Trap,,,4800000.0,,35.0,,+120 Cod/Purchase,,,137142.8571,600,8000
+False,Dessert Bar,,Fragrant Ink,Sold During Chinese New Year Event,,18500000.0,,175.0,,+320 Cod/Purchase,,,105714.2857,1600,11562.5
+False,Dessert Bar,,Sweet Cascade,Obtain from Deep-sea Ballad's Super Reward,,,TBA,30.0,,+140 Cod/Purchase,,,#VALUE!,700,#VALUE!
+False,Dessert Bar,,Macaron Memories,,,3800000.0,,185.0,,+330 Cod/Purchase,,,20540.54054,1650,2303.030303
+False,Dessert Bar,,Saccharine Carnival,,,11000000.0,,175.0,,+320 Cod/Purchase,,,62857.14286,1600,6875
+False,Dessert Bar,,Tasty Carriage,Sold During Christmas Event,,18000000.0,,200.0,,+360 Cod/Purchase,,,90000,1800,10000
+False,Dessert Bar,,Donut Peach Forest,Sold During Chinese New Year Event,,16500000.0,,185.0,,+360 Cod/Purchase,,,89189.18919,1800,9166.666667
+Table 4,,,,,,,,,,,,,,,
+False,Table 4,,Small Stump,,,4000.0,,3.0,4.0,,,,1333.333333,,1000
+False,Table 4,,Small Table,,130.0,23000.0,,5.0,4.0,,,,4600,,5750
+False,Table 4,,Elegant Table,,320.0,85000.0,,8.0,7.0,,,,10625,,12142.85714
+False,Table 4,,VIP Table,,1100.0,200000.0,,10.0,11.0,,,,20000,,18181.81818
+False,Table 4,,Blue Dream,,8500.0,2000000.0,,220.0,13.0,,,,9090.909091,,153846.1538
+False,Table 4,,Mushroom Table,,26000.0,6700000.0,,480.0,15.0,,,,13958.33333,,446666.6667
+False,Table 4,,Spiderwebbed Table,,35000.0,7400000.0,,240.0,19.0,,,,30833.33333,,389473.6842
+False,Table 4,,Jack-o'-Lantern,,40000.0,7800000.0,,250.0,21.0,,,,31200,,371428.5714
+False,Table 4,,Concealing Table,,30000.0,7200000.0,,230.0,17.0,,,,31304.34783,,423529.4118
+False,Table 4,,Mirrored Table,,30000.0,6100000.0,,95.0,22.0,,,,64210.52632,,277272.7273
+False,Table 4,,Mahjong Table,,45000.0,8000000.0,,115.0,23.0,,,,69565.21739,,347826.087
+False,Table 4,,Sailor Table,,60000.0,10000000.0,,130.0,25.0,,,,76923.07692,,400000
+False,Table 4,,Chocolate Dream,Sold During Children's Day Event,,360000.0,,12.0,,,,,30000,,
+False,Table 4,,Strawberry Candy Table,,8000.0,1800000.0,,28.0,,,,,64285.71429,,
+False,Table 4,,Christmas Round Table,Sold During Christmas Event,,2500000.0,,36.0,,,,,69444.44444,,
+False,Table 4,,Divination Table,,75000.0,16000000.0,,155.0,28.0,,,,103225.8065,,571428.5714
+False,Table 4,,Mysterious Iron Trunk,,,2500000.0,,30.0,,,,,83333.33333,,
+False,Table 4,,Tulip Table,Complete Aromatic Acorn Entrance Exam,,5200000.0,,2.0,4.0,,,,2600000,,1300000
+False,Table 4,,Flower Field Stroll,,,3000000.0,,35.0,15.0,,,,85714.28571,,200000
+False,Table 4,,Castle Table,,,4500000.0,,100.0,13.0,,,,45000,,346153.8462
+False,Table 4,,Snowflake Table,Sold During Christmas Event,,3500000.0,,25.0,,,,,140000,,
+False,Table 4,,Wintry Hills Stone Table,Sold During Chinese New Year Event,,7000000.0,,90.0,,,,,77777.77778,,
+False,Table 4,,Summer Excrusion,Sold During Children's Day Event,,1800000.0,,22.0,5.0,,,,81818.18182,,360000
+False,Table 4,,Verdant Murmurs,Complete Aromatic Acorn Entrance Exam,,6000000.0,,2.0,4.0,,,,3000000,,1500000
+False,Table 4,,Milky Toast,,,3600000.0,,42.0,15.0,,,,85714.28571,,240000
+False,Table 4,,Romance Project,,,2400000.0,,25.0,10.0,,,,96000,,240000
+False,Table 4,,Violet Rhapsody,,,6000000.0,,60.0,25.0,,,,100000,,240000
+False,Table 4,,Seashell Table,Obtain from Deep-sea Ballad's Normal Reward,,TBA,,2.0,4.0,,,,#VALUE!,,#VALUE!
+False,Table 4,,Butter Chocolate Table,,,3800000.0,,95.0,,,,,40000,,
+False,Table 4,,Happy Round Table,,,6000000.0,,120.0,15.0,,,,50000,,400000
+False,Table 4,,Sounds of Ancient Rhyme,Sold During Christmas Event,,5000000.0,,40.0,,,,,125000,,
+False,Table 4,,Sounds of Ancient Rhyme,Sold During Chinese New Year Event,,8500000.0,,100.0,,,,,85000,,
+Table 5,,,,,,,,,,,,,,,
+False,Table 5,,Small Stump,,,48000.0,,3.0,4.0,,,,16000,,12000
+False,Table 5,,Small Table,,140.0,28000.0,,5.0,4.0,,,,5600,,7000
+False,Table 5,,Elegant Table,,340.0,90000.0,,8.0,7.0,,,,11250,,12857.14286
+False,Table 5,,VIP Table,,1150.0,220000.0,,10.0,11.0,,,,22000,,20000
+False,Table 5,,Blue Dream,,9000.0,2400000.0,,220.0,13.0,,,,10909.09091,,184615.3846
+False,Table 5,,Mushroom Table,,28000.0,8000000.0,,480.0,15.0,,,,16666.66667,,533333.3333
+False,Table 5,,Spiderwebbed Table,,40000.0,9200000.0,,240.0,25.0,,,,38333.33333,,368000
+False,Table 5,,Jack-o'-Lantern,,45000.0,9600000.0,,250.0,28.0,,,,38400,,342857.1429
+False,Table 5,,Concealing Table,,35000.0,8500000.0,,230.0,17.0,,,,36956.52174,,500000
+False,Table 5,,Mirrored Table,,35000.0,7000000.0,,100.0,24.0,,,,70000,,291666.6667
+False,Table 5,,Mahjong Table,,50000.0,9000000.0,,120.0,25.0,,,,75000,,360000
+False,Table 5,,Sailor Table,,65000.0,12000000.0,,135.0,26.0,,,,88888.88889,,461538.4615
+False,Table 5,,Chocolate Dream,Sold During Children's Day Event,,400000.0,,12.0,,,,,33333.33333,,
+False,Table 5,,Strawberry Candy Table,,9000.0,2100000.0,,30.0,,,,,70000,,
+False,Table 5,,Christmas Round Table,Sold During Christmas Event,,2800000.0,,38.0,,,,,73684.21053,,
+False,Table 5,,Divination Table,,80000.0,18000000.0,,160.0,30.0,,,,112500,,600000
+False,Table 5,,Mysterious Iron Trunk,,,3000000.0,,35.0,,,,,85714.28571,,
+False,Table 5,,Tulip Table,Complete Aromatic Acorn Entrance Exam,,5600000.0,,2.0,4.0,,,,2800000,,1400000
+False,Table 5,,Flower Field Stroll,,,3500000.0,,35.0,15.0,,,,100000,,233333.3333
+False,Table 5,,Castle Table,,,6500000.0,,100.0,13.0,,,,65000,,500000
+False,Table 5,,Snowflake Table,Sold During Christmas Event,,4000000.0,,25.0,,,,,160000,,
+False,Table 5,,Wintry Hills Stone Table,Sold During Chinese New Year Event,,8000000.0,,90.0,,,,,88888.88889,,
+False,Table 5,,Summer Excrusion,Sold During Children's Day Event,,2200000.0,,22.0,5.0,,,,100000,,440000
+False,Table 5,,Verdant Murmurs,Complete Aromatic Acorn Entrance Exam,,6500000.0,,2.0,4.0,,,,3250000,,1625000
+False,Table 5,,Milky Toast,,,4200000.0,,42.0,15.0,,,,100000,,280000
+False,Table 5,,Romance Project,,,2800000.0,,25.0,10.0,,,,112000,,280000
+False,Table 5,,Violet Rhapsody,,,7000000.0,,60.0,25.0,,,,116666.6667,,280000
+False,,,Seashell Table,Obtain from Deep-sea Ballad's Normal Reward,,TBA,,2.0,4.0,,,,#VALUE!,,#VALUE!
+False,,,Butter Chocolate Table,,,4100000.0,,95.0,,,,,43157.89474,,
+False,,,Happy Round Table,,,7600000.0,,120.0,15.0,,,,63333.33333,,506666.6667
+False,,,Sounds of Ancient Rhyme,Sold During Christmas Event,,5500000.0,,42.0,,,,,130952.381,,
+False,,,Sounds of Ancient Rhyme,Sold During Chinese New Year Event,,9500000.0,,100.0,,,,,95000,,
+Table 6,,,,,,,,,,,,,,,
+False,Table 6,,Small Stump,,,7600.0,,3.0,4.0,,,,2533.333333,,1900
+False,Table 6,,Small Table,,150.0,35000.0,,5.0,4.0,,,,7000,,8750
+False,Table 6,,Elegant Table,,360.0,95000.0,,8.0,7.0,,,,11875,,13571.42857
+False,Table 6,,VIP Table,,1200.0,240000.0,,10.0,11.0,,,,24000,,21818.18182
+False,Table 6,,Blue Dream,,9500.0,2800000.0,,220.0,13.0,,,,12727.27273,,215384.6154
+False,Table 6,,Mushroom Table,,30000.0,9000000.0,,480.0,15.0,,,,18750,,600000
+False,Table 6,,Spiderwebbed Table,,40000.0,11500000.0,,240.0,19.0,,,,47916.66667,,605263.1579
+False,Table 6,,Jack-o'-Lantern,,45000.0,13800000.0,,250.0,25.0,,,,55200,,552000
+False,Table 6,,Concealing Table,,35000.0,9300000.0,,230.0,17.0,,,,40434.78261,,547058.8235
+False,Table 6,,Mirrored Table,,35000.0,8300000.0,,90.0,26.0,,,,92222.22222,,319230.7692
+False,Table 6,,Mahjong Table,,50000.0,12000000.0,,130.0,28.0,,,,92307.69231,,428571.4286
+False,Table 6,,Sailor Table,,68000.0,13500000.0,,140.0,30.0,,,,96428.57143,,450000
+False,Table 6,,Chocolate Dream,Sold During Children's Day Event,,440000.0,,12.0,,,,,36666.66667,,
+False,Table 6,,Strawberry Candy Table,,10000.0,2400000.0,,32.0,,,,,75000,,
+False,Table 6,,Christmas Round Table,Sold During Christmas Event,,3100000.0,,40.0,,,,,77500,,
+False,Table 6,,Divination Table,,85000.0,20000000.0,,165.0,32.0,,,,121212.1212,,625000
+False,Table 6,,Mysterious Iron Trunk,,,3500000.0,,40.0,,,,,87500,,
+False,Table 6,,Tulip Table,Complete Aromatic Acorn Entrance Exam,,6000000.0,,2.0,4.0,,,,3000000,,1500000
+False,Table 6,,Flower Field Stroll,,,4000000.0,,35.0,15.0,,,,114285.7143,,266666.6667
+False,Table 6,,Castle Table,,,8000000.0,,100.0,13.0,,,,80000,,615384.6154
+False,Table 6,,Snowflake Table,Sold During Christmas Event,,4500000.0,,25.0,,,,,180000,,
+False,Table 6,,Wintry Hills Stone Table,Sold During Chinese New Year Event,,9000000.0,,90.0,,,,,100000,,
+False,Table 6,,Summer Excrusion,Sold During Children's Day Event,,2600000.0,,22.0,5.0,,,,118181.8182,,520000
+False,Table 6,,Verdant Murmurs,Complete Aromatic Acorn Entrance Exam,,7000000.0,,2.0,4.0,,,,3500000,,1750000
+False,Table 6,,Milky Toast,,,4800000.0,,42.0,15.0,,,,114285.7143,,320000
+False,Table 6,,Romance Project,,,3200000.0,,25.0,10.0,,,,128000,,320000
+False,Table 6,,Violet Rhapsody,,,8000000.0,,60.0,25.0,,,,133333.3333,,320000
+False,Table 6,,Seashell Table,Obtain from Deep-sea Ballad's Normal Rewards,,TBA,,2.0,4.0,,,,#VALUE!,,#VALUE!
+False,Table 6,,Butter Chocolate Table,,,4000000.0,,95.0,,,,,42105.26316,,
+False,Table 6,,Happy Round Table,,,9200000.0,,120.0,15.0,,,,76666.66667,,613333.3333
+False,Table 6,,Sounds of Ancient Rhyme,Sold During Christmas Event,,6000000.0,,44.0,,,,,136363.6364,,
+False,Table 6,,Sounds of Ancient Rhyme,Sold During Chinese New Year Event,,10500000.0,,100.0,,,,,105000,,
+Mat,,,,,,,,,,,,,,,
+False,Mat,,Green Grass,,,1500.0,,2.0,4.0,,,,750,,375
+False,Mat,,Blanket,,100.0,9500.0,,4.0,5.0,,,,2375,,1900
+False,Mat,,Cute Fleece,,220.0,45000.0,,8.0,8.0,,,,5625,,5625
+False,Mat,,Oval Mat,,700.0,210000.0,,16.0,12.0,,Customer: Black Lab,,13125,,17500
+False,Mat,,Cozy Round Rug,,11000.0,3000000.0,,200.0,18.0,,,,15000,,166666.6667
+False,Mat,,Poker Rug,,36000.0,9900000.0,,900.0,80.0,,,,11000,,123750
+False,Mat,,Fur Carpet,Recipe: Avocado Sandwich,,9800000.0,,600.0,60.0,,,,16333.33333,,163333.3333
+False,Mat,,Carpet of Wealth,,40000.0,15000000.0,,250.0,70.0,,,,60000,,214285.7143
+False,Mat,,Sailor Mat,Recipe: Fried Potato,,9400000.0,,180.0,60.0,,,,52222.22222,,156666.6667
+False,Mat,,Paw Prints and Chocolate,Sold During Children's Day Event,,45000.0,,6.0,4.0,,,,7500,,11250
+False,Mat,,Orange Mat,,,3000000.0,,20.0,7.0,,,,150000,,428571.4286
+False,Mat,,Knitted Carpet,,60000.0,24000000.0,,280.0,80.0,,,,85714.28571,,300000
+False,Mat,,Map Mat,,,3200000.0,,10.0,6.0,,,,320000,,533333.3333
+False,Mat,,Old Sweater Mat,Sold During Christmas Event,,800000.0,,6.0,4.0,,,,133333.3333,,200000
+False,Mat,,Octagonal Mat,,,1800000.0,,8.0,4.0,,,,225000,,450000
+False,Mat,,Candy Tales,Sold During Children's Day Event,,1500000.0,,30.0,14.0,,,,50000,,107142.8571
+False,Mat,,Secret Language of Flowers,Complete Aromatic Acorn Entrance Exam,,,35.0,12.0,5.0,,,,2.916666667,,7
+False,Mat,,Soft Palette,,,1200000.0,,10.0,4.0,,,,120000,,300000
+False,Mat,,Spiderweb Carpet,,,10500000.0,,180.0,30.0,,,,58333.33333,,350000
+False,Mat,,Bell Rug,Sold During Christmas Event,,400000.0,,6.0,4.0,,,,66666.66667,,100000
+False,Mat,,Scholarly Aura,Sold During Chinese New Year Event,,8500000.0,,80.0,50.0,,,,106250,,170000
+False,Mat,,Stump Carpet,Sold During Children's Day Event,,TBA,,28.0,8.0,,,,#VALUE!,,#VALUE!
+False,Mat,,Musing Mirror,Complete Aromatic Acorn Entrance Exam,,,40.0,12.0,5.0,,,,3.333333333,,8
+False,Mat,,Aromatic Cheese Carpet,,,1500000.0,,12.0,4.0,,,,125000,,375000
+False,Mat,,Funny face Carpet,,,2400000.0,,28.0,8.0,,,,85714.28571,,300000
+False,Mat,,Ocean Blue Woolen Run,Obtain from Deep-sea Ballad's Normal Reward,,,TBA,12.0,5.0,,,,#VALUE!,,#VALUE!
+False,Mat,,Bone Puppy,,,3000000.0,,100.0,45.0,,,,30000,,66666.66667
+False,Mat,,Puckish Pumpkin,,,13000000.0,,185.0,35.0,,,,70270.27027,,371428.5714
+False,Mat,,Gingerbread Man  Mat,Sold During Christmas Event,,TBA,,8.0,4.0,,,,#VALUE!,,#VALUE!
+False,Mat,,Banana Leaf,Sold During Chinese New Year Event,,9600000.0,,92.0,55.0,,,,104347.8261,,174545.4545
+Curtains,,,,,,,,,,,,,,,
+False,Curtains,,Wooden Blinds,,,2100.0,,5.0,3.0,,,,420,,700
+False,Curtains,,Cloth Curtain,,150.0,19500.0,,10.0,5.0,,,,1950,,3900
+False,Curtains,,Rustic Curtain,,320.0,75000.0,,18.0,8.0,,Customer: Lop-Eared Rabbit,,4166.666667,,9375
+False,Curtains,,Lux Red Curtain,,1300.0,265000.0,,25.0,12.0,,Customer: Corgi,,10600,,22083.33333
+False,Curtains,,Blue Folding Curtain,Letter: Alice's Storybook 1,,4900000.0,,100.0,14.0,,Customer: Little Lion,,49000,,350000
+False,Curtains,,Dreams of Tattered Leaves,Letter: Alice's Storybook 1,,6800000.0,,300.0,28.0,,Customer: Little Lion,,22666.66667,,242857.1429
+False,Curtains,,Starry Fantasy,,26000.0,9000000.0,,700.0,66.0,,Customer: Abi,,12857.14286,,136363.6364
+False,Curtains,,Spiderweb ,Letter: Beaver's Letter 2,,12000000.0,,860.0,75.0,,,,13953.48837,,160000
+False,Curtains,,Christmas Wind Chimes,Sold During Christmas Event,15000.0,6400000.0,,120.0,20.0,,,,53333.33333,,320000
+False,Curtains,,Blue Cloth Curtains,,20000.0,8400000.0,,130.0,30.0,,,,64615.38462,,280000
+False,Curtains,,Seashell Wind Chime,,35000.0,12000000.0,,135.0,32.0,,,,88888.88889,,375000
+False,Curtains,,Sweet Kiss,Sold During Children's Day Event,,300000.0,,15.0,6.0,,,,20000,,50000
+False,Curtains,,Orange Curtain,,,500000.0,,10.0,7.0,,,,50000,,71428.57143
+False,Curtains,,Soft Weave,,,18000000.0,,150.0,35.0,,,,120000,,514285.7143
+False,Curtains,,Pure White Lace,,,5800000.0,,36.0,10.0,,,,161111.1111,,580000
+False,Curtains,,Patchwork Curtain,Complete Aromatic Acorn Entrance Exam,,,35.0,22.0,5.0,,,,1.590909091,,7
+False,Curtains,,Pure Mementos,,,2800000.0,,24.0,8.0,,,,116666.6667,,350000
+False,Curtains,,Crazy Banquet,,,13500000.0,,200.0,34.0,,,,67500,,397058.8235
+False,Curtains,,Snowflake Flurry,Sold During Christmas Event,,550000.0,,20.0,10.0,,,,27500,,55000
+False,Curtains,,Flowers in the Fog,Sold During Chinese New Year,,3000000.0,,30.0,8.0,,,,100000,,375000
+False,Curtains,,Summer Sprouts,Sold During Children's Day Event,,3300000.0,,54.0,12.0,,,,61111.11111,,275000
+False,Curtains,,Dreamland Drapes,Complete Aromatic Acorn Entrance Exam,,,40.0,22.0,5.0,,,,1.818181818,,8
+False,Curtains,,Yellow Silk Curtain,,,3300000.0,,30.0,8.0,,,,110000,,412500
+False,Curtains,,Heart Strung Beads,,,6000000.0,,45.0,15.0,,,,133333.3333,,400000
+False,Curtains,,Jellyfish See-through Curtian,Obtain from Deep-sea Ballad's Normal Reward,,,TBA,22.0,5.0,,,,#VALUE!,,#VALUE!
+False,Curtains,,Gentle Wind Chines,,,5000000.0,,50.0,,,,,100000,,
+False,Curtains,,Warm Memories,,,6000000.0,,45.0,,,,,133333.3333,,
+False,Curtains,,Glee Striped Drapery,,,15000000.0,,210.0,38.0,,,,71428.57143,,394736.8421
+False,Curtains,,Christmas Curtain,Sold During Christmas Event,30000.0,TBA,,140.0,25.0,,,,#VALUE!,,#VALUE!
+False,Curtains,,Draped Veil,Sold During Chinese New Year,,TBA,,120.0,16.0,,,,#VALUE!,,#VALUE!
+Wall Decor,,,,,,,,,,,,,,,
+False,Wall Decor,,Freehand Scribbles,,,2600.0,,6.0,4.0,,,,433.3333333,,650
+False,Wall Decor,,Cute Sketch,,,22000.0,,12.0,6.0,,Customer: Striped Jackal,,1833.333333,,3666.666667
+False,Wall Decor,,Celebrity Chef,,400.0,98000.0,,22.0,9.0,,Customer: Ostrich,,4454.545455,,10888.88889
+False,Wall Decor,,Trophy Wall,,1600.0,405000.0,,34.0,13.0,,,,11911.76471,,31153.84615
+False,Wall Decor,,Hanging Honors,,14000.0,7900000.0,,480.0,30.0,,,,16458.33333,,263333.3333
+False,Wall Decor,,Halloween Streamers,,14000.0,60000.0,,17.0,12.0,,,,3529.411765,,5000
+False,Wall Decor,,Winter Snowscape,Sold During Christmas Event,,500000.0,,25.0,10.0,,,,20000,,50000
+False,Wall Decor,,Year of the Rat Painting,,,1280000.0,,40.0,15.0,,,,32000,,85333.33333
+False,Wall Decor,,Ocean Fishing Net,,20000.0,5400000.0,,40.0,18.0,,,,135000,,300000
+False,Wall Decor,,Sweet View,Sold During Children's Day Event,,660000.0,,33.0,5.0,,,,20000,,132000
+False,Wall Decor,,Fruit Gathering,,,5200000.0,,30.0,8.0,,,,173333.3333,,650000
+False,Wall Decor,,Star Gazing,,,8000000.0,,60.0,24.0,,,,133333.3333,,333333.3333
+False,Wall Decor,,Soaring Airship,,,6000000.0,,40.0,10.0,,,,150000,,600000
+False,Wall Decor,,Haunted Magic Mirror,,,1200000.0,,15.0,6.0,,,,80000,,200000
+False,Wall Decor,,Posting Blossoms,,,6800000.0,,48.0,12.0,,,,141666.6667,,566666.6667
+False,Wall Decor,,Sweet Express Train,Sold During Children's Day Event,,3000000.0,,40.0,6.0,,,,75000,,500000
+False,Wall Decor,,Beloved Item,Complete Aromatic Acorn Entrance Exam,,,38.0,28.0,11.0,,,,1.357142857,,3.454545455
+False,Wall Decor,,Window Scenery,,,1400000.0,,25.0,5.0,,,,56000,,280000
+False,Wall Decor,,Rose of Truth,,,6000000.0,,100.0,16.0,,,,60000,,375000
+False,Wall Decor,,Snowball Bridge,Sold During Christmas Event,,650000.0,,28.0,12.0,,,,23214.28571,,54166.66667
+False,Wall Decor,,Hive Display Cabinet,Sold During Children's Day Event,,4500000.0,,70.0,14.0,,,,64285.71429,,321428.5714
+False,Wall Decor,,Daybreak Sword,Complete Aromatic Acorn Entrance Exam,,,45.0,28.0,11.0,,,,1.607142857,,4.090909091
+False,Wall Decor,,Inspiration Window,,,1700000.0,,18.0,5.0,,,,94444.44444,,340000
+False,Wall Decor,,Musical Notes Impact,,,2800000.0,,28.0,9.0,,,,100000,,311111.1111
+False,Wall Decor,,Wintry Vase,Sold During Chinese New Year,,10000000.0,,110.0,18.0,,,,90909.09091,,555555.5556
+False,Wall Decor,,Balanced Candlestick,Obtain from Deep-sea Ballad's Normal Reward,,,TBA,28.0,11.0,,,,#VALUE!,,#VALUE!
+False,Wall Decor,,Moment of Afternoon Tea,,,3200000.0,,120.0,18.0,,,,26666.66667,,177777.7778
+False,Wall Decor,,Exclusive Fragrance,,,3600000.0,,110.0,15.0,,,,32727.27273,,240000
+False,Wall Decor,,Spontaneous Showcase,,,8000000.0,,110.0,15.0,,,,72727.27273,,533333.3333
+False,Wall Decor,,Wintry Night's Journey,Sold During Christmas Event,,850000.0,,30.0,14.0,,,,28333.33333,,60714.28571
+False,Wall Decor,,Springtime Paper Kite,Sold During Chinese New Year,,8500000.0,,45.0,14.0,,,,188888.8889,,607142.8571
+Coffee Bar,,,,,,,,,,,,,,,
+False,Coffee Bar,,Casual Log,,,8000.0,,12.0,,+80 Cod/Purchase,Customer: Sheep,,666.6666667,400,20
+False,Coffee Bar,,Fine Wooden Table,,150.0,65000.0,,24.0,,+110 Cod/Purchase,Customer: Wolf,,2708.333333,550,118.1818182
+False,Coffee Bar,,Elegant Cafe,,420.0,135000.0,,32.0,,+150 Cod/Purchase,Customer: Border Collie,,4218.75,750,180
+False,Coffee Bar,,VIP Treatment,,1800.0,450000.0,,60.0,,+200 Cod/Purchase,Customer: Rescue Dog,,7500,1000,450
+False,Coffee Bar,,Magic Coffee Bar,,1350.0,270000.0,,29.0,,+160 Cod/Purchase,,,9310.344828,800,337.5
+False,Coffee Bar,,Reverie Coffee Bar,,75000.0,26500000.0,,125.0,,+220 Cod/Purchase,Customer: Yorkie Pup,,212000,1100,24090.90909
+False,Coffee Bar,,Grand Piano,Sold During Christmas Event,68000.0,27000000.0,,100.0,,+210 Cod/Purchase,,,270000,1050,25714.28571
+False,Coffee Bar,,Antique Tea Table,,,3500000.0,,45.0,,+180 Cod/Purchase,,,77777.77778,900,3888.888889
+False,Coffee Bar,,Octopus Coffee,,80000.0,28500000.0,,130.0,,+200 Cod/Purchase,,,219230.7692,1000,28500
+False,Coffee Bar,,Rainbow Teahouse,Sold During Children's Day Event,,650000.0,,33.0,,+200 Cod/Purchase,,,19696.9697,1000,650
+False,Coffee Bar,,Fruit Coffee,,,16000000.0,,80.0,,+200 Cod/Purchase,,,200000,1000,16000
+False,Coffee Bar,,Magic Afternoon Tea,,140000.0,38000000.0,,160.0,,+260 Cod/Purchase,,,237500,1300,29230.76923
+False,Coffee Bar,,Coffee Research Bar,,,18000000.0,,80.0,,+200 Cod/Purchase,,,225000,1000,18000
+False,Coffee Bar,,Fawn's Coffee Table,Complete Aromatic Acorn 1-Star Judging,,,160.0,36.0,,+180 Cod/Purchase,,,4.444444444,900,0.1777777778
+False,Coffee Bar,,Classical Rhapsody,,,6800000.0,,70.0,,+130 Cod/Purchase,,,97142.85714,650,10461.53846
+False,Coffee Bar,,Ancient Castle's Covenant,,,750000.0,,30.0,,+135 Cod/Purchase,,,25000,675,1111.111111
+False,Coffee Bar,,Polar Rest,Sold During Christmas Event,,14000000.0,,55.0,,+170 Cod/Purchase,,,254545.4545,850,16470.58824
+False,Coffee Bar,,Fireside Teamaking,Sold During Chinese New Year Event,,11000000.0,,100.0,,+150 Cod/Purchase,,,110000,750,14666.66667
+False,Coffee Bar,,Sweet Interchange,Sold During Children's Day Event,,1500000.0,,34.0,,+180 Cod/Purchase,,,44117.64706,900,1666.666667
+False,Coffee Bar,,Dream Factory,Complete Aromatic Acorn 1-Star Judging,,,185.0,36.0,,+180 Cod/Purchase,,,5.138888889,900,0.2055555556
+False,Coffee Bar,,Wheaty Customization,,,10000000.0,,125.0,,+150 Cod/Purchase,,,80000,750,13333.33333
+False,Coffee Bar,,Lost in Caffeine,,,14000000.0,,135.0,,+240 Cod/Purchase,,,103703.7037,1200,11666.66667
+False,Coffee Bar,,Octave Coffee Bar,Obtain from Deep-sea Ballad's Super Reward,,,TBA,36.0,,+180 Cod/Purchase,,,#VALUE!,900,#VALUE!
+False,Coffee Bar,,Chocolate Time,,,13000000.0,,120.0,,+150 Cod/Purchase,,,108333.3333,750,17333.33333
+False,Coffee Bar,,Wondrous Coffee Cart,,,800000.0,,32.0,,+140 Cod/Purchase,,,25000,700,1142.857143
+False,Coffee Bar,,Platform Coffee,Sold During Christmas Event,720000.0,32000000.0,,120.0,,+220 Cod/Purchase,,,266666.6667,1100,29090.90909
+False,Coffee Bar,,Joyful Spring Rain,Sold During Chinese New Year Event,,13000000.0,,100.0,,+150 Cod/Purchase,,,130000,750,17333.33333
+Bar,,,,,,,,,,,,,,,
+False,Bar,,Bamboo Keg,,,5800.0,,10.0,,+60 Cod/Purchase,,,580,300,19.33333333
+False,Bar,,Draft Beer Keg,,,57000.0,,20.0,,+90 Cod/Purchase,,,2850,450,126.6666667
+False,Bar,,German Beer Keg,,440.0,150000.0,,30.0,,+130 Cod/Purchase,,,5000,650,230.7692308
+False,Bar,,Fine Liquor,,2000.0,600000.0,,55.0,,+180 Cod/Purchase,"Customer: Dachshund, Cheshire Cat, Scotch Collie",,10909.09091,900,666.6666667
+False,Bar,,Magic Drink,,1400.0,330000.0,,25.0,,+150 Cod/Purchase,,,13200,750,440
+False,Bar,,Reverie Bar,Letter: Eggy's Diary 6,,31000000.0,,680.0,,+220 Cod/Purchase,Customer: Bean,,45588.23529,1100,28181.81818
+False,Bar,,Mr. Snowman,Sold During Christmas Event,,32000000.0,,38.0,,+140 Cod/Purchase,,,842105.2632,700,45714.28571
+False,Bar,,Sake Pool,Recipe: Sycee Dumplings,,25000000.0,,280.0,,+200 Cod/Purchase,,,89285.71429,1000,25000
+False,Bar,,Conch Brew,,75000.0,36000000.0,,300.0,,+250 Cod/Purchase,,,120000,1250,28800
+False,Bar,,Pastel Love,Sold During Children's Day Event,,800000.0,,40.0,,+180 Cod/Purchase,,,20000,900,888.8888889
+False,Bar,,Pineapple Beer,,,11000000.0,,180.0,,+180 Cod/Purchase,,,61111.11111,900,12222.22222
+False,Bar,,Rose Wine,,150000.0,48000000.0,,350.0,,+240 Cod/Purchase,,,137142.8571,1200,40000
+False,Bar,,Tipsy Steam,,,12000000.0,,60.0,,+180 Cod/Purchase,,,200000,900,13333.33333
+False,Bar,,Bubble Party,Complete Aromatic Acorn 1-Star Judging,,,145.0,34.0,,+150 Cod/Purchase,,,4.264705882,170,0.8529411765
+False,Bar,,Floral Wine,,,8800000.0,,105.0,,+150 Cod/Purchase,,,83809.52381,750,11733.33333
+False,Bar,,Moonlight Aria,,,900000.0,,38.0,,+160 Cod/Purchase,,,23684.21053,800,1125
+False,Bar,,Snowy NIght Gift,Sold During Christmas Event,,18000000.0,,70.0,,+185 Cod/Purchase,,,257142.8571,925,19459.45946
+False,Bar,,Carpe Diem,Sold During Chinese New Year Event,,13500000.0,,120.0,,+170 Cod/Purchase,,,112500,850,15882.35294
+False,Bar,,Summer Storage,Sold During Children's Day Event,,TBA,,40.0,,+200 Cod/Purchase,,,#VALUE!,1000,#VALUE!
+False,Bar,,Dragontail Bar,,,,175.0,34.0,,+150 Cod/Purchase,,,5.147058824,750,0.2333333333
+False,Bar,,Tipsy Exploration,,,8100000.0,,85.0,,+130 Cod/Purchase,,,95294.11765,650,12461.53846
+False,Bar,,Cool Foaming Beer,,,18000000.0,,180.0,,+270 Cod/Purchase,,,100000,1350,13333.33333
+False,Bar,,Mellow Ocean Wine,Obtain from Deep-sea Ballad's Super Reward,,,TBA,34.0,,+150 Cod/Purchase,,,#VALUE!,,#VALUE!
+False,Bar,,Tipsy Fragrance,,,9000000.0,,140.0,,+180 Cod/Purchase,,,64285.71429,900,10000
+False,Bar,,Extraordinary Sparkling Wine,,,1500000.0,,42.0,,+180 Cod/Purchase,,,35714.28571,900,1666.666667
+False,Bar,,Snowfield Collection,Sold During Christmas Event,,24000000.0,,82.0,,+200 Cod/Purchase,,,292682.9268,1000,24000
+False,Bar,,Floral Fine Wine,Sold During Chinese New Year Event,,16500000.0,,140.0,,+180 Cod/Purchase,,,117857.1429,900,18333.33333
+Apricat the Sweeper (Upgrades),,,,,,,,,,,,,,,
+False,Staff,,Apricat,Have worked 10 min,,15000.0,,4.0,12.0,,,,3750,,
+False,Staff,,Apricat,Have worked 16 min,,6000.0,,3.0,2.0,,,,2000,,
+False,Staff,,Apricat,Have worked 23 min,,8000.0,,3.0,2.0,,,,2666.666667,,
+False,Staff,,Apricat,Have worked 30 min,,10000.0,,3.0,2.0,,,,3333.333333,,
+False,Staff,,Apricat,Have worked 36 min,,12000.0,,3.0,2.0,,,,4000,,
+False,Staff,,Apricat,Have worked 50 min ,,14000.0,,3.0,2.0,,,,4666.666667,,
+False,Staff,,Apricat,Have worked 1hr 6 min,,16000.0,,3.0,2.0,,,,5333.333333,,
+False,Staff,,Apricat,Have worked 1hr 23 min,,18000.0,,3.0,2.0,,,,6000,,
+False,Staff,,Apricat,Have worked 1hr 40 min,,20000.0,,3.0,2.0,,,,6666.666667,,
+False,Staff,,Apricat,Have worked 1hr 56 min,,22000.0,,3.0,2.0,,,,7333.333333,,
+False,Staff,,Apricat,Have worked 2hrs 13 min,,24000.0,,3.0,2.0,,,,8000,,
+False,Staff,,Apricat,Have worked 2hrs 40 min,,30000.0,,3.0,2.0,,,,10000,,
+False,Staff,,Apricat,Have worked 2hrs 50 min,,40000.0,,3.0,2.0,,,,13333.33333,,
+False,Staff,,Apricat,Have worked 3hrs 33 min,,60000.0,,3.0,2.0,,,,20000,,
+False,Staff,,Apricat,Have worked 4hrs,,80000.0,,3.0,2.0,,,,26666.66667,,
+False,Staff,,Apricat,Have worked 4hrs 43 min,,120000.0,,4.0,2.0,,,,30000,,
+False,Staff,,Apricat,Have worked 5hr 26 min,,140000.0,,4.0,2.0,,,,35000,,
+False,Staff,,Apricat,Have worked 6hrs 10 min,,160000.0,,4.0,2.0,,,,40000,,
+False,Staff,,Apricat,Have worked 6hrs 53 min,,180000.0,,4.0,2.0,,,,45000,,
+False,Staff,,Apricat,Have worked 7hr 36 min,,200000.0,,4.0,2.0,,,,50000,,
+False,Staff,,Apricat,Have worked 8hr 20 min,,220000.0,,4.0,2.0,,,,55000,,
+False,Staff,,Apricat,Have worked 9hrs 3 min,,240000.0,,4.0,2.0,,,,60000,,
+False,Staff,,Apricat,Have worked 9hrs 46 min,,260000.0,,4.0,2.0,,,,65000,,
+False,Staff,,Apricat,Have worked 10hrs 30 min,,280000.0,,4.0,2.0,,,,70000,,
+False,Staff,,Apricat,,,300000.0,,4.0,2.0,,,,75000,,
+Total CPM (Passive),,,,,,,,,,,,,"0/3,941 Cod/min",,
+"Total Average* CPM (Active)
+*Average of 5 purchases per minute.  ",,,,,,,,,,,,,"0/80,270",,
+STATS,Total Stars Earned,"0/36,996",Total Price (Cod) Spent,"0/2,282,867,750",Total Price (Diamonds) Spent,"0/1,778",Total Cod/min Earned from Apricat,0/60,,,,,,,

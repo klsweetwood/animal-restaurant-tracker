@@ -1,0 +1,207 @@
+﻿Unlocked,,0,Yet-to-Unlock,,189,,,,,,,,,
+Unlocked,Facility,Picture,Name,Requirements ,Required Star Rating,Price (Cod),Increases Rating,Increases Tips,Effect,Unlocks,,ROI Stars (Price/Stars),CPM (Cod per minute),ROI CPM (Price/CPM)
+Last Updated: 10/12/2021,,,Latest Version: v9.0.3.g,,,,,,,,,,,
+Stove 1,,,,,,,,,,,,,,
+False,Stove 1,,Small Stone Stove,,,150.0,+3 Stars,+1 Cod/min,,,,50,1.0,150
+False,Stove 1,,Fine Stone Stove,,100.0,9000.0,+5 Stars,,+5% cooking efficiency,,,1800,,
+False,Stove 1,,Modern Stove,,260.0,62000.0,+8 Stars,,+10% cooking efficiency,,,7750,,
+False,Stove 1,,Advanced Stove,,1050.0,240000.0,+10 Stars,,+15% cooking efficiency,,,24000,,
+False,Stove 1,,Imported Stove,,10500.0,3500000.0,+35 Stars,,+20% cooking efficiency,,,100000,,
+False,Stove 1,,Bone Oven,,20000.0,4300000.0,+40 Stars,,+22% cooking efficiency,,,107500,,
+False,Stove 1,,Beach Oven,,30000.0,4600000.0,+45 Stars,,+24% cooking efficiency,,,102222.2222,,
+False,Stove 1,,Fruity Stove,,10000.0,1200000.0,+22 Stars,,+15% cooking efficiency,,,54545.45455,,
+False,Stove 1,,Firewood Stove,,,1800000.0,+28 Stars,,+20% cooking efficiency,,,64285.71429,,
+False,Stove 1,,Cotton Candy Stove,Obtain during 1 Jun - 30 Jun,,600000.0,+12 Stars,,+12% Cooking Efficiency,,,50000,,
+False,Stove 1,,Butterfly Stove,,50000.0,8000000.0,+60 Stars,,+30% Cooking Efficiency,,,133333.3333,,
+False,Stove 1,,Cast Iron Stove,,,1500000.0,+20 Stars,,+15% Cooking efficiency,,,75000,,
+Stove 2,,,,,,,,,,,,,,
+False,Stove 2,,Small Stone Stove,,,800.0,+3 Stars,+1 Cod/min,,,,266.6666667,1.0,800
+False,Stove 2,,Fine Stone Stove,,110.0,12000.0,+5 Stars,,+5% cooking efficiency,,,2400,,
+False,Stove 2,,Modern Stove,,280.0,67000.0,+8 Stars,,+10% cooking efficiency,,,8375,,
+False,Stove 2,,Advanced Stove,,1100.0,260000.0,+10 Stars,,+15% cooking efficiency,,,26000,,
+False,Stove 2,,Imported Stove,,11500.0,5500000.0,+45 Stars,,+20% cooking efficiency,,,122222.2222,,
+False,Stove 2,,Bone Oven,,20000.0,7500000.0,+50 Stars,,+22% cooking efficiency,,,150000,,
+False,Stove 2,,Beach Oven,,30000.0,8900000.0,+55 Stars,,+24% cooking efficiency,,,161818.1818,,
+False,Stove 2,,Fruity Stove,,12000.0,1500000.0,+24 Stars,,+15% cooking efficiency,,,62500,,
+False,Stove 2,,Firewood Stove,,,2800000.0,+28 Stars,,+20% cooking efficiency,,,100000,,
+False,Stove 2,,Cotton Candy Stove,Obtain during 1 Jun - 30 Jun,,800000.0,+12 Stars,,+12% cooking efficiency ,,,66666.66667,,
+False,Stove 2,,Butterfly Stove,,55000.0,10000000.0,+65 Stars,,+30% cooking efficiency,,,153846.1538,,
+False,Stove 2,,Cast Iron Stove,,,2000000.0,+25 Stars,,+15% cooking efficiency,,,80000,,
+Stove 3,,,,,,,,,,,,,,
+False,Stove 3,,Small Stone Stove,,,1500.0,+3 Stars,+1 Cod/min,,,,500,1.0,1500
+False,Stove 3,,Fine Stone Stove,,120.0,18000.0,+5 Stars,,+5% cooking efficiency,,,3600,,
+False,Stove 3,,Modern Stove,,300.0,70000.0,+8 Stars,,+10% cooking efficiency,,,8750,,
+False,Stove 3,,Advanced Stove,,1150.0,280000.0,+10 Stars,,+15% cooking efficiency,,,28000,,
+False,Stove 3,,Imported Stove,,12500.0,7500000.0,+55 Stars,,+20% cooking efficiency,,,136363.6364,,
+False,Stove 3,,Bone Oven,,22500.0,8200000.0,+58 Stars,,+22% cooking efficiency,,,141379.3103,,
+False,Stove 3,,Beach Oven,,35000.0,13500000.0,+62 Stars,,+24% cooking efficiency,,,217741.9355,,
+False,Stove 3,,Fruity Stove,,14000.0,1800000.0,+26 Stars,,+15% cooking efficiency,,,69230.76923,,
+False,Stove 3,,Firewood Stove,,,3800000.0,+28 Stars,,+20% cooking efficiency,,,135714.2857,,
+False,Stove 3,,Cotton Candy Stove,Obtain during 1 Jun - 30 Jun,,1000000.0,+12 Stars,,+12% cooking efficiency,,,83333.33333,,
+False,Stove 3,,Butterfly Stove,,60000.0,12000000.0,+70 Stars,,+30% cooking efficiency,,,171428.5714,,
+False,Stove 3,,Cast Iron Stove,,,2500000.0,+30 Stars,,+15% cooking efficiency,,,83333.33333,,
+Window,,,,,,,,,,,,,,
+False,Window,,Small Window,,,2400.0,+4 Stars,+4 Cod/min,,,,600,4.0,600
+False,Window,,Blinds,,140.0,12500.0,+8 Stars,+6 Cod/min,,Customer: Swan,,1562.5,6.0,2083.333333
+False,Window,,Rustic Window,,380.0,91000.0,+16 Stars,+9 Cod/min,,,,5687.5,9.0,10111.11111
+False,Window,,Elegant Window,,980.0,360000.0,+20 Stars,+11 Cod/min,,Customer: Chocolate Border Collie,,18000,11.0,32727.27273
+False,Window,,Woodsy Blues,Letter: Border Collie's Postcard,,3000000.0,+50 Stars,+12 Cod/min,,,,60000,12.0,250000
+False,Window,,Wishing Window,,16500.0,6500000.0,+110 Stars,+14 Cod/min,,,,59090.90909,14.0,464285.7143
+False,Window,,Classic Round Window,Customer: Abi,,12000000.0,+200 Stars,+18 Cod/min,,,,60000,18.0,666666.6667
+False,Window,,Magic Mirror,,,12800000.0,+250 Stars,+20 Cod/min,,,,51200,20.0,640000
+False,Window,,Cabin Window,,56500.0,18800000.0,+260 Stars,+22 Cod/min,,,,72307.69231,22.0,854545.4545
+False,Window,,Orange-flavored Window,,,800000.0,+16 Stars,+6 Cod/min,,,,50000,6.0,133333.3333
+False,Window,,Oriental Lattice Window,,,880000.0,+8 Stars,+6 Cod/min,,,,110000,6.0,146666.6667
+False,Window,,Donut Eye,Obtain during 1 Jun - 30 Jun,,1200000.0,+16 Stars,+6 Cod/min,,,,75000,6.0,200000
+False,Window,,Window Rose,,90000.0,31000000.0,+350 Stars,+30 Cod/min,,,,88571.42857,30.0,1033333.333
+False,Window,,Gear Window,Obtain via Anniversary 2021 Event,,3200000.0,+10 Stars,+6 Cod/min,,,,320000,6.0,533333.3333
+Trash Can,,,,,,,,,,,,,,
+False,Trash Can,,Stump Bin,,,1800.0,+3 Stars,+4 Cod/min,,,,600,4.0,450
+False,Trash Can,,Wicker Basket,,120.0,10000.0,+6 Stars,+6 Cod/min,,,,1666.666667,6.0,1666.666667
+False,Trash Can,,Fancy Bin,,290.0,50000.0,+12 Stars,+9 Cod/min,,,,4166.666667,9.0,5555.555556
+False,Trash Can,,Modern Trash Can,,800.0,315000.0,+18 Stars,+13 Cod/min,,,,17500,13.0,24230.76923
+False,Trash Can,,Elegant Blues,Letter: Border Collie's Letter,,4800000.0,+80 Stars,+14 Cod/min,,,,60000,14.0,342857.1429
+False,Trash Can,,Piggy's Help,,21000.0,8800000.0,+150 Stars,+16 Cod/min,,,,58666.66667,16.0,550000
+False,Trash Can,,Gluttonous Tube,Customer: Cici,,15000000.0,+260 Stars,+18 Cod/min,,,,57692.30769,18.0,833333.3333
+False,Trash Can,,Wisp,Letter: Beaver's Letter 1,,17000000.0,+360 Stars,+38 Cod/min,,,,47222.22222,38.0,447368.4211
+False,Trash Can,,Puff,,1100.0,165000.0,+32 Stars,+12 Cod/min,,,,5156.25,12.0,13750
+False,Trash Can,,Fish Mouth Bin,,,12200000.0,+250 Stars,+18 Cod/min,,,,48800,18.0,677777.7778
+False,Trash Can,,Watermelon Pail,,,3600000.0,+85 Stars,+10 Cod/min,,,,42352.94118,10.0,360000
+False,Trash Can,,Handicraft Bamboo Basket,,20000.0,6600000.0,+148 Stars,+12 Cod/min,,,,44594.59459,12.0,550000
+False,Trash Can,,Strange Ice Cream,Obtain during 1 Jun - 30 Jun,,950000.0,+10 Stars,+4 Cod/min,,,,95000,4.0,237500
+False,Trash Can,,Butterfly Strapping,,80000.0,20000000.0,+200 Stars,+20 Cod/min,,,,100000,20.0,1000000
+False,Trash Can,,Boot Barrel,Obtain via Anniversary 2021 Event,,4000000.0,+14 Stars,+8 Cod/min,,,,285714.2857,14.0,285714.2857
+Cupboard,,,,,,,,,,,,,,
+False,Cupboard,,Simple Shelf,,,2900.0,+6 Stars,+6 Cod/min,,,,483.3333333,6.0,483.3333333
+False,Cupboard,,Standard Shelf,,,21500.0,+12 Stars,+8 Cod/min,,,,1791.666667,8.0,2687.5
+False,Cupboard,,Anti-bacterial Cupboard,,500.0,88000.0,+22 Stars,+11 Cod/min,,,,4000,11.0,8000
+False,Cupboard,,Ornate Shelf,,1550.0,570000.0,+30 Stars,+15 Cod/min,,,,19000,15.0,38000
+False,Cupboard,,Sweet Love,,8000.0,6000000.0,+120 Stars,+20 Cod/min,,Customer: Wild Duck,,50000,20.0,300000
+False,Cupboard,,Bone Shelf,Recipe: Chilled Buckwheat Noodles,,6200000.0,+130 Stars,+25 Cod/min,,"Customer: Yorkie Dad, Pink Piggy",,47692.30769,25.0,248000
+False,Cupboard,,Blue-white Memories,,32000.0,6200000.0,+140 Stars,+30 Cod/min,,,,44285.71429,30.0,206666.6667
+False,Cupboard,,Cherry Cupboard,,,5800000.0,+25 Stars,+10 Cod/min,,,,46400,10.0,580000
+False,Cupboard,,Sandalwood Cupboard,,40000.0,8000000.0,+38 Stars,+16 Cod/min,,,,210526.3158,16.0,500000
+False,Cupboard,,Ice Cream Cupboard,Obtain during 1 Jun - 30 Jun,,1400000.0,+16 Stars,+6 Cod/min,,,,87500,6.0,233333.3333
+False,Cupboard,,Rose Cupboard,,60000.0,10500000.0,+100 Stars,+16 Cod/min,,,,105000,16.0,656250
+False,Cupboard,,Iron Patched Cabinet,Obtain via Anniversary 2021 Event,,4800000.0,+16 Stars,+8 Cod/min,,,,300000,8.0,600000
+Stove 4,,,,,,,,,,,,,,
+False,Stove 4,,Small Stone Stove,,,3200.0,+3 Stars,+1 Cod/min,,,,1066.666667,1.0,3200
+False,Stove 4,,Fine Stone Stove,,130.0,24000.0,+5 Stars,,+5% cooking efficiency,,,4800,,
+False,Stove 4,,Modern Stove,,320.0,85000.0,+8 Stars,,+10% cooking efficiency,,,10625,,
+False,Stove 4,,Advanced Stove,,1200.0,300000.0,+10 Stars,,+15% cooking efficiency,,,30000,,
+False,Stove 4,,Imported Stove,,13500.0,9500000.0,+65 Stars,,+20% cooking efficiency,,,146153.8462,,
+False,Stove 4,,Bone Oven,,28500.0,10020000.0,+70 Stars,,+22% cooking efficiency,,,143142.8571,,
+False,Stove 4,,Beach Oven,,28500.0,16500000.0,+70 Stars,,+24% cooking efficiency,,,235714.2857,,
+False,Stove 4,,Fruity Stove,,16000.0,2100000.0,+28 Stars,,+15% cooking efficiency,,,75000,,
+False,Stove 4,,Firewood Stove,,,4800000.0,+28 Stars,,+20% cooking efficiency,,,171428.5714,,
+False,Stove 4,,Cotton Candy Stove,Obtain during 1 Jun - 30 Jun,,1200000.0,+12 Stars,,+12% cooking efficiency,,,100000,,
+False,Stove 4,,Butterfly Stove,,65000.0,14000000.0,+75 Stars,,+30% cooking efficiency,,,186666.6667,,
+False,Stove 4,,Cast Iron Stove,,,3500000.0,+40 Stars,,+15% cooking efficiency,,,87500,,
+Stove 5,,,,,,,,,,,,,,
+False,Stove 5,,Small Stone Stove,,,5500.0,+3 Stars,+1 Cod/min,,,,1833.333333,1.0,5500
+False,Stove 5,,Fine Stone Stove,,140.0,28000.0,+5 Stars,,+5% cooking efficiency,,,5600,,
+False,Stove 5,,Modern Stove,,340.0,90000.0,+8 Stars,,+10% cooking efficiency,,,11250,,
+False,Stove 5,,Advanced Stove,,1250.0,320000.0,+10 Stars,,+15% cooking efficiency,,,32000,,
+False,Stove 5,,Imported Stove,,14500.0,11500000.0,+75 Stars,,+20% cooking efficiency,,,153333.3333,,
+False,Stove 5,,Bone Oven,,34500.0,12500000.0,+80 Stars,,+22% cooking efficiency,,,156250,,
+False,Stove 5,,Beach Oven,,34500.0,19500000.0,+80 Stars,,+24% cooking efficiency,,,243750,,
+False,Stove 5,,Fruity Stove,,18000.0,2400000.0,+30 Stars,,+15% cooking efficiency,,,80000,,
+False,Stove 5,,Firewood Stove,,,5800000.0,+28 Stars,,+20% cooking efficiency,,,207142.8571,,
+False,Stove 5,,Cotton Candy Stove,Obtain during 1 Jun - 30 Jun,,1400000.0,+12 Stars,,+12% cooking efficiency,,,116666.6667,,
+False,Stove 5,,Butterfly Stove,,70000.0,16000000.0,+80 Stars,,+30% cooking efficiency,,,200000,,
+False,Stove 5,,Cast Iron Stove,,,4000000.0,+45 Stars,,+15% cooking efficiency,,,88888.88889,,
+Stove 6,,,,,,,,,,,,,,
+False,Stove 6,,Small Stone Stove,,,9000.0,+3 Stars,+1 Cod/min,,,,3000,1.0,9000
+False,Stove 6,,Fine Stone Stove,,360.0,37000.0,+5 Stars,,+5% cooking efficiency,,,7400,,
+False,Stove 6,,Modern Stove,,520.0,95000.0,+8 Stars,,+10% cooking efficiency,,,11875,,
+False,Stove 6,,Advanced Stove,,1300.0,340000.0,+10 Stars,,+15% cooking efficiency,,,34000,,
+False,Stove 6,,Imported Stove,,15500.0,13200000.0,+85 Stars,,+20% cooking efficiency,,,155294.1176,,
+False,Stove 6,,Bone Oven,,45000.0,15500000.0,+100 Stars,,+22% cooking efficiency,,,155000,,
+False,Stove 6,,Beach Oven,,45000.0,22500000.0,+100 Stars,,+24% cooking efficiency,,,225000,,
+False,Stove 6,,Fruity Stove,,20000.0,2700000.0,+32 Stars,,+15% cooking efficiency,,,84375,,
+False,Stove 6,,Firewood Stove,,,6800000.0,+28 Stars,,+20% cooking efficiency,,,242857.1429,,
+False,Stove 6,,Cotton Candy Stove,Obtain during 1 Jun - 30 Jun,,1600000.0,+12 Stars,,+12% cooking efficiency,,,133333.3333,,
+False,Stove 6,,Butterfly Stove,,75000.0,18000000.0,+85 Stars,,+30% cooking efficiency,,,211764.7059,,
+False,Stove 6,,Cast Iron Stove,,,4500000.0,+50 Stars,,+15% cooking efficiency,,,90000,,
+Goods,,,,,,,,,,,,,,
+False,Goods,,Grains,,,3600.0,+7 Stars,+8 Cod/min,,,,450,8.0,450
+False,Goods,,Fresh Potatoes,,,25000.0,+14 Stars,+10 Cod/min,,,,1785.714286,10.0,2500
+False,Goods,,Fine Produce,,550.0,100000.0,+24 Stars,+13 Cod/min,,Customer: Field Dog,,4166.666667,13.0,7692.307692
+False,Goods,,Full Pantry,,2750.0,840000.0,+35 Stars,+16 Cod/min,,,,24000,16.0,52500
+False,Goods,,Coffin Gift,,2000.0,410000.0,+35 Stars,+14 Cod/min,,,,11714.28571,14.0,29285.71429
+False,Goods,,Fantasy Carrot,,45000.0,10500000.0,+90 Stars,+20 Cod/min,,Customer: Yorkie Mom,,116666.6667,20.0,525000
+False,Goods,,Sailor Bucket,,65000.0,12500000.0,+95 Stars,+22 Cod/min,,,,131578.9474,22.0,568181.8182
+False,Goods,,Orange Box,,,7200000.0,+20 Stars,+12 Cod/min,,,,360000,12.0,600000
+False,Goods,,Old Enamel Basket,,45000.0,6600000.0,+48 Stars,+10 Cod/min,,,,137500,10.0,660000
+False,Goods,,Carrot Van,Obtain during 1 Jun - 30 Jun,,800000.0,+8 Stars,+4 Cod/min,,,,100000,4.0,200000
+False,Goods,,Playful Basket,,80000.0,21000000.0,+205 Stars,+32 Cod/min,,,,102439.0244,32.0,656250
+False,Goods,,Lace Iron Container,,80000.0,8500000.0,+25 Stars,+12 Cod/min,,,,340000,12.0,708333.3333
+False,Goods,,From the Abyss,,,6000000.0,+40 Stars,+10 Cod/min,,,,150000,10.0,600000
+Oven,,,,,,,,,,,,,,
+False,Oven,,Classic Oven,,,4400.0,+8 Stars,,+32 Cod/30 sec,,,550,64.0,68.75
+False,Oven,,Clay Oven,,200.0,45000.0,+16 Stars,,+58 Cod/30 sec,,,2812.5,116.0,387.9310345
+False,Oven,,Fine Oven,,540.0,115000.0,+26 Stars,,+95 Cod/30 sec,Customer: Fox,,4423.076923,190.0,605.2631579
+False,Oven,,Ornate Oven,,3250.0,920000.0,+40 Stars,,+160 Cod/30 sec,Customer: Fox,,23000,320.0,2875
+False,Oven,,Composite Stove,Customer: Alpaca,,13900000.0,+220 Stars,,+300 Cod/30 sec,,,63181.81818,600.0,23166.66667
+False,Oven,,Mutant Stove,Customer: Alpaca,,16500000.0,+300 Stars,,+380 Cod/30 sec,,,55000,740.0,22297.2973
+False,Oven,,Submarine Stove,,,24500000.0,+300 Stars,,+400 Cod/30 sec,,,81666.66667,800.0,30625
+False,Oven,,Apple Oven,,,8800000.0,+160 Stars,,+280 Cod/30 sec,,,55000,560.0,15714.28571
+False,Oven,,Large Firewood Stove,,30000.0,7200000.0,+128 Stars,,+240 Cod/30 sec,,,56250,480.0,15000
+False,Oven,,Cherry Cake,Obtain during 1 Jun - 30 Jun,,2400000.0,+26 Stars,,+70 Cod/min,,,92307.69231,70.0,34285.71429
+False,Oven,,Wonderful Oven,,100000.0,40000000.0,+400 Stars,,+500 Cod/30 sec,,,100000,1000,40000
+False,Oven,,Beep-beep Oven,,100.0,10800000.0,+160 Stars,,+280 Cod/30s,,,67500,560,19285.71429
+Kitchen Rack,,,,,,,,,,,,,,
+False,Kitchen Rack,,Simple Rope,,,6200.0,+9 Stars,+7 Cod/min,,,,688.8888889,7.0,885.7142857
+False,Kitchen Rack,,Wooden Rack,,,32000.0,+11 Stars,+9 Cod/min,,,,2909.090909,9.0,3555.555556
+False,Kitchen Rack,,Fine Rack,,360.0,105000.0,+26 Stars,+12 Cod/min,,,,4038.461538,12.0,8750
+False,Kitchen Rack,,Advanced Rack,,1850.0,695000.0,+40 Stars,+16 Cod/min,,,,17375,16.0,43437.5
+False,Kitchen Rack,,Woodsy Rack,,21500.0,17400000.0,+320 Stars,+18 Cod/min,,,,54375,18.0,966666.6667
+False,Kitchen Rack,,Flag of Spoils,,30500.0,20000000.0,+380 Stars,+22 Cod/min,,,,52631.57895,22.0,909090.9091
+False,Kitchen Rack,,Oar Rack,,20000.0,9300000.0,+180 Stars,+15 Cod/min,,,,51666.66667,15.0,620000
+False,Kitchen Rack,,Banana Hanger,,18000.0,12400000.0,+270 Stars,+14 Cod/min,,,,45925.92593,14.0,885714.2857
+False,Kitchen Rack,,Smoked Meat Rack,,25000.0,10800000.0,+228 Stars,+12 Cod/min,,,,47368.42105,12.0,900000
+False,Kitchen Rack,,Colorful Rack,Obtain during 1 Jun - 30 Jun,,3000000.0,+30 Stars,+18 Cod/min,,,,100000,18.0,166666.6667
+False,Kitchen Rack,,Stable Rack,,75000.0,18000000.0,+190 Stars,+20 Cod/min,,,,94736.84211,20.0,900000
+False,Kitchen Rack,,Nail Rack,,,14000000.0,+280 Stars,+14 Cod/min,,,,50000,14.0,1000000
+False,Kitchen Rack,,Spider Silk Rack,,,2000000.0,+80 Stars,+12 Cod/min,,,,25000,12.0,166666.6667
+Cabinet,,,,,,,,,,,,,,
+False,Cabinet,,Simple Log,,,5500.0,+8 Stars,,+30 Cod/30 sec,,,687.5,60.0,91.66666667
+False,Cabinet,,Casual Wooden Cabinets,,150.0,38500.0,+16 Stars,,+55 Cod/30 sec,,,2406.25,110.0,350
+False,Cabinet,,Fine Cabinets,,600.0,110000.0,+26 Stars,,+80 Cod/30 sec,,,4230.769231,160.0,687.5
+False,Cabinet,,Elegant Cabinets,,2350.0,705000.0,+45 Stars,,+140 Cod/30 sec,Customer: Chocolate Border Collie,,15666.66667,280.0,2517.857143
+False,Cabinet,,Blue Rhapsody,,22500.0,24000000.0,+500 Stars,,+320 Cod/30 sec,,,48000,640.0,37500
+False,Cabinet,,Scrumptious Dinner,,28500.0,28000000.0,+600 Stars,,+380 Cod/30 sec,"Customer: Yorkie Dad, Pink Piggy",,46666.66667,760.0,36842.10526
+False,Cabinet,,Starfish Cabinet,,34500.0,33000000.0,+700 Stars,,+450 Cod/30 sec,,,47142.85714,700.0,47142.85714
+False,Cabinet,,Fruity Cabinet,,20000.0,11000000.0,+260 Stars,,+300 Cod/30 sec,,,42307.69231,600.0,18333.33333
+False,Cabinet,,Reunion Cabinet,,40000.0,9900000.0,+188 Stars,,+120 Cod/30 sec,,,52659.57447,240.0,41250
+False,Cabinet,,Crispy Cone,Obtain during 1 Jun - 30 Jun,,2800000.0,+28 Stars,,+80 Cod/30 sec,,,100000,160,17500
+False,Cabinet,,Star Delicacies,,120000.0,48000000.0,+440 Stars,,+80 Cod/30 sec,,,109090.9091,160,300000
+False,Cabinet,,Steam Adventure,,,12500000.0,+260 Stars,,+300 Cod/30 sec,,,48076.92308,600,20833.33333
+Fridge,,,,,,,,,,,,,,
+False,Fridge,,Preserving Jar,,,8500.0,+10 Stars,+9 Cod/min,,,,850,9.0,944.4444444
+False,Fridge,,Old-fashioned Fridge,,280.0,68000.0,+20 Stars,+11 Cod/min,,,,3400,11.0,6181.818182
+False,Fridge,,Pretty Fridge,,1000.0,155000.0,+35 Stars,+14 Cod/min,,Customer: Beaver,,4428.571429,14.0,11071.42857
+False,Fridge,,High-End Fridge,,3800.0,1450000.0,+60 Stars,+18 Cod/min,,Customer: Penguin,,24166.66667,18.0,80555.55556
+False,Fridge,,Concealing Lamp,,3000.0,650000.0,+28 Stars,+12 Cod/min,,,,23214.28571,12.0,54166.66667
+False,Fridge,,Reverie Fridge,Letter: Newspaper 4,,13050000.0,+300 Stars,+50 Cod/min,,"Customer: Yorkie Mom, Pink Piggy",,43500,50.0,261000
+False,Fridge,,Blue-white Fridge,,40000.0,20450000.0,+300 Stars,+55 Cod/min,,,,68166.66667,55.0,371818.1818
+False,Fridge,,Avocado Fridge,,35000.0,17000000.0,+290 Stars,+28 Cod/min,,,,58620.68966,28.0,607142.8571
+False,Fridge,,90's Fridge,,45000.0,16000000.0,+268 Stars,+28 Cod/min,,,,59701.49254,28.0,571428.5714
+False,Fridge,,Taste of Fairy Tales,Obtain during 1 Jun - 30 Jun,,3800000.0,+36 Stars,+12 Cod/min,,,,105555.5556,12.0,316666.6667
+False,Fridge,,Potion Fridge,,110000.0,34000000.0,+380 Stars,+65 Cod/min,,,,89473.68421,65.0,523076.9231
+False,Fridge,,Unkown Journey,,,20000000.0,+300 Stars,+28 Cod/min,,,,66666.66667,28.0,714285.7143
+Counter,,,,,,,,,,,,,,
+False,Counter,,Log Counter,,,6800.0,+9 Stars,,+34 Cod/30 sec,,,755.5555556,68.0,100
+False,Counter,,Fine Counter,,,48000.0,+18 Stars,,+60 Cod/30 sec,,,2666.666667,120.0,400
+False,Counter,,Elegant Counter,,580.0,120000.0,+28 Stars,,+105 Cod/30 sec,,,4285.714286,210.0,571.4285714
+False,Counter,,Advanced Counter,,3400.0,1150000.0,+45 Stars,,+170 Cod/30 sec,Customer: Merle Border Collie,,25555.55556,340.0,3382.352941
+False,Counter,,The Days of Old,,10000.0,7700000.0,+160 Stars,,+240 Cod/30 sec,Customer: Squirrel,,48125,480.0,16041.66667
+False,Counter,,Mushroom Love,,25000.0,30000000.0,+600 Stars,,+350 Cod/30 sec,Customer: Squirrel,,50000,700.0,42857.14286
+False,Counter,,Mutant Counter ,Recipe: Snail Noodles,,35000000.0,+700 Stars,,+380 Cod/30 sec,,,50000,760.0,46052.63158
+False,Counter,,Yacht Counter,,90000.0,37000000.0,+700 Stars,,+400 Cod/30 sec,,,52857.14286,800.0,46250
+False,Counter,,Fruity Counter,,30000.0,13600000.0,+275 Stars,,+200 Cod/30 sec,,,49454.54545,400.0,34000
+False,Counter,,Practical Counter,,35000.0,12800000.0,+260 Stars,,+180 Cod/30 sec,,,49230.76923,360.0,35555.55556
+False,Counter,,Sweet Counter,Obtain during 1 Jun - 30 Jun,,3200000.0,+32 Stars,,+50 Cod/30 sec,,,100000,100.0,32000
+False,Counter,,Tidy Counter,,140000.0,58000000.0,+600 Stars,,+540 Cod/30 sec,,,96666.66667,1080,53703.7037
+False,Counter,,Screw Counter,,,15000000.0,+270 Stars,,+200 Cod/30 sec,,,55555.55556,400,37500
+False,Counter,,Hiccup Counter,,,7000000.0,+120 Stars,,+150 Cod/30 sec,,,58333.33333,300,23333.33333

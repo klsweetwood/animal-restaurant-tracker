@@ -1,9 +1,11 @@
 # Reference spreadsheets
 
-CSV copies of community Google Sheets, one file per tab. Text only: images, colors and links are not included.
-Not yet cross-checked against the originals for completeness.
+CSV exports of community Google Sheets, one file per tab, as provided in a zip.
+Text only: images, colors and links are not included.
 
-- pets: https://docs.google.com/spreadsheets/d/1dVk01Oe8i98IdfN933p_NRSdNITQKdZn5H-nKmhzRE8
-- facilities: https://docs.google.com/spreadsheets/d/1HXZVwq4HF-dempLk8inwpwePh7rgEjaf6UENQfPKtGQ
-- customers: https://docs.google.com/spreadsheets/d/1EFeqwIXvjonYHyMc5f7Iq_vw4LEpZpsk0cmYCdYKkvU
-- collectibles: https://docs.google.com/spreadsheets/d/19lKPrd4hkCMth7WawARYHkZU85rwBV-QCWUUY4ZSz04
+- Pets: https://docs.google.com/spreadsheets/d/1dVk01Oe8i98IdfN933p_NRSdNITQKdZn5H-nKmhzRE8
+- Facilities: https://docs.google.com/spreadsheets/d/1HXZVwq4HF-dempLk8inwpwePh7rgEjaf6UENQfPKtGQ
+- Customers: https://docs.google.com/spreadsheets/d/1EFeqwIXvjonYHyMc5f7Iq_vw4LEpZpsk0cmYCdYKkvU
+- Collectibles: https://docs.google.com/spreadsheets/d/19lKPrd4hkCMth7WawARYHkZU85rwBV-QCWUUY4ZSz04
+
+`Facilities (ROI) Spreadsheet/` has no source link recorded.
