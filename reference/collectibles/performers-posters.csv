@@ -1,0 +1,316 @@
+Unlocked Performers,,0,Yet-to-unlock Performers,,60,Callback fulfilled,0,Yet-to-fulfill Callback,60
+Unlocked,Performer Picture,Performer Name,Band,Show Duration,Callback conditions,Base Earnings,Performers who can invite this Performer,Performers invited by this performer,Callback Fulfilled
+Last Updated: 11/Nov/2023,,Version: v9.28.0.g,,,,,,,
+,,Cutie White Bunny,Cutie Girlies,30 mins,5 hours,+10 Film/min,"Any member of the Cute Girlies, Little Piggy Angel, Bassist Toad, Vocalist Samoyed, Lead Dancer Slim White Dog, Leader Pug, Probiotic Panther","Any member of the Cute Girlies, Little Piggy Angel, Bassist Toad, Vocalist Samoyed, Lead Dancer Slim White Dog, Leader Pug, Probiotic Panther",
+,,Cutie Hamster,Cutie Girlies,30 mins,10 hours,+840 Cod/min,"Any member of the Cute Girlies, Little Turtle Angel, Guitarist Toad, Guitarist Husky, Lead Singer Dalmation, Guitarist Jackal, Frisky Pangolin","Any member of the Cute Girlies, Little Turtle Angel, Guitarist Toad, Guitarist Husky, Lead Singer Dalmation, Guitarist Jackal, Frisky Pangolin",
+,,Cutie Goose,Cutie Girlies,30 mins,12 hours,+14 Film/min,"Any member of the Cute Girlies, Little Yorkie Angel, Vocalist Toad, Bassist Border Collie, Rapper Bean, Bassist Brown Wolf, Zippy Koala","Any member of the Cute Girlies, Little Yorkie Angel, Vocalist Toad, Bassist Border Collie, Rapper Bean, Bassist Brown Wolf, Zippy Koala",
+,,Cutie Guru,Cutie Girlies,30 mins,12 hours,"+1,120 Cod/min","Any member of the Cute Girlies, Little Shiba Angel, Drummer Toad, Accompanist Penguin, Leader Scotch Collie, DJ Wolf, Sweetie Curly","Any member of the Cute Girlies, Little Shiba Angel, Drummer Toad, Accompanist Penguin, Leader Scotch Collie, DJ Wolf, Sweetie Curly",
+,,Little Piggy Angel,Little Angels Chorus,35 mins,24.5 hours,+10 Film/min,"Any member of the Little Angels Chorus,
+Cutie White Bunny, Bassist Toad, Vocalist Samoyed, Lead Dancer Slim White Dog, Leader Pug, Piano Contender, Probiotic Panther, DuBond","Any member of the Little Angels Chorus,
+Cutie White Bunny, Bassist Toad, Lead Dancer Slim White Dog, Leader Pug, Piano Contender, Probiotic Panther",
+,,Little Turtle Angel,Little Angels Chorus,35 mins,24.5 hours,+840 Cod/min,"Any member of the Little Angels Chorus,
+Cutie Hamster, Guitarist Toad, Guitarist Husky, Leader Singer Dalmatian, Guitarist Jackal, Bamboo Hand Fan, Frisky Pangolin, Louise","Any member of the Little Angels Chorus,
+Cutie Hamster, Guitarist Toad, Guitarist Husky, Leader Singer Dalmatian, Guitarist Jackal, Bamboo Hand Fan, Frisky Pangolin",
+,,Little Yorkie Angel,Little Angels Chorus,35 mins,28 hours,+14 Film/min,"Any member of the Little Angels Chorus,
+Cutie Goose, Vocalist Toad, Bassist Border Collie, Rapper Bean, Bassist Brown Wolf, Natural Comedian, Zippy Koala, Danielle","Any member of the Little Angels Chorus,
+Cutie Goose, Vocalist Toad, Bassist Border Collie, Rapper Bean, Bassist Brown Wolf, Natural Comedian, Zippy Koala",
+,,Little Shiba Angel,Little Angels Chorus,35 mins,28 hours,"+1,120 Cod/min","Any member of the Little Angels Chorus,
+Cutie Guru, Drummer Toad, Accompanist Penguin, Leader Scotch Collie, DJ Wolf, Chopper, Sweetie Curly, Marcus","Any member of the Little Angels Chorus,
+Cutie Guru, Drummer Toad, Accompanist Penguin, Leader Scotch Collie, DJ Wolf, Chopper, Sweetie Curly",
+,,Bassist Toad,The Croaks,40 mins,38 hours,+10 Film/min,"Any member of The Croaks, Cutie White Bunny, Little Piggy Angel, Vocalist Samoyed, Lead Dancer Slim White Dog, Leader Pug, Piano Contender, DuBond, Pretty Face","Any member of The Croaks, Cutie White Bunny, Little Piggy Angel, Vocalist Samoyed, Lead Dancer Slim White Dog, Leader Pug, Piano Contender, Pretty Face",
+,,Guitarist Toad,The Croaks,40 mins,38 hours,+840 Cod/min,"Any member of The Croaks, Cutie Hamster, Little Turtle Angel, Guitarist Husky, Lead Singer Dalmatian, Guitarist Jackal, Bamboo Hand Fan, Louise, Drunken Rouge","Any member of The Croaks, Cutie Hamster, Little Turtle Angel, Guitarist Husky, Lead Singer Dalmatian, Guitarist Jackal, Bamboo Hand Fan",
+,,Vocalist Toad,The Croaks,40 mins,40 hours,+14 Film/min,"Any member of The Croaks, Cutie Goose, Little Yorkie Angel, Bassist Border Collie, Rapper Bean, Bassist Brown Wolf, Natural Comedian, Danielle, Exquisite Jade","Any member of The Croaks, Cutie Goose, Little Yorkie Angel, Bassist Border Collie, Rapper Bean, Bassist Brown Wolf, Natural Comedian",
+,,Drummer Toad,The Croaks,40 mins,40 hours,"+1,120 Cod/min","Any member of The Croaks, Cutie Guru, Little Shiba Angel, Accompanist Penguin, Leader Scotch Collie, DJ Wolf, Chopper, Marcus, Princess Feather","Any member of The Croaks, Cutie Guru, Little Shiba Angel, Accompanist Penguin, Leader Scotch Collie, DJ Wolf, Chopper",
+,,Vocalist Samoyed,Sakura Soda,45 mins,48 hours,+10 Film/min,"Any member of Sakura Soda, Cutie White Bunny, Bassist Toad, Lead Dancer Slim White Dog, Leader Pug, Piano Contender, Pretty Face","Any member of Sakura Soda, Cutie White Bunny, Little Piggy Angel, Bassist Toad, Lead Dancer Slim White Dog, Leader Pug, Piano Contender",
+,,Guitarist Husky,Sakura Soda,45 mins,48 hours,+840 Cod/min,"Any member of Sakura Soda, Cutie Hamster, Little Turtle Angel, Guitarist Toad, Lead Singer Dalmatian, Guitarist Jackal, Bamboo Hand Fan, Drunken Rouge","Any member of Sakura Soda, Cutie Hamster, Little Turtle Angel, Guitarist Toad, Lead Dancer Slim White Dog, Guitarist Jackal, Bamboo Hand Fan",
+,,Bassist Border Collie,Sakura Soda,45 mins,51 hours,+14 Film/min,"Any memeber of Sakura Soda, Cutie Goose, Little Yorkie Angel, Vocalist Toad, Rapper Bean, Bassist Brown Wolf, Natural Comedian, Exquisite Jade","Any memeber of Sakura Soda, Cutie Goose, Little Yorkie Angel, Vocalist Toad, Lead Dancer Slim White Dog, Bassist Brown Wolf, Natural Comedian",
+,,Accompanist Penguin,Sakura Soda,45 mins,51 hours,+10 Film/min,"Any member of Sakura Soda, Cutie Guru, Little Shiba Angel, Drummer Toad, Leader Scotch Collie, DJ Wolf, Chopper, Princess Feather","Any member of Sakura Soda, Cutie Guru, Little Shiba Angel, Drummer Toad, Lead Dancer Slim White Dog, DJ Wolf, Chopper",
+,,Lead Dancer Slim White Dog,Nebulae,50 mins,51 hours,+12 Film/min,"Any member of Nebulae, Cutie White Bunny, Little Piggy Angel, Bassist Toad, Vocalist Samoyed, Guitarist Husky, Bassist Border Collie, Accompanist Penguin, Leader Pug, Piano Contender","Any member of Nebulae, Cutie White Bunny, Little Piggy Angel, Bassist Toad, Vocalist Samoyed, Leader Pug, Piano Contender",
+,,Lead Singer Dalmatian,Nebulae,50 mins,51 hours,+900 Cod/min,"Any member of Nebulae, Cutie Hamster, Little Turtle Angel, Guitarist Toad, Guitarist Jackal, Bamboo Hand Fan","Any member of Nebulae, Cutie Hamster, Little Turtle Angel, Guitarist Toad, Guitarist Husky, Guitarist Jackal, Bamboo Hand Fan",
+,,Rapper Bean,Nebulae,50 mins,51 hours,+16 Film/min,"Any member of Nebulae, Cutie Goose, Little Yorkie Angel, Vocalist Toad, Bassist Brown Wolf, Natural Comedian","Any member of Nebulae, Cutie Goose, Little Yorkie Angel, Vocalist Toad, Bassist Border Collie, Bassist Brown Wolf, Natural Comedian",
+,,Leader Scotch Collie,Nebulae,50 mins,51 hours,+900 Cod/min,"Any member of Nebulae, Cutie Guru, Little Shiba Angel, Drummer Toad, DJ Wolf, Chopper","Any member of Nebulae, Cutie Guru, Little Shiba Angel, Drummer Toad, Accompanist Penguin, DJ Wolf, Chopper",
+,,Leader Pug,Ball Lightning,55 mins,54 hours,+900 Cod/min,"Any member of Ball Lightning, Cutie White Bunny, Little Piggy Angel, Bassist Toad, Vocalist Samoyed, Leader Slim White Dog, Piano Contender, DuBond","Any member of Ball Lightning, Cutie White Bunny, Little Piggy Angel, Bassist Toad, Vocalist Samoyed, Leader Slim White Dog, Piano Contender",
+,,Guitarist Jackal,Ball Lightning,55 mins,54 hours,+900 Cod/min,"Any member of Ball Lightning, Cutie Hamster, Little Turtle Angel, Guitarist Toad, Guitarist Husky, Leader Singer Dalmatian, Bamboo Hand Fan, Louise","Any member of Ball Lightning, Cutie Hamster, Little Turtle Angel, Guitarist Toad, Guitarist Husky, Leader Singer Dalmatian, Bamboo Hand Fan",
+,,Bassist Brown Wolf,Ball Lightning,55  mins,54 hours,+900 Cod/min,"Any member of Ball Lightning, Cutie Goose, Little Yorkie Angel, Vocalist Toad, Bassist Border Collie, Rapper Bean, Natural Comedian, Danielle","Any member of Ball Lightning, Cutie Goose, Little Yorkie Angel, Vocalist Toad, Bassist Border Collie, Rapper Bean, Natural Comedian",
+,,DJ Wolf,Ball Lightning,55 mins,54 hours,+900 Cod/min,"Any member of Ball Lightning, Cutie Guru, Little Shiba Angel, Drummer Toad, Accompanist Penguin, Leader Scotch Collie, Chopper, Marcus","Any member of Ball Lightning, Cutie Guru, Little Shiba Angel, Drummer Toad, Accompanist Penguin, Leader Scotch Collie",
+,,Piano contender,Laughing Out Loud,40 mins,48 hours,+10 Film/min,"Any member of Laughing Out Loud, Little Piggy Angel, Bassist Toad, Vocalist Samoyed, Lead Dancer Slim White Dog, Leader Pug","Any member of Laughing Out Loud, Little Piggy Angel, Bassist Toad, Vocalist Samoyed, Lead Dancer Slim White Dog, Leader Pug, DuBond",
+,,Bamboo Hand Fan,Laughing Out Loud,40 mins,48 hours,+840 Cod/min,"Any member of Laughing Out Loud, Little Turtle Angel, Guitarist Toad, Guitarist Husky, Lead Singer Dalmatian, Guitarist Jackal","Any member of Laughing Out Loud, Little Turtle Angel, Guitarist Toad, Guitarist Husky, Lead Singer Dalmatian, Guitarist Jackal, Louise",
+,,Natural Comedian,Laughing Out Loud,40 mins,48 hours,+14 Film/min,"Any member of Laughing Out Loud, Little Yorkie Angel, Vocalist Toad, Bassist Border Collie, Rappe Bean, Bassist Brown Wolf","Any member of Laughing Out Loud, Little Yorkie Angel, Vocalist Toad, Bassist Border Collie, Rappe Bean, Bassist Brown Wolf, Danielle",
+,,Chopper,Laughing Out Loud,40 mins,48 hours,"+1,120 Cod/min","Any member of Laughing Out Loud, Little Shiba Angel, Drummer Toad, Accompanist Penguin, Leader Scotch Collie","Any member of Laughing Out Loud, Little Shiba Angel, Drummer Toad, Accompanist Penguin, Leader Scotch Collie, DJ Wolf, Marcus",
+,,Priobiotic Panther,Sweet Yogurt,40 mins,38 hours,+10 Film/min,"Any member of Sweet Yogurt, Cutie White Bunny, Little Piggy Angel","Any member of Sweet Yogurt, Cutie White Bunny, Little Piggy Angel, DuBond, Pretty Face",
+,,Frisky Pangolin,Sweet Yogurt,40 mins,38 hours,+840 Cod/min,"Any member of Sweet Yogurt, Cutie Hamster, Little Turtle Angel","Any member of Sweet Yogurt, Cutie Hamster, Little Turtle Angel, Louise",
+,,Zippy Koala,Sweet Yogurt,40 mins,40 hours,+14 Film/min,"Any member of Sweet Yogurt, Cutie Goose, Little Yorkie Angel","Any member of Sweet Yogurt, Cutie Goose, Little Yorkie Angel, Danielle",
+,,Sweetie Curly,Sweet Yogurt,40 mins,40 hours,"+1,120 Cod/min","Any member of Sweet Yogurt, Cutie Guru, Little Shiba Angel","Any member of Sweet Yogurt, Cutie Guru, Little Shiba Angel, Marcus",
+,,DuBond,Sunshine Symphony,45 min,48 hours,+10 Film/min,"Any member of Sunshine Symphony, Piano Contender, Probiotic Panther, Pretty Face","Any member of Sunshine Symphony, Little Piggy Angel, Bassist Toad, Leader Pug, Pretty Face",
+,,Louise,Sunshine Symphony,45 min,48 hours,+840 Cod/min,"Any member of Sunshine Symphony, Bamboo Hand Fan, Frisky Pangolin, Drunken Rouge","Any member of Sunshine Symphony, Little Turtle Angel, Guitarist Toad, Guitarist Jackal, Dingle-dangle",
+,,Danielle,Sunshine Symphony,45 min,51 hours,"+1,120 Cod/min","Any member of Sunshine Symphony, Natural Comedian, Zippy Koala, Exquisite Jade","Any member of Sunshine Symphony, Little Yorkie Angel, Vocalist Toad, Bassist Brown Wolf",
+,,Marcus,Sunshine Symphony,45 min,51 hours,+14 Film/min,"Any member of Sunshine Symphony, Chopper, Sweetie Curly, Princess Feather","Any member of Sunshine Symphony, Little Shiba Angel, Drummer Toad, DJ Wolf",
+,,Pretty Face,Eight Tones,35 min,38 hours,+10 Film/min,"Any memeber of Eight Tones, Bassist Toad, Probiotic Panther, DuBond","Any memeber of Eight Tones, Bassist Toad, Vocalist Somoyed, DuBond",
+,,Drunken Rouge,Eight Tones,35 min,38 hours,+840 Cod/min,"Any memeber of Eight Tones, Guitarist Toad, Frisky Pangolin, Louise","Any memeber of Eight Tones, Guitarist Toad, Guitarist Husky, Louise, Dingle-dangle",
+,,Equisite Jade,Eight Tones,35 min,40 hours,+14 Film/min,"Any memeber of Eight Tones, Drummer Toad, Zippy Koala, Danielle","Any memeber of Eight Tones, Vocalitst Toad, Bassist Border Collie, Danielle, Thump-thump",
+,,Princess Feather,Eight Tones,35 min,60 hours,"+1,120 Cod/min","Any memeber of Eight Tones, Vocalist Samoyed, Sweetie Curly, Marcus","Any memeber of Eight Tones, Drummer Toad, Accompanist Penguin, Marcus, Ta-da-da",
+,,Rat-a-tat,Cheesy Notes,40 min,60 hours,+10 Film/min,"Any member of Cheesy Notes, Pretty Face","Any member of Cheesy Notes,",
+,,Dingle-dangle,Cheesy Notes,40 min,60 hours,+840 Cod/min,"Any member of Cheesy Notes, Drunken Rouge","Any member of Cheesy Notes,",
+,,Ta-da-da,Cheesy Notes,40 min,72 hours,+14 Film/min,"Any member of Cheesy Notes, Equisite Jade","Any member of Cheesy Notes,",
+,,Thump-thump,Cheesy Notes,40 min,72 hours,"+1,120 Cod/min","Any member of Cheesy Notes, Princess Feather","Any member of Cheesy Notes,",
+,,Busy Bee-trice,Pomegranate Dance Troupe,40 min,36 hours,+12 Film/min,,,
+,,Steady Sally,Pomegranate Dance Troupe,40 min,42 hours,+880 Cod/min,,,
+,,Gentle Grace,Pomegranate Dance Troupe,40 min,54 hours,+15 Film/min,,,
+,,Elegant Emily,Pomegranate Dance Troupe,40 min,60 hours,"+1,150 Cod/min",,,
+,,Backing Vocalist Beaver,Aloha Band,40 min,72 hours,+12 Film/min,,,
+,,Soloist Beaver,Aloha Band,40 min,48 hours,"+1,120 Cod/min",,,
+,,Accompanist Beaver,Aloha Band,35 min,51 hours,+14 Film/min,,,
+,,Backup Dancer Beaver,Aloha Band,35 min,42 hours,"+1,150 Cod/min",,,
+,,Aaron,Minty Popping Candy,40 min,48 hours,+12 Film/min,,,
+,,Belle,Minty Popping Candy,40  min,48 hours,"+1,200 Cod/min",,,
+,,Ella,Minty Popping Candy,40 min,54 hours,+15 Film/min,,,
+,,Chris,Minty Popping Candy,40 min,60 hours,"+1,250 Film/min",,,
+,,TBA,,40 min,,+12 Film/min,,,
+,,TBA,,40 min,,+880 Cod/min,,,
+,,TBA,,40 min,,+15 Film/min,,,
+,,TBA,,40 min,,"+1,150 Cod/min",,,
+Posters,,,,,,,,,
+Unlocked Posters,,0,Yet-to-unlock Posters,,89,,,,
+Unlocked,Poster Picture,Poster Name,Requirements,,Earning Increase,,,,
+,,Gifted Poster,Unlock Log Plank,,,,,,
+,,Melt Your Heart,Unlock Cutie Hamster,,+50%,,,,
+,,Imperfect Idol,Unlock Cutie Guru,,+50%,,,,
+,,Internal Monologue,Unlock Little Turtle Angel,,+50%,,,,
+,,Purest Song,Fulfill Little Yorkie Angel callback conditions,,+50%,,,,
+,,Tender Sunset,Fulfill Bassist Toad callback conditions,,+50%,,,,
+,,Rainbow Rush,Fulfill Guitarist Toad callback conditions,,+50%,,,,
+,,The Language of Stars,"Fulfill Leader Scotch Collie callback conditions
+
+Facility: Galactic News",,+50%,,,,
+,,Lucky Star,"Unlock Lead Singer Dalmatian
+
+Facility: Galactic News",,+50%,,,,
+,,Clear Sky & Soda,Unlock Vocalist Samoyed,,+50%,,,,
+,,Soloist,Fulfill Accompanist Penguin callback conditions,,+50%,,,,
+,,Restless Notes,"Unlock Leader Pug
+
+Facility: Moment of Silence",,+50%,,,,
+,,Soloist,"Unlock Bassist Brown Wolf
+
+Facility: Moment of Silence",,+50%,,,,
+,,Freestyle Sanctuary,"Unlock Chopper
+
+Wall Decor: Emergency Rose",,+50%,,,,
+,,Bamboo Grove's Gentleman,"Unlock Bamboo Han Fan
+
+Floor Decor: Starry Night Tales",,+50%,,,,
+,,Floral Field,"Unlock Probiotic Panther.
+
+Wall Decor: Little Rainbow.",,+50%,,,,
+,,Thumbelina,Unlock Sweetie Curly,,+50%,,,,
+,,Call a Friend,Unlock Zippy Koala,,+50%,,,,
+,,Childhood Echo,Unlock Frisky Pangolin,,+50%,,,,
+,,Harpist Maiden,Fulfill Danielle callback conditions,,+50%,,,,
+,,Melodious Symphony,Unlock Louise,,+50%,,,,
+,,Sound of Silence,"Fulfill DuBond callback conditions
+
+Floor Decor: Golden Brush",,+50%,,,,
+,,Full Control,"Unlock Marcus
+
+Wall Decor: Bleeding Pigment",,+50%,,,,
+,,A Wee Skiff,"Fulfill Princess Feather callback conditions
+
+Facility: A Night to Remember",,+50%,,,,
+,,Music by the Water,"Unlock Pretty Face
+
+Facility: A Night to Remember",,+50%,,,,
+,,The United Drums,"Fulfill Equisite Jade callback conditions
+
+Facility: A Night to Remember",,+50%,,,,
+,,Celestial Music,"Unlock Drunken Rouge
+
+Facility: A Night to Remember",,+50%,,,,
+,,Milky Sincerity,"Unlock Dingle-dangle
+
+Facility: Marvelous Roast",,+50%,,,,
+,,Cloudy Wheat,"Fulfill Thump-thump callback conditions
+
+Facility: Marvelous Roast",,+50%,,,,
+,,Cheesy Tour,"Unlock Ta-da-da
+
+Facility: Marvelous Roast",,+50%,,,,
+,,Planet Cheese,"Fulfill Rat-a-tat callback conditions
+
+Facility: Marvelous Roast",,+50%,,,,
+,,Ravishing Rose,"Unlock Elegant Emily
+
+Facility: Hazy Vow",,+125%,,,,
+,,Noble of Character,"Unlock Busy Bee-trice
+
+Facility: Hazy Vow",,+100%,,,,
+,,TBA,"Fulfill Steady Sally callback conditions
+
+Facility: Hazy Vow",,+100%,,,,
+,,Sweet Smile,"Unlock Gentle Grace
+
+Facility: Hazy Vow",,+100%,,,,
+,,Theme Park of Joy,"Fulfill Cutie Guru, Little Piggy Angel callback conditions
+
+Facility: Secret of the Vines",,+100%,,,,
+,,Song of Nature,"Fulfill Cutie Goose callback conditions
+
+Facility: Secret of the Vines",,+100%,,,,
+,,Rainbow Slide,"Fulfill Little Turtle Angel, Guitarist Toad callback conditions
+
+Facility: Secret of the Vines",,+100%,,,,
+,,Butterflies in my Stomach,"Unlock Cutie White Bunny, Accompanist Peguin
+
+Facility: Secret of the Vines",,+100%,,,,
+,,Poems and Odes,"Fulfil Bassist Road, Vocalist Samoyed callback conditions
+
+Facility: Secret of the Vines",,+100%,,,,
+,,Air of Youth,"Unlock Guitarist Husky, Bassist Border Collie
+
+Facility: Secret of the Vines",,+100%,,,,
+,,Let's dance!,"Unlock Lead Dance Slim White Dog, Lead Singer Dalmatian
+
+Facility: Galactic News",,+100%,,,,
+,,Reverse City,"Unlock Little Shiba Angel, Rapper Bean
+
+Facility: Galactic News",,+100%,,,,
+,,Dark Night Tales,"Unlock DJ Wolf
+
+Facility: Moment of Silence",,+100%,,,,
+,,Moonlight Trap,"Fulfill Guitarist Jackal, DJ Wold callback conditions
+
+Facility: Moment of Silence",,+100%,,,,
+,,Prime-Time Drama,"Unlock Piano Contender, Natural Comedian
+
+Facility: Elegant Water Fountain",,+100%,,,,
+,,Revamping Old Tunes,"Fulfill Leader Scotch Collie, Chopper callback conditions
+
+Facility: Elegant Water Fountain",,+100%,,,,
+,,Gloomy Fragrance,"Fulfill Cutie Guru, Bamboo Hand Fan callback conditions
+
+Facility: Summer Dream",,+100%,,,,
+,,Recess Fun,"Unlock Accompanist Penguin, Zippy Koala
+
+Floor Decor: Mini Caramel Pudding, Popsicle Impact",,+100%,,,,
+,,Splash Memories,"Fulfill Probiotic Panther, Frisky Pangolin callback conditions
+
+Floor Decor: Little Dancing Bear, Chocolate Lounge Chair",,+100%,,,,
+,,Verdant Section,"Fulfill Little Piggy Angel, Louise callback conditions
+
+Floor Decor: Fine Gown",,+100%,,,,
+,,Disco Night,"Fulfill Leader Pug, Marcus callback conditions
+
+Wall Decor: Prized Books",,+100%,,,,
+,,Dancing on the Strings,"Unlock DuBond, Louise
+
+Floor Decor: Musician Sculpture",,+100%,,,,
+,,Strings and Axles,"Fulfill Pretty Face, Drunken Rouge callback conditions
+
+Facility: A Night to Remember",,+100%,,,,
+,,Whispers in the Bamboo Grove,"Fulfill Chopper, Princess Feather callback conditions
+
+Facility: A Night to Remember",,+100%,,,,
+,,Painting in Painting,"Unlock Bamboo Hand Fan, Equisitie Jade 
+
+Facility: A Night to Remember",,+100%,,,,
+,,Macaron Tempest,"Unlock Rat-a-tat, Thump-thump
+
+Facility: Marvelous Roast",,+100%,,,,
+,,Spinning Halo,"Unlock Rat-a-tat., Zippy Koala
+
+Facility: Marvelous Roast",,+100%,,,,
+,,Candy Rain,"Fulfill Dingle-dangle, Ta-da-da callback conditions
+
+Facility: Marvelous Roast",,+100%,,,,
+,,TBA,"Fulfill Elegant Emily, Gentle Grace callback conditions
+
+Facility: Hazy Vow
+Floor Decor: Mini Watering Can",,+150%,,,,
+,,TBA,"Fulfill DJ Wolf, Busy Bee-trice callback conditions
+
+Facility: Hazy Vow
+Floor Decor: Winding Sign",,+175%,,,,
+,,TBA,"Fulfill Steady Sally, Drummer Toad callback conditions
+
+Facility: Hazy Vow",,+135%,,,,
+,,Green Trap,"Unlock Drummer Toad
+
+Fulfill Cutie White Bunny, Guitarist Toad callback conditions
+
+Facility: Windmill Memories",,+180%,,,,
+,,Resplendent Star,"Unlock Little Piggy Angel
+
+Fulfill Cutie Goose, Little Shiba Angel callback conditions
+
+Facility: Windmill Memories",,+180%,,,,
+,,Elemental Impression,"Fulfill Cutie White Bunny, Guitarist Husky, Bassist Border Collie callback conditions
+
+Facility: Sweet Impression",,+180%,,,,
+,,Lonely Troubles,"Fulfill Cutie White Bunny, Rapper Bean, Leader Scotch Collie callback conditions
+
+Facility: Galactic News",,+180%,,,,
+,,Glow Stick Party,"Fulfill Cutie Hamster, Cutie Goose, DJ Wolf callback conditions
+
+Facility: Moment of Silence",,+180%,,,,
+,,The Trio's Act,"Fulfill Guitarist Toad, Piano Contender, Bamboo Hand Fan
+ callback conditions
+
+Facility: Summer Dream",,+180%,,,,
+,,Nostalgic Hymn,"Unlock Guitarist Husky, Leader Pug, Guitarist Jackal
+
+Facility: Moment of Silence",,+180%,,,,
+,,Team Raibow,"Unlock Bassist Border Collie, Frisky Pangolin, Sweetie Curly
+
+Floor Decor: Colorful Toy Blocks, Ice Cream Cone Photo Panel",,+180%,,,,
+,,Beneath the Stars,"Fulfill Little Piggy Angel, Little Yorkie Angel, Zippy Koala callback conditions
+
+Floor Decor: Sweet Baseball, Tangerine Bubble Pillar",,+180%,,,,
+,,Twilight Trail,"Fulfill Lead Dancer Slim White Dog, Bassist Brown Wolf, DuBond callback conditions
+
+Wall Decor: Dyed Candlestick",,+180%,,,,
+,,Island Memories,"Unlock Cutie White Bunny, Bassist Toad, Danielle",,+180%,,,,
+,,Night Sky Adventure,"Fulfill Drummer Toad, Accompanist Penguin, Equisite Jade callback conditions",,+180%,,,,
+,,Longing Under the Bright Moon,"Unlock Sweetie Curly, Pretty Face, Drunken Rouge",,+180%,,,,
+,,Sweet Donut Dreams,"Fulfill Dingle-dangle, Sweetie Curly, Vocalist Samoyed callback conditions",,+180%,,,,
+,,Lively Shooting Stars,"Unlock Steady Sally, Cute White Bunny, Cutie Hamster
+
+Facility: Hazy Vow",,+150%,,,,
+,,Late Night Plum Blossoms,"Unlock Piano Contender, Elegant Emily, Gentle Grace
+
+Facility: Hazy Vow",,+175%,,,,
+,,Featherlight Sweetness,"Fulfull callback conditions of all the Cutie Girlies
+
+Facility: Sweet Impression",,+250%,,,,
+,,Song of Spring,"Fulfill callback conditions of all the Little Angels Chorus
+
+Facility: Sweet Impression",,+250%,,,,
+,,Soul Voyage,"Fulfill callback conditions of all The Croaks
+
+Facility: Sweet Impression",,+250%,,,,
+,,Flight Path,"Fulfill callback conditions of all Sakura Soda
+
+Facility: Sweet Impression",,+250%,,,,
+,,Keepers of the Universe,"Fulfill callback conditions of all Nebulae
+
+Facility: Galactic News",,+250%,,,,
+,,Classic Climax,"Fulfill callback conditions of all Ball Lightning
+
+Facility: Moment of Silence",,+250%,,,,
+,,Happy Talk Show,"Fulfill callback conditions of all Laughing Out Loud
+
+Facility: Summer Dream",,+250%,,,,
+,,Yogurt Attack,"Fulfill callback conditions of all Sweet Yogurt
+
+Floor Decor: Donut Flowerpot, Sweetheart Stool, Gummy Slide",,+250%,,,,
+,,Divine Resonance,"Fulfill callback conditions of all Sunshine Symphony
+
+Facility: Unlock Golden Age",,+250%,,,,
+,,Smiling By The Window,"Fulfill callback conditions of all Eight Tones
+
+Facility: A Night to Remember",,+250%,,,,
+,,Energetic Morning,"Full callback conditions of all Cheesy Notes
+
+Facility: Marvelous Roast",,+250%,,,,
+,,TBA,"Full callback conditions of all Pomegranate Dance Troupe
+
+Facility: Hazy Vow
+Floor Decor: Openwork Screen",,+250%,,,,

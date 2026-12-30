@@ -1,0 +1,280 @@
+Fulfilled?,Requirement,Type,Price,Stars,Prerequisites,Notes
+,Ice Cream Stall,Booth Owner,,"18,000",,Use Starfish or Squid to attract
+,Stray Wild Panda,Booth Owner,,"22,000",,"Use Crab, Starfish, Red Puffer, or Squid at night to attract"
+,Tailor Liu,Booth Owner,,,,Use Shark or Red Puffer to attract
+,Traditional Popcorn,Booth Owner,,,,Use Tree Branch to attract
+,Wholegrain Pancake,Booth Owner,,,,Use Flounder or Hermit Crab to attract
+,Abi,Customer,,,,See Customers table for details.
+,Border Collie,Customer,,,,See Customers table for details.
+,Cici,Customer,,,,See Customers table for details.
+,Insta-Pup,Customer,,,,See Customers table for details.
+,Lady Snow Fox,Customer,,,,See Customers table for details.
+,Little Fox,Customer,,,,See Customers table for details.
+,Otter,Customer,,,,See Customers table for details.
+,Pangolin Baby,Customer,,,,See Customers table for details.
+,Shiba,Customer,,,,See Customers table for details.
+,Snow Leopard Pup,Customer,,,,See Customers table for details.
+,White Shiba,Customer,,,,See Customers table for details.
+,Advanced Counter,Facility,"1,150,000","3,400",,Counter (Kitchen)
+,Afternoon Teatime,Facility,"3,000,000",,,Cold Food Section (Terrace)
+,Artsy Table,Facility,"1,360,000",,,Garden Table (Garden)
+,Astronomer,Facility,"5,000,000",,,Telescope  (Terrace)
+,Automated Refills,Facility,"9,250,000","60,000",,Ice Cream (Buffet)
+,Banana Peel Capsule Machine,Facility,"45,000,000","150,000",,Gachapon (Buffet)
+,Bastet Fountain,Facility,"2,350,000","3,600",,Wishing Well (Garden)
+,Bird Bath,Facility,"420,000","1,000",,Wishing Well (Garden)
+,Blinds,Facility,"12,500",140,,Window (Kitchen)
+,Blue Flower Bed,Facility,"850,000",,,Bluebell Garden (Garden)
+,Blue Folding Curtain,Facility,"4,900,000",,Alice's Storybook 1,Curtains (Restaurant)
+,Bone Shelf,Facility,"6,200,000",,Buckwheat Noodles,Cupboard (Kitchen)
+,Candy Hearts Cabinet,Facility,"6,600,000",,Alice's Storybook 2,Dessert Bar (Restaurant)
+,Casual Log,Facility,"8,000",,,Coffee Bar (Restaurant)
+,Celebrity Chef,Facility,"98,000",400,,Wall Decor (Restaurant)
+,Chocolate Time,Facility,"13,000,000",,,Coffee Bar (Restaurant)
+,Classical Collection Counter,Facility,"2,500,000",,,Display Stand  (Terrace)
+,Cod Under the Sun,Facility,"1,000,000",,,"Tip Desk (Restaurant), during Children's Day Event"
+,Cozy Table,Facility,"290,000",,,Garden Table (Garden)
+,Cute Sketch,Facility,"22,000",,,Wall Decor (Restaurant)
+,Delicious Baskets of Bread,Facility,"2,100,000",,,Tip Desk (Restaurant)
+,Delicious Trap,Facility,"4,800,000",,,
+,Dreams of Tattered Leaves,Facility,"6,800,000",,Alice's Storybook 1,Curtains (Restaurant)
+,Eagle Express,Facility,"780,000",,,Mailbox (Garden)
+,Elegant Cabinets,Facility,"705,000","2,350",,Cabinet (Kitchen)
+,Elegant Cafe,Facility,"135,000",420,,Coffee Bar (Restaurant)
+,Elegant Window,Facility,"360,000",980,,Window (Kitchen)
+,Fairy Bluebells,Facility,"1,500,000",,,Bluebell Garden (Garden)
+,Fantasy Carrot,Facility,"10,500,000","45,000",,Goods (Kitchen)
+,Fine Liquor,Facility,"600,000","2,000",,Bar (Restaurant)
+,Fine Oven,Facility,"115,000",540,,Oven (Kitchen)
+,Fine Produce,Facility,"100,000",550,,Goods (Kitchen)
+,Fine Wooden Table,Facility,"65,000",150,,Coffee Bar (Restaurant)
+,Fluttering Envelopes,Facility,"26,500,000",,,Mailbox (Garden)
+,Forest Respite,Facility,"50,000,000","240,000",,Refrigerator (Takeout)
+,Fruit Platter,Facility,"2,000",,,Dessert Bar (Restaurant)
+,Gilded Antique Cabinet,Facility,200,,,Cabinet (Kitchen); PRICE IN DIAMONDS
+,Gilded Conveyor Belt,Facility,"53,500,000",,,Conveyor Belts (Buffet)
+,Greenhouse Rose,Facility,"40,000,000","90,000",,Plant (Restaurant)
+,Hanging Barbecue,Facility,"400,000","1,000",,Barbecue (Garden)
+,Heartwarming Dessert,Facility,"18,000,000","65,000",,Ice Cream (Buffet)
+,High-End Fridge,Facility,"1,450,000","3,800",,Fridge (Kitchen)
+,Hummingbird Post,Facility,"480,000",,,Mailbox (Garden)
+,Kitty Seat,Facility,"2,650,000","10,000",,Resting Area (Takeout)
+,Lavish Cakes,Facility,"125,000",380,,Dessert Bar (Restaurant)
+,Log Aroma,Facility,"2,500,000",,,Sink (Terrace)
+,Lux Red Curtain,Facility,"265,000","1,300",,Curtains (Restaurant)
+,Lux Shade,Facility,"340,000","1,800",,Plant (Restaurant)
+,Melodious Echo,Facility,"7,000,000",,,Floor Decorations  (Terrace)
+,Message Bottle,Facility,"7,600,000","15,000",,Wall Hangings (Buffet)
+,Modern Barbecue,Facility,"720,000","1,800",,Barbecue (Garden)
+,Monster Dessert,Facility,"7,300,000",,,Dessert Bar (Restaurant)
+,Moonlight Aria,Facility,"900,000",,,Bar (Restaurant)
+,Mushroom Forest,Facility,"4,200,000",,Insta-Pup's Letter,Plant (Restaurant)
+,Mushroom Love,Facility,"30,000,000","25,000",,Counter (Kitchen)
+,Mysterious Tree Hole,Facility,"22,000,000","70,000",,Sliding Doors (Buffet)
+,Ocean Fishing Net,Facility,"5,400,000",,,Wall Decor (Restaurant)
+,Ornate Oven,Facility,"920,000","3,250",,Oven (Kitchen)
+,Oval Mat,Facility,"210,000",700,,Mat (Restaurant)
+,Patisserie Counter,Facility,"380,000","1,200",,Dessert Bar (Restaurant)
+,Pretty Fridge,Facility,"155,000",900,,Fridge (Kitchen)
+,Pumpkin Chest,Facility,"11,000,000",,,Mailbox (Garden)
+,Reverie Coffee Bar,Facility,"26,500,000","75,000",,Coffee Bar (Restaurant)
+,Reverie Fence,Facility,"12,050,000","50,000",,Fence (Garden)
+,Reverie Fridge,Facility,"13,050,000",,Newspaper 4,Fridge (Kitchen)
+,Reverie Table,Facility,"18,500,000","65,000",,Garden Table (Garden)
+,Reverie Takeout Counter,Facility,"30,500,000","100,000",,Takeout Counter (Takeout)
+,Reverie Wall Lamp,Facility,"9,100,000","18,000",,Wall Hangings (Buffet)
+,River God Pond,Facility,"860,000","2,000",,Wishing Well (Garden)
+,Rose of Truth,Facility,"6,000,000",,,Wall Decor (Restaurant)
+,Rotating Barbecue,Facility,"1,800,000","3,850",,Barbecue (Garden)
+,Rustic Curtain,Facility,"75,000",320,,Curtains (Restaurant)
+,Sadako's Well,Facility,"8,600,000",,"Little Fox's Diary 2, Strawberry Shaved Ice",Wishing Well (Garden)
+,Scrumptious Dinner,Facility,"28,000,000","28,500",,Cabinet (Kitchen)
+,Seashell Counter,Facility,"21,000,000","80,000",,Tip Desk (Restaurant)
+,Seaside Table,Facility,"12,000,000","80,000",,Garden Table (Garden)
+,Simple Barbecue,Facility,"80,000",600,,Barbecue (Garden)
+,Snowball Brew,Facility,170,,,Bar (Restaurant); PRICE IN DIAMONDS
+,Springtime Snack Mat,Facility,"1,500,000",,,Snack Counter  (Terrace)
+,Starry Fantasy,Facility,"9,000,000","26,000",,Curtains (Restaurant)
+,Stone Path,Facility,"46,500",800,,Path (Garden)
+,Stump Mailbox,Facility,"40,000",,,Mailbox (Garden)
+,Summer Sun,Facility,"60,000,000",,,Cold Food Section (Terrace)
+,Sweet Love,Facility,"6,000,000","8,000",,Cupboard (Kitchen)
+,The Days of Old,Facility,"7,700,000","10,000",,Counter (Kitchen)
+,Tipsy Tide,Facility,160,,,Meal Side Cabinet (Terrace); PRICE IN DIAMONDS
+,Tree of Despair,Facility,"820,000",,Iced Lemon Tea,Plant (Restaurant)
+,Vibe Night Light,Facility,"5,500,000",,,Floor Lamp (Terrace)
+,VIP Treatment,Facility,"450,000","1,800",,Coffee Bar (Restaurant)
+,Wild Fern,Facility,"1,200",,,Plant (Restaurant)
+,Winged Poetry,Facility,120,,,Kitchen Rack (Kitchen); PRICE IN DIAMONDS
+,Wispy Clouds,Facility,"78,000,000","180,000",,Gachapon (Buffet)
+,Wooden Path,Facility,"360,000","1,200",,Path (Garden)
+,Yellow Flower Bed,Facility,"180,000",,,Daisy Garden (Garden)
+,Yellow Silk Curtain,Facility,"3,300,000",,,Curtains (Restaurant)
+,Alice's Storybook 1,Letter,,,,"Send Hedwig with [Rose, Gold Can, Seed] or [Bluebell, Gold Can, Rose]"
+,Alice's Storybook 2,Letter,,,,"Send Hedwig with [White Rose, Rose, Sunflower]"
+,Border Collie's Letter,Letter,,,"Border Collie, Border Collie's Train Bentos","Send Hedwig with [Sunflower, Bluebell, Rose]"
+,Border Collie's Postcard,Letter,,,Border Collie's Letter,"Send Hedwig with [Rose, White Rose, Bluebell] or [Rose, White Rose, Sunflower]"
+,Eggy's Diary 2,Letter,,,"Cici, Abi","Send Hedwig with [White Rose, Sakura, Clover]"
+,Insta-Pup's Letter,Letter,,,Insta-Pup,"Send Hedwig with [Sunflower, Rose, Copper Can]"
+,Little Fox's Diary 2,Letter,,,Little Fox,"Send Hedwig with [Sunflower, Clover, Rose]"
+,Little Fox's Letter,Letter,,"10,000",,"Send Hedwig with [Sunflower, Seed, Iron Can]"
+,New Zealand Journal Page 1,Letter,,"6,500",,"Send Hedwig with [Daisy, Rose, Bluebell]"
+,New Zealand Journal Page 2,Letter,,,"Heat-intolerant Alpaca's Order, New Zealand Journal Page 1","Send Hedwig with [Bluebell, Rose, Sunflower]"
+,Newspaper 1,Letter,,,,"Send Hedwig with [Iron Can, Copper Can, Gold Can] or [Daisy, Sunflower, Rose]"
+,Newspaper 4,Letter,,"15,000",,"Send Hedwig with [Sunflower, Bluebell, Gold Can]"
+,Old Journal Page 2,Letter,,,Cici,"Send Hedwig with [Bluebell, White Rose, Sunflower]"
+,Otter's Letter 1,Letter,,,Otter,"Send Hedwig with [White Rose, Bluebell, Iron Can]"
+,Party Puppy's Response,Letter,,,Party Order,"Send Hedwig with [Sunflower, Rose, Bluebell]"
+,Picnic Photo,Letter,,"15,000",,"Send Hedwig with [White Rose, Gold Can, Seed]"
+,Shiba Puppy's Photo,Letter,,,"Shiba's Letter, Shiba's Wedding Order","Send Hedwig with [Daisy, White Rose, anything] or [Daisy, Daisy, Daisy]"
+,Shiba's Letter,Letter,,"2,800","Shiba, White Shiba","Send Hedwig with [White Rose, Sunflower, Rose]"
+,Sunset Luxury Tours,Letter,,,Newspaper 1,"Send Hedwig with [Daisy, Bluebell, anything]"
+,Golden Bamboo,Memento,,,,Obtainable via Gachapon
+,Peach Blossom Amber,Memento,,,,Obtainable via Gachapon
+,Adzuki Bean Bun,Recipe,"9,800",210,,
+,Adzuki Bean Dumpling,Recipe,"1,100",40,,
+,Americano,Recipe,900,15,,
+,Avocado Sandwich,Recipe,"16,000,000","16,500",,
+,Bagel,Recipe,"2,500",60,,
+,Bah Kut Teh,Recipe,"13,700,000",,,
+,Baked Fish,Recipe,"225,000","1,630",,
+,Banana Boat,Recipe,"8,000,000",,,
+,Beef Wellington,Recipe,"6,800,000","8,000",,
+,Beer,Recipe,"140,000","1,250",,
+,Bento,Recipe,"360,000","1,960",,
+,Bibimbap,Recipe,"9,000",200,,
+,Black Sesame Paste,Recipe,"28,000,000","38,000",,
+,Blueberry Pancake,Recipe,"36,000",400,,
+,Boneless Chicken Tenders,Recipe,"5,800,000","7,500",,
+,Boston Lobster,Recipe,"65,000,000","300,000",,
+,Bouquet Cake,Recipe,"18,000,000","12,500",,
+,Buckwheat Noodles,Recipe,"20,000,000","23,000",,
+,Buttered Toast,Recipe,"2,700",70,,
+,Buttery Apple,Recipe,"71,000,000",,,
+,Candied Hawthorn,Recipe,"7,000",,Mysterious Order,
+,Candied Strawberries,Recipe,"700,000","3,600",,
+,Cappuccino,Recipe,"2,000",,Wounded Bear's Cookery Lessons,
+,Chicken Burger,Recipe,"1,200,000","5,000",,
+,Chicken Cordon Bleu,Recipe,"76,000,000",,,
+,Chicken Feet in Black Bean Sauce,Recipe,"18,000,000",,,
+,Chilled Edamame,Recipe,"22,000,000",,Picnic Photo,
+,Chinese Cabbage Broth,Recipe,"60,000,000",,,
+,Chocolate Cake,Recipe,"300,000","1,860",,
+,Christmas Pudding,Recipe,"42,000,000",,,
+,Cloud Cake,Recipe,"69,000,000",,,
+,Coconut Cassia Wine,Recipe,"8,000,000",,Border Collie's Postcard,
+,Coconut Milk Pudding,Recipe,"33,000,000",,,
+,Cola,Recipe,"390,000","2,200",,
+,Cola Wings,Recipe,"8,000,000",,,
+,Cold Watermelon,Recipe,"10,000,000","11,000",,
+,Colonel Nuggets,Recipe,"14,000,000","100,000",,
+,Cookies,Recipe,"800,000","4,000",,
+,Crab-Stuffed Orange,Recipe,"58,000,000",,,
+,Cream of Mushroom Soup,Recipe,"150,000",,,
+,Crispy Fried Meat,Recipe,"22,000,000",,,
+,Croissant,Recipe,"45,000",500,,
+,Cup Noodles,Recipe,"122,000","1,100",,
+,Cupcake,Recipe,"330,000","1,910",,
+,Curried Crab,Recipe,"16,800,000",,,
+,Curry Rice,Recipe,"15,000",250,,
+,Custard Bun,Recipe,"48,000",520,,
+,Dongpo Pork,Recipe,"16,000,000",,,
+,Dumplings,Recipe,"64,000",620,,
+,Eggscellent Bowl,Recipe,"5,000,000","9,000",,
+,Eight Treasure Rice Pudding,Recipe,"21,500,000",,,
+,Escargot,Recipe,"18,000,000",,,
+,Espresso,Recipe,"2,600",65,,
+,Exquisite Eggnog,Recipe,"20,000,000",,,
+,Fish of Abundance,Recipe,"7,500,000",,Stray Wild Panda,
+,Fried Potato,Recipe,"9,500,000",,,
+,Fried Rice,Recipe,"230,000","1,680",,
+,Fried Shrimp in Red Rice Noodle Rolls,Recipe,"66,000,000",,,
+,Fried Shrimp Sushi,Recipe,"85,000",750,,
+,Fried Tofu,Recipe,"450,000","2,500",,
+,Fries,Recipe,"5,000",90,,
+,Glutinous Rice Cake,Recipe,"22,300,000","10,000",,
+,Hot Dry Noodles,Recipe,"14,000,000",,,
+,Hot Pot,Recipe,"110,000","1,000",,
+,Iced Lemon Tea,Recipe,"18,000,000","19,500",,
+,Jellybean Snow Cone,Recipe,"72,000,000",,,
+,Kebabs,Recipe,"95,000",850,,
+,Kimbap,Recipe,"90,000",800,,
+,Log Cake,Recipe,"70,000,000",,,Dessert Bar (Restaurant)
+,Longjing Prawns,Recipe,"53,000,000",,,
+,Mango Sticky Rice,Recipe,"1,200,000",,,
+,Mango Surprise,Recipe,"2,000,000","7,000",,
+,Mapo Tofu,Recipe,"28,500,000","40,000",,
+,Martini,Recipe,"280,000","1,810",,
+,Matcha Cake Roll,Recipe,"8,000,000",,,
+,Matcha Taiyaki,Recipe,"7,400",150,,
+,Meat Egg and Mushroom Beancurd Roll,Recipe,"20,000,000",,,
+,Montblanc,Recipe,"1,400,000","5,500",,
+,Mugwort Dumpling,Recipe,"6,800,000",,,
+,Mulled Wine,Recipe,"16,000,000",,,
+,Mushroom Pasta,Recipe,"51,000",530,,
+,Omurice,Recipe,"5,200",110,,
+,Orange Juice,Recipe,"500,000","2,800",,
+,Paella,Recipe,"52,000,000",,,
+,Parfait,Recipe,"7,800,000",,,
+,Peach Blossom Sliced Fish,Recipe,"18,000",,Peach Blossom Amber,
+,Pearl Milk Tea,Recipe,"2,800,000",,Traditional Popcorn,
+,Pineapple Bun,Recipe,"25,000,000","100,000",,
+,Pineapple Rice,Recipe,"16,000,000","120,000",,
+,Pizza,Recipe,"148,000",,Begging Raccoon,
+,Playful Cake,Recipe,"20,000,000",,,
+,Popcorn,Recipe,"550,000","3,200",,
+,Porridge & Jam,Recipe,"7,800",160,,
+,Pumpkin Soup,Recipe,"100,000",,,
+,Purple Sweet Potato Bun,Recipe,400,,,
+,Ramen,Recipe,"34,000",360,,
+,Raspberry Yogurt,Recipe,"2,300,000",,White Shiba's Assignment,
+,Rice Pudding,Recipe,"900,000","4,500",,
+,Roast Shrimp,Recipe,"22,000",290,,
+,Roast Turkey,Recipe,"16,000,000",,,
+,Roasted Sweet Potato,Recipe,"4,000,000",,Wholegrain Pancake,
+,Roe Sushi,Recipe,"60,000",590,,
+,Roujiamo,Recipe,"33,000,000","200,000",,
+,Sake,Recipe,"32,000",320,,
+,Salmon Sushi,Recipe,"116,000","1,050",,
+,Scrambled Eggs & Tomatoes,Recipe,"10,600",220,,
+,Seared Scallops,Recipe,"48,000,000",,,
+,Seaweed Rice Ball,Recipe,0,,,
+,Shaved Ice,Recipe,"156,000","1,320",,
+,Shumai,Recipe,"35,000,000",,,
+,Smoked Ham,Recipe,"33,000,000",,,
+,Snail Noodles,Recipe,"24,000,000","28,000",,
+,Soy Milk & Cruller,Recipe,"220,000","1,580",,
+,Spaghetti,Recipe,"196,000","1,450",,
+,Spicy Chicken Skewers,Recipe,"19,000,000","70,000",,
+,Spicy Crawdads,Recipe,"12,000,000","12,500",Insta-Pup's Letter,
+,Springtime Bamboo Stuffed Rice,Recipe,"8,000",,Golden Bamboo,
+,Steamboat,Recipe,"1,300,000",,Ice Cream Stall,
+,Steamed Clams,Recipe,"1,000",25,,
+,Steamed Garlic Shrimp with Vermicelli,Recipe,"59,000,000",,,
+,Strawberry and Cream Toast,Recipe,"22,000,000","13,000",,
+,Strawberry Pancake,Recipe,"5,400",130,,
+,Strawberry Pudding,Recipe,"16,000,000",,,
+,Strawberry Shaved Ice,Recipe,"14,000,000","14,000",,
+,Sweet and Sour Pork,Recipe,"5,000,000",,,
+,Sweet Dumplings,Recipe,"1,600,000","6,000",,
+,Sweet Sticky Rice in Lotus Root with Osmanthus Syrup,Recipe,"8,880,000",,,
+,Sycee Dumplings,Recipe,"3,000,000",,Tailor Liu,
+,Taco,Recipe,"260,000","1,760",,
+,Taiyaki,Recipe,0,,,
+,Takoyaki,Recipe,"3,500,000","8,000",,
+,Tea,Recipe,"186,000","1,400",,
+,Teddy Bento,Recipe,"35,000,000",,,
+,Two-colored Macaron,Recipe,"6,100,000",,,
+,Whiskey,Recipe,"68,000",650,,
+,Wrap,Recipe,"206,000","1,500",,
+,Artist Badger's Morning Coffee,Story,,,,
+,Begging Raccoon,Story,,,,
+,Boar's Banquet,Story,,,,
+,Border Collie's Train Bentos,Story,,,,
+,Heat-intolerant Alpaca's Order,Story,,,,
+,Mysterious Order,Story,,,,
+,Mysterious Order,Story,,,,
+,Party Order,Story,,,,
+,Shiba's Wedding Order,Story,,,,
+,White Shiba's Assignment,Story,,,,
+,Wounded Bear's Cookery Lessons,Story,,,,

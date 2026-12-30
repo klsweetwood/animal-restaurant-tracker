@@ -1,0 +1,132 @@
+Unlocked Booth Owners,,0,Yet-to-unlock Booth Owners,,,118,,,,Appearance Probaility,,
+Unlocked,Vendor Picture,Vendor Name,Minigame,Likes,Appearance time range,Required Rating,Required Customer,Unlocks,Rent,06:00 - 12:00,12:00 - 19:00,19:00 - 06:00
+"Note: Updates to Booth Owner Appearance Probability are unavailable after v.9.9.0 (3/10/2022), making these percentages outdated with each addition afterwards.",,,,,,,,,,,,
+Last Updated: 22/Jan/2025,,Version: v10.8.0.g,,,,,,,,,,
+,,Traditional Popcorn,No,Tree Branch,Anytime,,,Recipe: Pearl Milk Tea,10 plates every 5 minutes. Cod rewards may sometimes be given too,52.91%,52.91%,52.91%
+,,Old Joe,"Yes, Old Joe's BBQ Minigame
+(55% chance to play)","Tree Branch, Clownfish",Anytime,,Shiba,,10 plates every 5 minutes. Stars may sometimes be given too.,"16.75%, 12.68%","16.75%, 12.68%","16.75%, 12.68%"
+,,Portrait Drawing Booth,"Yes, Portrait Drawing Booth's Coloring Minigame","Tree Branch, Clownfish",Anytime,"6,000",,,10 plates every 5 minutes. Cod rewards may sometimes be given too,"5.29%, 7.04%","5.29%, 7.04%","5.29%, 7.04%"
+,,Sketch Artist,"Yes, Sketch Artist's Coloring Minigame
+(33% chance to play)","Clownfish, Flounder",Anytime,,,,10 plates every 5 minutes. Stars may sometimes be given too,"21.13%, 15.06%","21.13%, 15.06%","21.13%, 15.06%"
+,,Picnicking Rabbit,No,"Clownfish, Flounder",Anytime,,,,10 plates every 5 minutes. Stars may sometimes be given too,"3.52%, 6.02%","3.52%, 6.02%","3.52%, 6.02%"
+,,Hillside's Stinkiest,No,"Jellyfish, Clownfish",Anytime,"10,000",,,15 plates every 5 minutes. Cod rewards may sometimes be given too,"3.09%, 2.11%","3.09%, 2.11%","3.09%, 2.11%"
+,,Picnicking Duck,"Yes, Picnicking Duck's Find the Duck Minigame
+(33% chance to play)","Jellyfish, Flounder",Anytime,,Chocolate Lab,,15 plates every 5 minutes. Cod rewards may sometimes be given too,"14.43, 24.10%","14.43, 24.10%","14.43, 24.10%"
+,,Prosperity Pineapple,No,"Flounder, Squid",Anytime,,,,15 plates every 5 minutes. Cod rewards may sometimes be given too,"5.72%, 8.15%","5.72%, 8.15%","5.72%, 8.15%"
+,,Wholegrain Pancake,No,"Flounder, Hermit Crab",Anytime,,,Recipe: Roasted Sweet Potato,15 plates every 5 minutes. Stars may sometimes be given too,"1.81%, 7.41%","1.81%, 7.41%","1.81%, 7.41%"
+,,Convenience Buns,No,"Jellyfish, Crab, Squid",6:00-12:00,,Boston Terrier,,20 plates every 5 minutes. Stars may sometimes be given too,"25.77%, 10.34%, 24.46%",,
+,,Love-filled Buns,No,"Jellyfish, Hermit Crab",6:00-12:00,,,,20 plates every 5 minutes. Cod rewards may sometimes be given too,"7.73%, 18.52%",,
+,,Reverie Cotton Candy,No,"Jellyfish, Squid, Seahorse",Anytime,,,,20 plates every 5 minutes. Cod rewards may sometimes be given too,"1.03%, 2.17%, 6.72%","1.03%, 2.17%, 6.72%","1.03%, 2.17%, 6.72%"
+,,Slum Cotton Candy,No,"Crab, Starfish, Squid, Pink Shell",12:00-19:00,,,,25 plates every 5 minutes. Cod rewards may sometimes be given too,,"18.09%, 13.83%, 16.30%, 10.64%",
+,,Stray Wild Panda,"Yes, Stray Wild Panda's Catch the Food Minigame
+(33% chance to play)","Crab, Starfish, Red Puffer, Squid",19:00-06:00,"22,000",,Recipe: Fish of Abundance,25 plates every 5 minutes. Stars may sometimes be given too,,,"2.07%, 5.14%, 7.79%, 3.26%"
+,,Scavenging Skinny Dog,No,"Squid, Cuttlefish",Anytime,,,,25 plates every 5 minutes. Stars may sometimes be given too,"1.09%, 7.44%","1.09%, 7.44%","1.09%, 7.44%"
+,,Candied Hawthorn,No,"Crab, Red Puffer, Pink Shell",19:00-06:00,"26,000",,,30 plates every 5 minutes. Stars may sometimes be given too,,,"23.26%, 21.65%, 19.15%"
+,,Mouse Market,No,"Crab, Pink Shell",Anytime,"30,000",,,30 plates every 5 minutes. Cod rewards may sometimes be given too,"4.13%, 6.38%","4.13%, 6.38%","4.13%, 6.38%"
+,,Flower Shop,No,"Crab, Butterflyfish",Anytime,,,,35 plates every 5 minutes. Cod rewards may sometimes be given too,"1.29%, 19.42%","1.29%, 19.42%","1.29%, 19.42%"
+,,Bunny's Back Garden,No,"Shark, Starfish, Pink Shell",12:00-20:00,"50,000",,,35 plates every 5 minutes. Stars may sometimes be given too,,"22.51%, 9.88%, 8.51%",
+,,Garden Plot,No,"Shark, Pink Shell",Anytime,,Sloth,,35 plates every 5 minutes. Cod rewards may sometimes be given too,"5.63%, 2.34%","5.63%, 2.34%","5.63%, 2.34%"
+,,Cut Cake,"Yes, Cut Cake's Cake Cutting Minigame
+(100% chance to play)","Pink Shell, Cuttlefish",Anytime,,,,35 plates every 5 minutes. Stars may sometimes be given too,"2.77%, 18.60%","2.77%, 18.60%","2.77%, 18.60%"
+,,Flora's Ring Toss,"Yes, Flora's Ring Toss Minigame
+(55% chance to play)","Crab, Squid, Goldfish",12:00-24:00,,,,40 Plates every 5 minutes. Cod rewards may sometimes be given too,,,"6.20%, 7.61%, 4.35%"
+,,Bamboo Hot and Sour Noodles,No,"Shark, Starfish, Red Puffer",Anytime,"70,000",,,40 plates every 5 minutes. Cod rewards may sometimes be given too,"11.26%, 19.76%, 15.15%","11.26%, 19.76%, 15.15%","11.26%, 19.76%, 15.15%"
+,,Terrible Pancake,No,"Starfish, Sea Urchin, Goldfish",6:00-12:00,,,,45 plates every 5 minutes. Stars may sometimes be given too,"2.17%, 6.90%, 14.49%",,
+,,Japanese Cuisine,"Yes, Japanese Cuisine's Fishing Minigame
+(100% chance to play)","Starfish, Butterflyfish",Anytime,,,,45 plates every 5 minutes. Stars may sometimes be given too,"0.59%, 1.94%","0.59%, 1.94%","0.59%, 1.94%"
+,,Bear's Takoyaki,"Yes, Bear's Takoyaki's Matching Minigame","Shark, Red Puffer, Ray",Anytime,,,,45 plates every 5 minutes. Cod rewards may sometimes be given too,"7.50%, 10.82%, 8.33%","7.50%, 10.82%, 8.33%","7.50%, 10.82%, 8.33%"
+,,Rabbit's Breakfast,No,Red Puffer,6:00-12:00,,,,45 plates every 5 minutes. Stars may sometimes be given too,2.16%,,
+,,Hedgehog's Breakfast,No,"Shark, Red Puffer",6:00-12:00,,,,45 plates every 5 minutes. Cod rewards may sometimes be given too,"3.00%, 0.87%",,
+,,Sweet Malt Candy,No,"Shark, Sea Urchin",Anytime,"90,000",,,50 plates every 5 minutes. Stars may sometimes be given too,"1.13%, 1.72%","1.13%, 1.72%","1.13%, 1.72%"
+,,Scavenging Puppies and Kitties,No,"Shark, Cuttlefish",Anytime,,Dalmatian,,50 plates every 5 minutes. Stars may sometimes be given too,"0.56%, 1.86%","0.56%, 1.86%","0.56%, 1.86%"
+,,Beancurd Dessert,No,"Jellyfish, Flounder",Anytime,,,,15 plates every 5 minutes. Stars may sometimes be given too,"10.31%, 9.04%","10.31%, 9.04%","10.31%, 9.04%"
+,,Bowl Pudding,"Yes, Bowl Pudding's Matching Minigame
+(55% chance to play)","Clownfish, Jellyfish",Anytime,"14,000",,,20 plates every 5 minutes. Cod rewards may sometimes be given too,"5.63%, 5.15%","5.63%, 5.15%","5.63%, 5.15%"
+,,Ice Cream Stall,No,"Starfish, Squid",Anytime,"18,000",,Recipe: Steamboat,20 plates every 5 minutes. Stars may sometimes be given too,"15.81%, 10.87","15.81%, 10.87","15.81%, 10.87"
+,,Golden Fried Potatoes,No,"Crab, Pink Shell",Anytime,,,,25 plates every 5 minutes. Stars may sometimes be given too,"7.75%, 12.77%","7.75%, 12.77%","7.75%, 12.77%"
+,,American Hot Dog,No,"Crab, Starfish",Anytime,,,,25 plates every 5 minutes. Cod rewards may sometimes be given too,"4.65%, 7.11%","4.65%, 7.11%","4.65%, 7.11%"
+,,Honeydew Shaved Ice,No,"Crab, Pink Shell",Anytime,,Penguin,,30 plates every 5 minutes. Cod rewards may sometimes be given too,"2.58%, 4.26%","2.58%, 4.26%","2.58%, 4.26%"
+,,Traditional Bowl Pudding,No,"Starfish, Pink Shell",Anytime,,,,30 plates every 5 minutes. Stars may sometimes be given too,"5.93%, 3.40%","5.93%, 3.40%","5.93%, 3.40%"
+,,Fresh Glutinous Rice Cake,No,"Starfish, Pink Shell",12:00-19:00,,,,30 plates every 5 minutes. Cod rewards may sometimes be given too,,"3.95%, 2.55%",
+,,Egg Waffle,No,"Starfish, Red Puffer",Anytime,,,,35 plates every 5 minutes. Stars may sometimes be given too,"3.16%, 4.33%","3.16%, 4.33%","3.16%, 4.33%"
+,,Tailor Liu,"Yes, Tailor Liu's Sewing Minigame
+(76% chance to play)","Shark, Red Puffer",Anytime,,,Recipe: Sycee Dumplings,40 plates every 5 minutes. Cod rewards may sometimes be given too,"16.89%, 12.99%","16.89%, 12.99%","16.89%, 12.99%"
+,,Love Salon,No,"Shark, Red Puffer",Anytime,,,,40 plates every 5 minutes. Stars may sometimes be given too,"3.75%, 3.46%","3.75%, 3.46%","3.75%, 3.46%"
+,,Fried Quail Eggs,No,"Shark, Ray",Anytime,,,,40 plates every 5 minutes. Cod rewards may sometimes be given too,"13.13%, 12.50%","13.13%, 12.50%","13.13%, 12.50%"
+,,Ice Cream Truck,No,"Shark, Seahorse",Anytime,,,,50 plates every 5 minutes. Stars may sometimes be given too,"1.88%, 1.68%","1.88%, 1.68%","1.88%, 1.68%"
+,,Street Stall Hiring,"Yes, Street Stall Hiring's Math Quiz Minigame
+(55% chance to play)","Clownfish, Squid",Anytime,,,,30 plates every 5 minutes. Stars may sometimes be given too,"4.93%, 2.72%","4.93%, 2.72%","4.93%, 2.72%"
+,,Summer Iced Jelly,No,"Jellyfish, Flounder, Seahorse",Anytime,,,,30 plates every 5 minutes. Stars may sometimes be given too,"3.61%, 3.01%, 16.81%","3.61%, 3.01%, 16.81%","3.61%, 3.01%, 16.81%"
+,,Piggy's Crawdads,No,"Crab, Sea Urchin",Anytime,,,,40 plates every 5 minutes. Cod rewards may sometimes be given too,"1.55%, 12.93%","1.55%, 12.93%","1.55%, 12.93%"
+,,Skillfull Massage,No,Sea Urchin,Anytime,,,,55 plates every 5 minutes. Cod rewards may sometimes be given too,25.86%,25.86%,25.86%
+,,Rainbow Shop Stationary,No,Sea Urchin,Anytime,,,,55 plates every 5 minutes. Stars may sometimes be given too,8.62%,8.62%,8.62%
+,,Bicycle Repairs,No,Seahorse,Anytime,,,,55 plates every 5 minutes. Cod rewards may sometimes be given too,25.21%,25.21%,25.21%
+,,Encounters Photo Studio,No,Seahorse,Anytime,,,,55 plates every 5 minutes. Stars may sometimes be given too,8.40%,8.40%,8.40%
+,,Love Tribe,"Yes, Love Tribe's Sewing Minigame",Cuttlefish,Anytime,,,,55 plates every 5 minutes. Cod rewards may sometimes be given too,27.91%,27.91%,27.91%
+,,Fortunetelling,No,Cuttlefish,Anytime,,,,55 plates every 5 minutes. Stars may sometimes be given too,9.30%,9.30%,9.30%
+,,Professional Protectors,No,Butterflyfish,Anytime,,,,55 plates every 5 minutes. Cod rewards may sometimes be given too,29.13%,29.13%,29.13%
+,,Gold Tooth Antiques,No,Butterflyfish,Anytime,,,,55 plates every 5 minutes. Stars may sometimes be given too,14.56%,14.56%,14.56%
+,,Another Roujiamo,No,Butterflyfish,Anytime,,,,55 plates every 5 minutes. Stars may sometimes be given too,7.77%,7.77%,7.77%
+,,Swift Roti Parata,No,"Clownfish, Sea Urchin",Anytime,,,,55 plates every 5 minutes. Stars may sometimes be given too,"1.06%, 5.17%","1.06%, 5.17%","1.06%, 5.17%"
+,,Trendy Braid,No,Butterflyfish,Anytime,,,,55 plates every 5 minutes. Stars may sometimes be given too,5.83%,5.83%,5.83%
+,,Uncle's Roasted Sweet Potato,No,Shark,Anytime,"111,000",,,55 plates every 5 minutes. Stars may sometimes be given too,4.50%,4.50%,4.50%
+,,Inconspicuous Roasted Chestnuts,No,Pink Shell,Anytime,,Little Lion,,55 plates every 5 minutes. Cod rewards may sometimes be given too,5.11%,5.11%,5.11%
+,,Romantic Hot Air Balloon,No,"Clownfish, Butterflyfish",Anytime,,,,55 plates every 5 minutes. Stars may sometimes be given too,"3.87%, 11.65%","3.87%, 11.65%","3.87%, 11.65%"
+,,Budget Witch's Soup,No,"Flounder, Seahorse",Anytime,,,,55 plates every 5 minutes. Cod rewards may sometimes be given too,"3.31%, 7.56%","3.31%, 7.56%","3.31%, 7.56%"
+,,Sticky Rice Balls,"Yes, Sticky Rice Balls' Catch the Rice Cakes Minigame","Jellyfish, Cuttlefish",Anytime,,,,60 plates every 5 minutes. Cod rewards may sometimes be given too,"4.64%, 5.58%","4.64%, 5.58%","4.64%, 5.58%"
+,,Ink Calligraphy,No,Butterflyfish,Anytime,,,,60 plates every 5 minutes. Cod rewards may sometimes be given too,9.71%,9.71%,9.71%
+,,Aaron Herbs,"Yes, Aaron Herbs' Herb Weighing Minigame","Clownfish, Hermit Crab",Anytime,,,,60 plates every 5 minutes. Cod rewards may sometimes be given too,"8.45%, 27.78%","8.45%, 27.78%","8.45%, 27.78%"
+,,Mr. Horse's Vegetables,No,"Flouder, Hermit Crab",Anytime,,Brown Horse,,60 plates every 5 minutes. Cod rewards may sometimes be given too,"4.22%, 9.26%","4.22%, 9.26%","4.22%, 9.26%"
+,,Mysterious Magic,No,"Jellyfish, Goldfish",Anytime,"150,000",,,60 plates every 5 minutes. Stars may sometimes be given too,"6.19%, 28.99%","6.19%, 28.99%","6.19%, 28.99%"
+,,Sweet Coconut Water,No,Goldfish,Anytime,,Asian Elephant,,60 plates every 5 minutes. Stars may sometimes be given too,7.25%,7.25%,7.25%
+,,Fox's Oden,No,Hermit Crab,Anytime,,,,60 plates every 5 minutes. Cod rewards may sometimes be given too,1.85%,1.85%,1.85%
+,,Wholesale Wild Mushrooms,No,Ray,Anytime,,,,60 plates every 5 minutes. Cod rewards may sometimes be given too,31.25%,31.25%,31.25%
+,,Outdoor Yoga,No,Ray,Anytime,"200,000",,,65 plates every 5 minutes. Cod rewards may sometimes be given too,2.08%,2.08%,2.08%
+,,Laughter Club,No,"Clownfish, Ray",Anytime,,,,50 plates every 5 minutes. Stars may sometimes be given too,"14.08%, 20.83%","14.08%, 20.83%","14.08%, 20.83%"
+,,Colorful Balloons,No,"Pink Shell, Ray",Anytime,,,,50 plates every 5 minutes. Cod rewards may sometimes be given too,"9.36%, 18.75%","9.36%, 18.75%","9.36%, 18.75%"
+,,Freewheeling Doodles,No,Goldfish,Anytime,,,,65 plates every 5 minutes. Cod rewards may sometimes be given too,8.70%,8.70%,8.70%
+,,Phantom Car,No,"Flouder, Red Puffer",Anytime,,,,35 plates every 5 minutes. Cod rewards may sometimes be given too,"10.84%, 8.66%","10.84%, 8.66%","10.84%, 8.66%"
+,,Soul-Carving Booth,No,"Squid, Sea Urchin",Anytime,,,,45 plates every 5 minutes. Stars may sometimes be given too,"7.07%, 17.24%","7.07%, 17.24%","7.07%, 17.24%"
+,,Magic Candy Store,No,"Seahorse, Goldfish",Anytime,,,,55 plates every 5 minutes. Stars may sometimes be given too,"12.61%, 5.80%","12.61%, 5.80%","12.61%, 5.80%"
+,,Graveyard Dressing Room,No,"Cuttlefish, Hermit Crab",Anytime,,,,55 plates every 5 minutes. Stars may sometimes be given too,"6.05%, 12.04%","6.05%, 12.04%","6.05%, 12.04%"
+,,Beaver's Flying Daggers,No,Ray,Anytime,,,,60 plates every 5 minutes. Cod rewards may sometimes be given too,6.25%,6.25%,6.25%
+,,Gingerbread Man's Bar Cart,No,"Sea Urchin, Goldfish",Anytime,,,,35 plates every 5 minutes. Stars may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Magic Bakery,No,"Flounder, Hermit Crab",Anytime,,,,65 plates every 5 minutes. Cod rewards may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,A Melody on the Bridge,No,"Seahorse, Hermit Crab",Anytime,,,,40 plates every 5 minutes. Cod rewards may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Super Value Pawnshop,No,Ray,Anytime,,,,60 plates every 5 minutes. Cod rewards may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Crispy Wafer Rolls Booth,No,Cuttlefish,Anytime,,Alaska,,40 plates every 5 minutes. Cod rewards may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Artisan Chihuahua,No,Butterflyfish,Anytime,,Chihuahua,,55 plates every 5 minutes. Stars may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Professional Welding Machine,No,"Squid, Goldfish",Anytime,,Dalmatian,,60 plates every 5 minutes. Cod rewards may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Outdoor Livestream,"Yes, Outdoor Livestream's Like Tapping Minigame","Sea Urchin, Jellyfish",Anytime,,Lynx,,60 plates every 5 minutes. Cod rewards may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Handmade Lemon Water,No,Ray,Anytime,"220,000",Yannis,,65 plates every 5 minutes. Cod rewards may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Grilled Toast,No,"Seahorse, Hermit Crab",Anytime,,Hamster,,45 plates every 5 minutes. Stars may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Yaya's Succulents,No,Ray,Anytime,,Praying Samoyed,,65 plates every 5 minutes. Cod rewards may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Strange Chocolate Booth,No,Squid,Anytime,,Little Turtle,,45 plates every 5 minutes. Stars may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Magic Brooms,No,Flounder,Anytime,,Dachshund,,55 plates every 5 minutes. Cod rewards may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,All-knowing Magic Mirror,No,Shark,Anytime,,Rice Cake,,65 plates every 5 minutes. Cod rewards may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Mad Hatter's Afternoon Tea,No,"Butterflyfish, Cuttlefish",Anytime,,Mad Hatter,,60 plates every 5 minutes. Cod rewards may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Wondrous Christmas Tree,No,"Red Puffer, Seahorse",Anytime,,Adventurer Stoat,,65 plates every 5 minutes. Cod rewards may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Magic Tiny Train,No,"Sea Urchin, Goldfish",Anytime,,Binturong,,70 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Sweet Ding Ding Candy,No,"Crab, Butterflyfish",Anytime,,Wood-chuckin' Beaver,,65 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Grilled Tofu,No,Ray,Anytime,,Fennex Fox,,70 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Warm Lotus Seed Dessert,No,Goldfish,Anytime,,Aries,,75 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Fragrant Sticky Rice,No,"Starfish, Cuttlefish",Anytime,,Dalmatian,,70 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Crackling Grilled Sausages,No,Hermit Crab,Anytime,,Fancy Rat,,75 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Shadow Play Theater,No,"Jellyfish, Sea Urchin",Anytime,,Chocolate Border Collie,,80 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Cutie Manicure,"Yes, Cutie Manicure's Nail Design Minigame","Crab, Clownfish",Anytime,,Rice Cake,,65 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Airplane Kiddie Ride,No,"Seahorse, Cuttlefish",Anytime,,Wood-chuckin' Beaver,,80 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Tiny Trampoline,No,"Ray, Hermit Crab",Anytime,,One-Eyed Papillon,,75 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Sky-High Kite,No,"Butterflyfish, Goldfish",Anytime,,Pug,,80 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Penguin Coffee Cart,No,"Red Puffer, Sea Urchin",Anytime,,Penguin,,65 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Mint Chocolate Cones,No,"Jellyfish, Seahorse",Anytime,,White Mouse,,65 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Knitting Lamb,No,"Pink Shell, Ray",Anytime,,Sheepie,,80 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Strongman Game,No,Clownfish,Anytime,,Sleepwalking Lion,,45 plates every 5 minutes. Stars may sometimes be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Skeleton Puppet Show,No,Flounder,Anytime,,Party Puppy,,55 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Handicrafts For Charity,No,"Crab, Butterflyfish",Anytime,,Little Koala,,80 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Rainbow Snowboards,No,"Jellyfish, Sea Urchin",Anytime,,Cher,,75 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Antique Clock Repairs,No,"Squid, Cuttlefish",Anytime,,,,55 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Sixth Bookstore,No,"Red Puffer, Seahorse",Anytime,,Weeping Croc,,80 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Cozy Churros,No,"Sea Urchin, Ray",Anytime,,Manager Bear,,75 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Exquisite Lanterns,No,"Squid, Hermit Crab",Anytime,,Curly,,55 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Kungfu Teahouse,No,"Starfish, Sea Urchin, Butterflyfish",Anytime,,,,80 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable
+,,Mr. Bear's Woodblocks,No,"Squid, Goldfish",Anytime,,Wounded Bear,,75 plates ever 5 minutes. Cod rewards may sometimies be given too,Data Unavailable,Data Unavailable,Data Unavailable

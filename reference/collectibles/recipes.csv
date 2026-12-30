@@ -1,0 +1,303 @@
+Unlocked Recipes,,0,Yet-to-unlock Recipes,,234,,,Fully Upgraded,0,Not Yet Fully Upgraded,,79
+Unlocked,Recipe Picture,Recipe Name,Required Rating,Other Requirements,Price,Earnings (Basic),Cook Time,Unlocks,Other Notes,Can Upgrade?,Earnings (Max),Fully Upgraded
+Last Updated: 13/Feb/2025,,Version: v10.9.0.g,,,,,,,,,,
+Freshly Made,,,,,,,,,,,,
+,,Taiyaki,,,Free,+100 Cod per Dish,2 sec,Customer: White Bunny,,Yes,"+3,300 Cod per Dish",
+,,Seaweed Rice Ball,,,Free,,3 sec,,,Yes,"+3,400 Cod per Dish",
+,,Purple Sweet Potato Bun,,,400 Cod,,4 sec,Customer: Striped Yellow Jackal,,Yes,"+3,500 Cod per Dish",
+,,Americano,15,,900 Cod,,6 sec,Customer: Striped Yellow Jackal,,Yes,"+3,800 Cod per Dish",
+,,Steamed Clams,25,,"1,000 Cod",,8 sec,Customer: Striped Yellow Jackal,,Yes,"+3,900 Cod per Dish",
+,,Adzuki Bean Dumpling,40,,"1,100 Cod",,10 sec,"Customers: Mouse, Spotted Deer, Brown Wolf",,Yes,"+4,000 Cod per Dish",
+,,Bagel,60,,"2,500 Cod",,12 sec,Customer: Fox,,Yes,+800 Cod per Dish,
+,,Espresso,65,,"2,600 Cod",,14 sec,Customer: Fennec Fox,,Yes,+900 Cod per Dish,
+,,Buttered Toast,70,,"2,700 Cod",,16 sec,Customer: White Mouse,,Yes,"+4,500 Cod per Dish",
+,,Fries,90,,"5,000 Cod",,18 sec,"Customers: Sheep, Yellow Jackal, Lop-Eared Rabbit, Shiba, White Mouse",,Yes,"1,500 Cod per Dish",
+,,Lucky Biscuits,,,"30,000 Cod","+1,600 Cod per Dish",48 sec,,"Limited Dish: When customers finish eating, there's a chance they'll also order this dish",No,,
+,,Purr-fect Chocolate Cake,,Memento: Piping Bag,"1,000 Cod","+1,000 Cod per Dish",18 sec,,"Limited Dish: When customers finish eating, there's a chance they'll also order this dish",No,,
+,,Omurice,110,,"5,200 Cod",+750 Cod per Dish,20 sec,"Customers: Striped Jackal, Black Panther",,No,,
+,,Strawberry Pancake,130,,"5,400 Cod",,22 sec,Customer: Wolf,,Yes,"+5,900 Cod per Dish",
+,,Candied Hawthorn,,Order: Myserious Order,"7,000 Cod","+1,000 Cod per Dish",24 sec,"Customers: Yellow Jackal, Fox",,No,,
+,,Matcha Taiyaki,150,,"7,400 Cod","+1,050 Cod per Dish",26 sec,"Customers: Hedgehog, One-Eyed Papillon, Prince Michael, Platypus",,No,,
+,,Porridge & Jam,160,,"7,800 Cod",,30 sec,"Customers: Hedgehog, Swan, Penniless Toad, Hamster, Cher, Prince Michael, Brown Chihuahua",,Yes,"+6,800 Cod per Dish",
+,,Bibimbap,200,,"9,000 Cod","+1,300 Cod per Dish",34 sec,"Customer: Blueberry Hedgehog, Goober",,No,,
+,,Adzuki Bean Bun,210,,"9,800 Cod","+1,350 Cod per Dish",38 sec,"Customers: Wolf, Beaver",,No,,
+,,Scrambled Eggs & Tomatoes,220,,"10,600 Cod","+1,400 Cod per Dish",42 sec,"Customers: Border Collie, Lop-Eared Rabbit, Penniless Toad, Hamster, Cher, Terrier",,No,,
+,,Curry Rice,250,,"15,000 Cod",,46 sec,"Customers: Swan, One-Eyed Papillon, Brown Chihuahua",,Yes,"+8,200 Cod per Dish",
+,,Cappuccino,,Order: Wounded Bear's Cookery Lessons,"2,000 Cod","+1,650 Cod per Dish",50 sec,"Customers: Brown Wolf, French Bulldog",,No,,
+,,Roast Shrimp,290,,"22,000 Cod","+1,700 Cod per Dish",54 sec,"Customers: Granny Wolf, Penniless Toad, Hamster, Cher",,No,,
+,,Sake,320,,"32,000 Cod",,1 min,"Customers: French Bulldog, Beaver",,Yes,"+4,000 Cod per Dish",
+,,Ramen,360,,"34,000 Cod",,1 min 6 sec,"Customers: Terrier, Black Lab, Fennec Fox, Dachshund",,Yes,"+9,300 Cod per Dish",
+,,Blueberry Pancake,400,,"36,000 Cod","+2,500 Cod per Dish",1 min 12 sec,"Customers: Striped Jackal, Border Collie, Boston Terrier, Platypus, Quokka",,No,,
+,,Croissant,500,,"45,000 Cod","+2,800 Cod per Dish",1 min 18 sec,"Customers: Beaver, Ostrich",,No,,
+,,Custard Bun,520,,"48,000 Cod","+2,900 Cod per Dish",1 min 24 sec,"Customers: Terrier, Black Shiba",,No,,
+,,Mushroom Pasta,540,,"51,000 Cod",,1 min 30 sec,Customer: Dorkie,,Yes,"+11,600 Cod per Dish",
+,,Roe Sushi,590,,"60,000 Cod",,1 min 36 sec,"Customers: Field Dog, Chocolate Border Collie, Merle Border Collie, Dachshund
+
+Recipe: Conveyor Roe Sushi",,Yes,"+6,200 Cod per Dish",
+,,Dumplings,620,,"64,000 Cod","+3,400 Cod per Dish",1 min 42 sec,"Customers: Fox, Boston Terrier, Tri-Colored Corgi",,No,,
+,,Whiskey,650,,"68,000 Cod","+3,500 Cod per Dish",1 min 48 sec,"Customers: Black Lab, Husky, Polar Bear, Alaska",,No,,
+,,Fried Shrimp Sushi,750,,"85,000 Cod",,1 min 54 sec,"Customers: Granny Wolf, Praying Samoyed, Field Dog, Ostrich, Black Shiba, Corgi, Capybara, Adventurer Stoat
+
+Recipe: Conveyor Fried Shrimp Sushi",,Yes,"+16,000 Cod per Dish",
+,,Kimbap,800,,"90,000 Cod","+3,900 Cod per Dish",2 min,"Customers: One-Eyed Papillon, Praying Samoyed, Berry Hedgehog, Lynx, Capybara
+
+Recipe: Conveyor Kimbap",,No,,
+,,Kebabs,850,,"95,000 Cod",,2 min 6 sec,"Customers: Praying Samoyed, Capybara, Adventurer Stoat, Beancurd, Longevity Fox",,Yes,"+7,500 Cod per Dish",
+,,Hot Pot,"1,000",,"110,000 Cod","+4,300 Cod per Dish",2 min 12 sec,"Customers: Chocolate Lab, Merle Border Collie, Husky, Tri-Colored Corgi, Lynx, Alpaca, Cong Cong",,No,,
+,,Salmon Sushi,"1,050",,"116,000 Cod","+4,400 Cod per Dish",2 min 18 sec,"Customers: Praying Samoyed, Chocolate Border Collie, Black Lab, Fennec Fox, Alaska, Capybara, Adventurer Stoat
+
+Recipe: Conveyor Salmon",,No,,
+,,Cup Noodles,"1,100",,"122,000 Cod",,2 min 26 sec,"Customers: Field Dog, Chocolate Lab, Boston Terrier, Lynx",,Yes,"+32,000 Cod per Dish",
+,,Beer,"1,250",,"140,000 Cod",,2 min 34 sec,"Customers: Lop-Eared Rabbit, Corgi, Tom, Little Turtle, Devil Squirrel, Lady Snow Fox, Beancurd, Aries",,Yes,"+10,500 Cod per Dish",
+,,Pizza,,Order: Begging Raccoon,"148,000 Cod","+5,700 Cod per Dish",2 min 42 sec,"Customers: Penniless Toad, Hamster, Cher, Black Shiba, Tom, Little Turtle, Devil Squirrel, Lady Snow Fox, Curly
+
+Recipe: Cheesy Octopus Sushi",,No,,
+,,Shaved Ice,"1,320",,"156,000 Cod","+5,900 Cod per Dish",2 min 50 sec,"Customers: Ostrich, Berry Hedgehog, Dachshund,",,No,,
+,,Tea,"1,400",,"186,000 Cod","+6,400 Cod per Dish",2 min 58 sec,"Customers: Shiba, Chocolate Border Collie, Boston Terrier, Husky, Fennec Fox, Longevity Fox",,No,,
+,,Spaghetti,"1,450",,"196,000 Cod",,3 min 6 sec,"Customers: Black Lab, Tri-Colored Corgi, Alpaca",,Yes,"+50,000 Cod per Dish",
+,,Wrap,"1,500",,"206,000 Cod","+6,800 Cod per Dish",3 min 14 sec,"Customers: Chocolate Lab, Merle Border Collie, Dachshund, Mushroom Sloth, Longevity Fox, Lil' Giraffe",,No,,
+,,Soy Milk & Cruller,"1,580",,"220,000 Cod","+7,300 Cod per Dish",3 min 22 sec,"Customers: Black Shiba, Corgi, Sloth, Shiba Puppy, Lil' Giraffe, German Shepherd, Annie, Mole, Fuzzy",,No,,
+,,Baked Fish,"1,630",,"225,000 Cod",,3 min 30 sec,"Customers: Arctic Wolf, Danny Cyborg",,Yes,"12,500 Cod per Dish",
+,,Fried Rice,"1,680",,"230,000 Cod",,3 min 38 sec,"Customers: Tom, Little Turtle, Devil Squirrel, Lady Snow Fox, Lynx, Gnome, Mushroom Sloth, Adventurer Stoat, Aries",,Yes,"+66,000 Cod per Dish",
+,,Taco,"1,760",,"260,000 Cod","+8,200 Cod per Dish",3 min 46 sec,"Customers: Merle Border Collie, Tiger, Lil' Giraffe, Annie, Danny Cyborg
+
+Recipe: Conveyor Pancake",,No,,
+,,Martini,"1,810",,"280,000 Cod","+8,400 Cod per Dish",3 min 54 sec,"Customers: Tri-Colored Corgi, Scotch Collie, Rice Cake",,No,,
+,,Chocolate Cake,"1,860",,"300,000 Cod","+8,600 Cod per Dish",4 min 2 sec,"Customers: Husky, Flamingo, Gnome
+
+Recipe: Conveyor Chocolate Cake",,No,,
+,,Cupcake,"1,910",,"330,000 Cod",,4 min 10 sec,"Customers: Corgi, Polar Bear, Alpaca",,Yes,"+50,000 Cod per Dish",
+,,Bento,"1,960",,"360,000 Cod",,4 min 18 sec,"Customers: Flamingo, Shiba Puppy",,Yes,"+17,000 Cod per Dish",
+,,Cola,"2,200",,"390,000 Cod","+9,500 Cod per Dish",4 min 26 sec,"Customers: Sloth, Alpaca, Mooey, Lilith
+
+Recipe: Conveyor Cola",,No,,
+,,Fried Tofu,"2,500",,"450,000 Cod","+10,000 Cod per Dish",4 min 34 sec,"Customers: Sloth, Tiger, Glamorous Lady, Party Puppy, Asian Elephant",,No,,
+,,Orange Juice,"2,800",,"500,000 Cod",,4 min 42 sec,"Customers: Scotch Collie, Rice Cake, Aries, Yannis, Dobermann, Sunny, Snowy, Sleepwalking Lion, Arctic Hare, Mystifying Crane, Nozy",,Yes,"+66,000 Cod per Dish",
+,,Popcorn,"3,200",,"550,000 Cod","+11,600 Cod per Dish",4 min 50 sec,"Customers: Flamingo, Shiba Puppy, Goober, Cong Cong",,No,,
+,,Candied Strawberries,"3,600",,"700,000 Cod","+12,600 Cod per Dish",4 min 58 sec,"Customers: Mushroom Sloth, Party Puppy, Hoppy the Pika",Food 1: Customers from the village all have a certain probability to order this dish,No,,
+,,Cookies,"4,000",,"800,000 Cod","+13,600 Cod per Dish",5 min 8 sec,"Customers: Tiger, White Rabbit, Shiba Puppy, Yorkie Pup",Food 1: Customers from the village all have a certain probability to order this dish,No,,
+,,Rice Pudding,"4,500",,"900,000 Cod",,5 min 18 sec,"Customers: Hippopotamus, Snow Leopard Pup, Mad Hatter, Mr. Bharal
+
+Recipe: Spicy Strips",Food 1: Customers from the village all have a certain probability to order this dish,Yes,"+46,000 Cod per Dish",
+,,Chicken Burger,"5,000",,"1,200,000 Cod","+16,000 Cod per Dish",5 min 28 sec,"Customers: White Rabbit, Party Puppy
+
+Recipe: Coffee",Food 1: Customers from the village all have a certain probability to order this dish,No,,
+,,Montblanc,"5,500",,"1,400,000 Cod","+18,000 Cod per Dish",5 min 38 sec,"Customers: Tom, Little Turtle, Devil Squirrel, Lady Snow Fox, White Rabbit, Party Puppy, Asian Elephant
+
+Recipes: Conveyor Montblanc, Frozen Sweet Dumplings",Food 1: Customers from the village all have a certain probability to order this dish,No,,
+,,Sweet Dumplings,"6,000",,"1,600,000 Cod","+20,000 Cod per Dish",5 min 48 sec,"Customers: Polar Bear, Glamorous Lady, Guru, Beaver Engineer, Mr. Bharal
+
+Recipe: Red Apple",Food 1: Customers from the village all have a certain probability to order this dish,No,,
+,,Mango Surprise,"7,000",,"2,000,000 Cod",,5 min 58 sec,"Customers: Scotch Collie, Cici, Rice Cake, Yannis, Snowy",Food 2: Customers from the town all have a certain probability to order this dish,Yes,"+62,000 Cod per Dish",
+,,Takoyaki,"8,000",,"3,500,000 Cod","+28,000 Cod per Dish",6 min 8 sec,"Customers: Gnome, Scotch Collie, Lucky Pig, Brown Horse, Yorkie Mom, Pangolin Baby, Red Squirrel, Rice Cake, Yannis, Snowy",Food 2: Customers from the town all have a certain probability to order this dish,No,,
+,,Eggscellent Bowl,"9,000",,"5,000,000 Cod","+32,000 Cod per Dish",6 min 18 sec,"Customers: Lucky Pig, Pangolin Baby, Red Squirrel, Donkey",Food 2: Customers from the town all have a certain probability to order this dish,No,,
+,,Coconut Cassia Wine,,Letter: Border Collies Postcard,"8,000,000 Cod",,6 min 28 sec,"Customers: Cici, Duke Swallow, Fashionable Zebra, Wandering Bard, Mister Tibetan Fox, Little Lion, Abi, Wood-chuckin' Beaver, Yorkie Dad, Lilith",Food 2: Customers from the town all have a certain probability to order this dish,Yes,"+74,000 Cod per Dish",
+,,Cold Watermelon,"11,000",,"10,000,000 Cod","+42,000 Cod per Dish",6 min 38 sec,"Customers: Duke Swallow, Fashionable Zebra, Wandering Bard, Mister Tibetan Fox, Little Lion, Abi, Wood-chuckin' Beaver, Mister Gecko, Tapir, Prawny, Seal Pup, Sheepie, Old Gene, Leopard, Upturned-Brows Penguin, Little Koala",Food 2: Customers from the town all have a certain probability to order this dish,No,,
+,,Spicy Crawdads,,Letter: Insta- Pup's Letter,"12,000,000 Cod","+48,000 Cod per Dish",6 min 48 sec,"Customers: Duke Swallow, Fashionable Zebra, Wandering Bard, Mister Tibetan Fox, Little Lion, Abi, Brown Horse, Yorkie Mom, Pink Piggy, Yorkie Pup, Bean, Dr. Puppy, Tapir
+
+Recipies: Fried Chicken Skin, Lemon-Lime Soda",Food 2: Customers from the town all have a certain probability to order this dish,No,,
+,,Strawberry Shaved Ice,"14,000",,"14,000,000 Cod",,6 min 58 sec,"Customers: Duke Swallow, Fashionable Zebra, Wandering Bard, Abi, Yorkie Dad, Mister Gecko, Sheepie, Little Koala, Old Gene, Leopard, Upturned-Brows Penguin
+
+Facility: Sadako's Well
+
+Recipe: Popsicle",Food 3: Customers from the city all have a certain probability to order this dish,Yes,"+80,000 Cod per Dish",
+,,Avocado Sandwich,"16,500",,"16,000,000 Cod","+60,000 Cod per Dish",7 min 8 sec,"Customers: Abi, Pink Piggy
+
+Facility: Fur Carpet
+
+Recipe: Green Apple",Food 3: Customers from the city all have a certain probability to order this dish,No,,
+,,Iced Lemon Tea,"19,500",,"18,000,000 Cod","+66,000 Cod per Dish",7 min 18 sec,"Customers: Wood-chuckin' Beaver, Hippopotamus
+
+Facility: Tree of Dispair",Food 3: Customers from the city all have a certain probability to order this dish,No,,
+,,Buckwheat Noodles,"23,000",,"20,000,000 Cod","+74,000 Cod per Dish",7 min 28 sec,"Customers: Little Fox, Squirrel
+
+Facility: Bone Shelf, Moose
+
+Recipe: Mackerel Pike",Food 4: All customers have a certain probability to order ths dish,No,,
+,,Chilled Edamame,,Letter: Picnic Photo,"22,000,000 Cod","+82,000 Cod per Dish",7 in 38 sec,"Customers: Duke Swallow, Fashionable Zebra, Wandering Bard, Little Fox, Wild Duck, Brown Horse, Mister Gecko, Tapir, Prawny, Seal Pup, Moose, Sheepie, Old Gene, Leopard, Upturned-Brows Penguin, Little Koala, Sleepwalking Lion, Arctic Hare, Mystifying Crane, Nozy
+
+Facility: Bone Barbecue
+
+Recipe: Strawberry Candy",Food 4: All customers have a certain probability to order ths dish,No,,
+,,Snail Noodles,"28,000",,"24,000,000 Cod","+90,000 Cod per Dish",7 min 48 sec,"Customers: Brown Horse, Yorkie Mom, Yorkie Pup, Bean, Guru, Beaver Engineer, Hippopotamus, Lil' Duckling, Mole
+
+Facility: Mutant Counter
+
+Recipe: Yogurt Drink",Food 4: All customers have a certain probability to order ths dish,No,,
+,,Black Sesame Paste,"38,000",,"28,000,000 Cod","+92,000 Cod per Dish",7 min 58 sec,"Customers: Yorkie Mom, Yorkie Dad, Pink Piggy, Yorkie Pup, Dr. Puppy, Moon Rabbit, Guru, Dorkie
+
+Recipe: Gold Ice Cream",Food 4: All customers have a certain probability to order ths dish,No,,
+,,Mapo Tofu,"40,000",,"28,500,000 Cod","+93,000 Cod per Dish",8 min 8 sec,"Customers: Yorkie Dad, Pink Piggy, Mooey, Lilith
+
+Recipe: Pineapple",Food 4: All customers have a certain probability to order ths dish,No,,
+,,Pearl Milk Tea,,Vendor: Traditional Popcorn,"28,000,000 Cod","+24,000 Cod per Dish",6 min 8 sec,"Customers: Bean, Lil' Duckling",Food 2: Customers from the town all have a certain probability to order this dish,No,,
+,,Roasted Sweet Potato,,Vendor: Wholegrain Pancake,"4,000,000 Cod","+32,000 Cod per Dish",6 min 18 sec,"Customers: Dr. Puppy, Moon Rabbit",Food 2: Customers from the town all have a certain probability to order this dish,No,,
+,,Steamboat,,Vendor: Ice Cream Stall,"1,300,000 Cod","+16,500 Cod per Dish",5 min 28 sec,"Customers: Dorkie, Bouncy the Pika, Er Shu",Food 4: All customers have a certain probability to order ths dish,No,,
+,,Sycee Dumplings,,Vendor: Tailor Liu,"3,000,000 Cod","+25,000 Cod per Dish",6 min 8 sec,Facility: Sake Pool,Food 4: All customers have a certain probability to order ths dish,No,,
+,,Fish of Abundance,,Vendor: Stray Wild Panda,"7,500,000 Cod","+36,000 Cod per Dish",6 min 28 sec,Customer: Curly,Food 4: All customers have a certain probability to order ths dish,No,,
+,,Fried Potato,,,"9,500,000 Cod","+38,000 Cod per Dish",6 min 38 sec,"Facility: Sailor Mat, Sunny, Mad Hatter",Food 4: All customers have a certain probability to order ths dish,No,,
+,,Raspberry Yogurt,,,"23,000,000 Cod","+24,000 Cod per Dish",5 min 58 sec,,,No,,
+,,Eight Treasure Rice Pudding,,,"21,500,000 Cod","+66,000 Cod per Dish",7 min 18 sec,"Customers: Moon Rabbit, Pangolin Mama, Snow Leopard, Aries",,No,,
+,,Strawberry Pudding,,,"16,000,000 Cod","+60,000 Cod per Dish",7 min 8 sec,"Customers: Fashionable Zebra, Pangolin Mama, Tapir, Prawny, Seal Pup",,No,,
+,,Mugwort Dumpling,,,"6,800,000 Cod","+38,000 Cod per Dish",6 min 28 sec,"Customers: Pangolin Baby, Pangolin Mama, Red Squirrel, Curly",,No,,
+,,Crispy Fried Meat,,,"22,000,000 Cod","+66,000 Cod per Dish",7 min 18 sec,"Customers: Guru, Beaver Engineer, Arctic Wolf, Quokka, Donkey, Fuzzy",Food 4: All customers have a certain probability to order ths dish,No,,
+,,Bah Kut Teh,,,"13,700,000 Cod","+60,000 Cod per Dish",7 min 8 sec,"Customers: Wandering Bard, Sow Leopard, Snow Leopard Pup, Curly",Food 4: All customers have a certain probability to order ths dish,No,,
+,,Parfait,,,"7,800,000 Cod","+36,000 Cod per Dish",6 min 28 sec,"Customers: Red Squirrel, Lil' Duckling, Weeping Croc, Goober",,No,,
+,,Hot Dry Noodles,,,"14,000,000 Cod","+60,000 Cod per Dish",7 min 8 sec,"Customers: Beaver Engineer, Lil' Duckling, Deer of Nine Colors, Annie, Mole, Er Shu",,No,,
+,,Roast Turkey,,,"16,000,000 Cod","+60,000 Cod per Dish",7 min 8 sec,"Customers: Mister Tibetan Fox, Aries, Arctic Wolf, Dragony, Mole",,No,,
+,,Sweet and Sour Pork,,,"5,000,000 Cod","+32,000 Cod per Dish",6 min 18 sec,Customer: Alaska,,No,,
+,,Colonel Nuggets,"100,000",,"14,000,000 Cod","+54,000 Cod per Dish",6 min 58 sec,"Customers: Asian Elephant, Snow Leopard Pup",,No,,
+,,Pineapple Rice,"120,000",,"16,000,000 Cod","+60,000 Cod per Dish",7 min 8 sec,"Customers: Mister Gecko, Tapir, Prawny, Seal Pup, Snow Leopard, Sheepie, Old Gene, Leopard, Sleepwalking Lion, Upturned-Brows Penguin",,No,,
+,,Curried Crab,,,"16,800,000 Cod","+38,000 Cod per Dish",6 min 28 sec,"Customers: Hippopotamus, Curly",,No,,
+,,Spicy Chicken Skewers,"70,000",,"19,000,000 Cod","+60,000 Cod per Dish",7 min 8 sec,"Customers: Snow Leopard Pup, Snow Leopard, Weeping Croc, German Shepherd, Danny Cyborg",Food 2: Customers from the town all have a certain probability to order this dish,No,,
+,,Pineapple Bun,"100,000",,"25,000,000 Cod","+60,000 Cod per Dish",7 min 58 sec,"Customer: Prawny, Seal Pup, Goofy, Goober",Food 2: Customers from the town all have a certain probability to order this dish,No,,
+,,Boston Lobster,"500,000",,"65,000,000 Cod","+80,000 Cod per Dish",11 min 18 sec,"Customers: Little Koala, Arctic Hare, Mystifying Crane, Nozy, Ahau",,No,,
+,,Glutinous Rice Cake,"10,000",,"22,300,000 Cod","+60,000 Cod per Dish",7 min 58 sec,"Customers: Dorkie, Axolotl",Food 1: Customers from the village all have a certain probability to order this dish,No,,
+,,Roujiamo,"200,000",,"33,000,000 Cod","+65,000 Cod per Dish",8 min 48 sec,"Customers: Yannis, Snowy, Sleepwalking Lion, Arctic Hare, Mystifying Crane, Nozy",,No,,
+,,Mango Sticky Rice,,,"1,200,000 Cod","+16,000 Cod per Dish",5 min 28 sec,"Customers: Bouncy the Pika, Sunny, Mad Hatter, Mooey, Mr. Bharal, Lilith, Axolotl, Lil' Giraffe",,No,,
+,,Matcha Cake Roll,,,"8,000,000 Cod","+38,000 Cod per Dish",6 min 28 sec,"Customers: Dobermann, Sunny, Mad Hatter",,No,,
+,,Cola Wings,,,"8,000,000 Cod","+38,000 Cod per Dish",6 min 28 sec,"Customers: Mooey, Lilith, Weeping Croc, Goofy, German Shepherd",,No,,
+,,Banana Boat,,,"8,000,000 Cod","+38,000 Cod per Dish",6 min 28 sec,"Customers: Mr. Bharal, Little Beagle, Axolotl",,No,,
+,,Dongpo Pork,,,"16,000,000 Cod","+60,000 Cod per Dish",7 min 8 sec,"Customers: Leopard, Upturned-Brows Penguin, Little Beagle",,No,,
+,,Coconut Milk Pudding,,,"33,000,000 Cod","65,000 Cod per Dish",8 min 48 sec,"Customers: Goofy, Donkey, Black Panther",,No,,
+,,Mulled Wine,,,"16,000,000 Cod","+60,000 Cod per Dish",7 min 8 sec,"Customers: Snowy, Arctic Hare, Mystifying Crane, Nozy, Little Beagle",,No,,
+,,Smoked Ham,,,"33,000,000 Cod","+65,000 Cod per Dish",8 min 48 sec,Customers: Fuzzy,Food 1: Customers from the village all have a certain probability to order this dish,No,,
+,,Chicken Feet in Black Bean Sauce,,,"18,000,000 Cod","+62,000 Cod per Dish",7 min 18 sec,"Customers: Mystifying Crane, Dragony, Weeping Croc",,No,,
+,,Shumai,,,"35,000,000 Cod","+68,000 Cod per Dish",9 min 18 sec,"Customers: Nozy, Eugene the Tree-kangaroo, Axolotl",,No,,
+,,Pumpkin Soup,,,"100,000 Cod","+4,000 Cod per Dish",2 min 3 sec,"Customers: Black Papillon, Axolotl, Honey Badger, Quokka, Donkey, Black Panther",Food 2: Customers from the town all have a certain probability to order this dish,No,,
+,,"Meat, Egg, and Mushroom Beancurd Roll",,,"20,000,000 Cod","+64,000 Cod per Dish",8 min 8 sec,"Customers: Eugene the Tree-kangaroo, Little Beagle, Greedy Hedgehog",,No,,
+,,Springtime Bamboo Stuffed Rice,,Memento: Golden Bamboo,"8,000 Cod","+1,100 Cod per Dish",8 min 8 sec,Customer: Weeping Croc,"Limited Dish: When customers finish eating, there's a chance they'll also order this dish",No,,
+,,Bouquet Cake,"12,500",,"18,000,000 Cod","+60,000 Cod per Dish",7 min 38 sec,"Customer: Greedy Hedgehog, Little Colt, Platypus",,No,,
+,,Boneless Chicken Tenders,"7,500",,"5,800,000 Cod","+24,000 Cod per Dish",5 min 58 sec,"Customers: Greedy Hedgehog, Arctic Wolf, Goofy, Annie, Fuzzy",,No,,
+,,Strawberry and Cream Toast,"13,000",,"22,000,000 Cod","+62,000 Cod per Dish",7 min 38 sec,"Customers: Quokka, Donkey, Black Panther",,No,,
+,,Beef Wellington,"8,000",,"6,800,000 Cod","+25,000 Cod per Dish",5 min 58 sec,"Customers: Ahau, Platypus, Honey Badger, German Shepherd",,No,,
+,,Cream of Mushroom Soup,,,"150,000 Cod","+4,200 Cod per Dish",2 min 6 sec,"Customer: Amber, Honey Badger",Food 2: Customers from the town all have a certain probability to order this dish,No,,
+,,Escargot,,,"18,000,000 Cod","+62,000 Cod per Dish",7 min 48 sec,"Customers: Amber, Ahau",,No,,
+,,Exquisite Eggnog,,,"20,000,000 Cod","+63,000 Cod per Dish",7 min 49 sec,"Customers: Deer of Nine Colors, Annie, Black Panther",,No,,
+,,Christmas Pudding,,,"42,000,000 Cod","+70,000 Cod per Dish",8 min 20 sec,"Customer: Goofy, Honey Badger",,No,,
+,,Chinese Cabbage Broth,,,"60,000,000 Cod","+75,000 Cod per Dish",9 min 20 sec,"Customers: Dragony. Lil' Giraffe, Danny Cyborg",,No,,
+,,Longjing Prawns,,,"53,000,000 Cod","+72,000 Cod per Dish",9 min,"Customers: Deer of Nine Colors, Dragony, Platypus, Honey Badger, German Shepherd, Fuzzy",,No,,
+,,Fragrant Flower Pastry,,,"10,000 Cod","+1,500 Cod per Dish",25 sec,,"Limited Dish: When customers finish eating, there's a chance they'll also order this dish",No,,
+,,Teddy Bento,,,"35,000,000 Cod","+68,000 Cod per Dish",9 min 20 sec,,,No,,
+,,Playful Cake,,,"20,000,000 Cod","+63,000 Cod per Dish",7 min 30 sec,"Customers: Goober, Danny Cyborg",,No,,
+,,Green Grashopper,,,"45,000,000 Cod","+65,000 Cod per Dish",9 min 40 sec,,,No,,
+,,Seared Scallops,,,"48,000,000 Cod","+68,000 Cod per Dish",10 min,,,,,
+,,Log Cake,,,"70,000,000 Cod","+75,000 Cod per Dish",10 min,,,,,
+,,Paella,,,"52,000,000 Cod","+72,000 Cod per Dish",9 min 20 sec,,,,,
+,,Fried Shrimp in Red Rice Noodle Rolls,,,"66,000,000 Cod","+78,000 Cod per Dish",9 min 20 sec,Customer: Cong Cong,,,,
+,,Crab-Stuffed Orange,,,"58,000,000 Cod","+70,000 Cod per Dish",9 min 40 sec,,,,,
+,,Lotus Root Glutinous Rice Balls,,,"68,000,000 Cod","+76,000 Cod per Dish",10 min 20 sec,Customer: Cong Cong,,,,
+STATS,,,,Total Cod Spent,"0/1,538,199,400 Cod",,,,,0,"1,538,199,400",
+Buffet,,,,,,,,,,,,
+,,Strawberry Daifuku,,,Free,"+3,000 Cod/h",,,Boosts chances of customers giving Cod after eating from the Buffet,No,"3,000",
+,,Soymilk,,,50 Plates,"+3,100 Cod/h",,,Boosts chances of customers giving Plates after eating from the Buffet,No,"3,100",
+,,Sushi Roll,,,100 Plates,"+3,200 Cod/h",,,Boosts chances of customers giving Stars after eating from the Buffet,No,"3,200",
+,,Sea Urchin Sushi,"2,000",,200 Plates,"+3,300 Cod/h",,,Boosts chances of customers giving Cod after eating from the Buffet,No,"3,300",
+,,Conveyor Sushi Roll,"2,200",Recipe: Kimbap,300 Plates,"+3,400 Cod/h",,,,No,"3,400",
+,,Eel Sushi,"2,400",,400 Plates,"+3,500 Cod/h",,,Boosts chances of customers giving Stars after eating from the Buffet,No,"3,500",
+,,Milk,"2,600",,550 Plates,"+3,600 Cod/h",,,,No,"3,600",
+,,Conveyor Pancake,"2,800",Recipe: Taco,700 Plates,"+3,700 Cod/h",,,,No,"3,700",
+,,Cheesy Octopus Sushi,"3,000",Recipe: Pizza,950 Plates,"+3,800 Cod/h",,,,No,"3,800",
+,,Sweet Shrimp Sushi,"4,000",,"1,150 Plates","+3,900 Cod/h",,,,No,"3,900",
+,,Conveyor Fried Shrimp Sushi,"4,300",Recipe: Fried Shrimp Sushi,"1,350 Plates","+4,000 Cod/h",,,Boosts chances of customers giving Plates after eating from the Buffet,No,"4,000",
+,,Dorayaki,"4,600",,"1,400 Plates","+4,100 Cod/h",,,,No,"4,100",
+,,Conveyor Roe Sushi,"6,000",Recipe: Roe Sushi,"1,550 Plates","+4,200 Cod/h",,,Boosts chances of customers giving Cod after eating from the Buffet,No,"4,200",
+,,Want Want Wangzi Milk,"6,500",,"1,650 Plates","+4,300 Cod/h",,,,No,"4,300",
+,,Conveyor Chocolate Cake,"7,000",Recipe: Chocolate Cake,"1,900 Plates","+4,500 Cod/h",,,Boosts chances of customers giving Stars after eating from the Buffet,No,"4,500",
+,,Yogurt Drink,"10,000",,"2,200 Plates","+4,700 Cod/h",,,,No,"4,700",
+,,Conveyor Cola,"11,000",Recipe: Cola,"2,500 Plates","+4,900 Cod/h",,,,No,"4,900",
+,,Tamagoyaki,"12,000",,"2,800 Plates","+5,100 Cod/h",,,,No,"5,100",
+,,Conveyor Montblanc,"20,000",Recipe: Montblanc,"3,100 Plates","+5,300 Cod/h",,,Boosts chances of customers giving Plates after eating from the Buffet,No,"5,300",
+,,Conveyor Salmon,"22,000",Recipe: Salmon Sushi,"3,400 Plates","+5,500 Cod/h",,,,No,"5,500",
+,,Conveyor Miso Soup,"25,000",,"3,700 Plates","+5,700 Cod/h",,,,No,"5,700",
+,,Conveyor Mango Crepe,"30,000",,"4,000 Plates","+5,900 Cod/h",,,Boosts chances of customers giving Cod after eating from the Buffet,No,"5,900",
+,,Conveyor Durian Crepe,"35,000",,"4,300 Plates","+6,100 Cod/h",,,,No,"6,100",
+,,Conveyor Chilled Tofu,"40,000",,"4,600 Plates","+6,300 Cod/h",,,,No,"6,300",
+,,Conveyor Custard,"45,000",,"4,900 Plates","+6,500 Cod/h",,,Boosts chances of customers giving Stars after eating from the Buffet,No,"6,500",
+,,Conveyor Potstickers,"50,000",,"5,200 Plates","+6,700 Cod/h",,,,No,"6,700",
+,,Conveyor Walnut Rice Ball,"55,000",,"5,500 Plates","+6,900 Cod/h",,,,No,"6,900",
+,,Conveyor Chikuwa Oden,"60,000",,"5,800 Plates","+7,100 Cod/h",,,,No,"7,100",
+,,Conveyor Daikon Oden,"65,000",,"6,100 Plates","+7,300 Cod/h",,,,No,"7,300",
+,,Conveyor Kinchaku Oden,"70,000",,"6,400 Plates","+7,500 Cod/h",,,Boosts chances of customers giving Plates after eating from the Buffet,No,"7,500",
+,,Peach Oolong Tea,"75,000",,"1,000 Plates","+2,500 Cod/h",,,Boosts chances of customers giving Plates after eating from the Buffet,No,"2,500",
+,,Strawberry Ice Cream,"80,000",,"1,300 Plates","+2,700 Cod/h",,,,No,"2,700",
+,,Cucumber Sushi,"85,000",,"1,600 Plates","+2,900 Cod/h",,,Boosts chances of customers giving Stars after eating from the Buffet,No,"2,900",
+,,Tuna Sushi,"90,000",,"1,900 Plates","+3,100 Cod/h",,,,No,"3,100",
+,,Fried Chicken Skin,"95,000",Recipe: Spicy Crawdads,"2,200 Plates","+3,300 Cod/h",,,Boosts chances of customers giving Cod after eating from the Buffet,No,"3,300",
+,,Green Tea Ice Cream,"100,000",,"2,500 Plates","+3,500 Cod/h",,,,No,"3,500",
+,,Avocado Sushi,"105,000",,"2,800 Plates","+3,700 Cod/h",,,Boosts chances of customers giving Plates after eating from the Buffet,No,"3,700",
+,,Mackerel Pike,"110,000",Recipe: Buckwheat Noodles,"3,100 Plates","+3,900 Cod/h",,,,No,"3,900",
+,,Japanese Ramen,"115,000",,"3,400 Plates","+4,100 Cod/h",,,,No,"4,100",
+,,Meat Floss Sushi,"120,000",,"3,700 Plates","+4,300 Cod/h",,,Boosts chances of customers giving Stars after eating from the Buffet,No,"4,300",
+,,Egg Tart,"125,000",,"4,000 Plates","+4,500 Cod/h",,,,No,"4,500",
+,,Oden Mushroom,"130,000",,"4,300 Plates","+4,700 Cod/h",,,Boosts chances of customers giving Stars after eating from the Buffet,No,"4,700",
+,,Red Bean Soup with Rice cake,"135,000",,"4,600 Plates","+4,900 Cod/h",,,,No,"4,900",
+,,Crepe,"140,000",,"4,900 Plates","+5,100 Cod/h",,,Boosts chances of customers giving Cod after eating from the Buffet,No,"5,100",
+,,Eel Rice,"145,000",,"5,200 Plates","+5,300 Cod/h",,,Boosts chances of customers giving Plates after eating from the Buffet,No,"5,300",
+,,Neapolitan Ice Cream,"150,000",,"5,500 Plates","+5,500 Cod/h",,,,No,"5,500",
+,,Vanilla Ice Cream,"160,000",,"6,000 Plates","+5,700 Cod/h",,,Boosts chances of customers giving Stars after eating from the Buffet,No,"5,700",
+,,Sakura Sushi,"170,000",,"6,500 Plates","+5,900 Cod/h",,,Boosts chances of customers giving Cod after eating from the Buffet,No,"5,900",
+,,Corn Sushi,"180,000",,"7,000 Plates",+6100 Cod/h,,,Boosts chances of customers giving Plates after eating from the Buffet,No,"6,100",
+,,Mackerel Sashimi,"185,000",,"7,300 Plates","+6,300 Cod/h",,,,No,"6,300",
+,,Salmon Sashimi,"190,000",,"7,600 Plates","+6,500 Cod/h",,,Boosts chances of customers giving Plates after eating from the Buffet,No,"6,500",
+,,Rabbit Apple,"200,000",,"7,900 Plates",+6700 Cod/h,,,Boosts chances of customers giving Stars after eating from the Buffet,No,"6,700",0
+,,Fish Roe Hand Roll,"210,000",,"8,200 Plates","+6,900 Cod/h",,,Boosts chances of customers giving Cod after eating from the Buffet,No,"6,900","255,200"
+STATS,0,"179,250",,Total Plates Spent,"0/179,250 Plates",,,"Total CPH 
+Buffet Earning minus Buffet Facilities. Can calculate Buffet Facility earnings in Facilities Sheet.",,"0/255,200 Cod",,
+Takeout,,,,,,,,,,,,
+,,Teddy Biscuit,,,,,,,Snack Cabinet,Yes,+14~56 Bells per Dish,
+,,Fresh Milk,,,,,,,Drink Cabinet,Yes,+15~60 Bells per Dish,
+,,Strawberry Cone,,,,,,,Refrigerator,Yes,+17~64 Bells per Dish,
+,,Dragon Fruit,,,,,,,Fruit Cabinet,Yes,+18~69 Bells per Dish,
+,,Strawberry Biscuit Sticks,,,,,,,Snack Cabinet,Yes,+19~73 Bells per Dish,
+,,Cola,,,,,,,Drink Cabinet,Yes,+21~80 Bells per Dish,
+,,Taiyaki Ice Cream,,,,,,,Refrigerator,Yes,+22~87 Bells per Dish,
+,,Watermelon,,,,,,,Fruit Cabinet,Yes,+24~94 Bells per Dish,
+,,Strawberry Jelly Drink,10 Likes,,,,,,Snack Cabinet,Yes,+26~100 Bells per Dish,
+,,Strawberry Milk,15 Likes,,,,,,Drink Cabinet,Yes,+28~107 Bells per Dish,
+,,Chocolate Cone,20 Likes,,,,,,Refrigerator,Yes,+29~114 Bells per Dish,
+,,Banana,25 Likes,,,,,,Fruit Cabinet,Yes,+31~120 Bells per Dish,
+,,Blueberry Jelly Drink,"35 Likes
+4,100 Stars",,,,,,Snack Cabinet,Yes,+33~127 Bells per Dish,
+,,Orange Soda,"45 Likes
+4,500 Stars",,,,,,Drink Cabinet,Yes,+35~136 Bells per Dish,
+,,Frozen Dumplings,"55 Likes
+5,000 Stars",,,,,,Refrigerator,Yes,+38~145 Bells per Dish,
+,,Durian,"65 Likes
+5,500 Stars",,,,,,Fruit Cabinet,Yes,+40~154 Bells per Dish,
+,,Spicy Strips,80 Likes,Recipe: Rice Pudding,,,,,Snack Cabinet,Yes,+42~163 Bells per Dish,
+,,Coffee,95 Likes,Recipe: Chicken Burger,,,,,Drink Cabinet,Yes,+45~172 Bells per Dish,
+,,Frozen Sweet Dumplings,110 Likes,Recipe: Montblanc,,,,,Refrigerator,Yes,+47~181 Bells per Dish,
+,,Red Apple,125 Likes,Recipe: Sweet Dumplings,,,,,Fruit Cabinet,Yes,+49~190 Bells per Dish,
+,,Corn Snack,145 Likes,Facility: Retro Phone,,,,,Snack Cabinet,Yes,+52~199 Bells per Dish,
+,,Yogurt,170 Likes,Facility: Log Takeout Counter,,,,,Drink Cabinet,Yes,+54~208 Bells per Dish,
+,,Childhood Ice Cream,195 Likes,Facility: Vines,,,,,Refrigerator,Yes,+57~217 Bells per Dish,
+,,Grapes,220 Likes,Facility: Memo List,,,,,Fruit Cabinet,Yes,+59~226 Bells per Dish,
+,,Chocolate Biscuit Sticks,250 Likes,Recipe: Cold Watermelon,,,,,Snack Cabinet,Yes,+61~235 Bells per Dish,
+,,Lemon-Lime Soda,280 Likes,Recipe: Spicy Crawdads,,,,,Drink Cabinet,Yes,+64~246 Bells per Dish,
+,,Popsicle,310 Likes,Recipe: Strawberry Shaved Ice,,,,,Refrigerator,Yes,+67~257 Bells per Dish,
+,,Green Apple,340 Likes,Recipe: Avocado Sandwich,,,,,Fruit Cabinet,Yes,+70~268 Bells per Dish,
+,,Self-Heating Hot Pot,375 Likes,Facility: Simple Landline Phone,,,,,Snack Cabinet,Yes,+73~280 Bells per Dish,
+,,Banana Milk,410 Likes,Facility: Fine Takeout Counter,,,,,Drink Cabinet,Yes,+76~291 Bells per Dish,
+,,Salted Egg Yolk Ice Cream,445 Likes,Facility: Cat Tree,,,,,Refrigerator,Yes,+79~302 Bells per Dish,
+,,Strawberries,480 Likes,Facility: Cute Blackboard,,,,,Fruit Cabinet,Yes,+82~313 Bells per Dish,
+,,Strawberry Candy,"520 Likes
+7,200 Stars",Recipe: Chilled Edamame,,,,,Snack Cabinet,Yes,+85~327 Bells per Dish,
+,,Yogurt Drink,"560 Likes
+8,000 Stars",Recipe: Snail Noodles,,,,,Drink Cabinet,Yes,+89~340 Bells per Dish,
+,,Gold Ice Cream,"600 Likes
+9,000 Stars",Recipe: Black Sesame Paste,,,,,Refrigerator,Yes,+92~353 Bells per Dish,
+,,Pineapple,"640 Likes
+10,000 Stars",Recipe: Mapo Tofu,,,,,Fruit Cabinet,Yes,+96~367 Bells per Dish,
+,,Ring Candy,690 Likes,Facility: Cordless Phone,,,,,Snack Cabinet,Yes,+100~383 Bells per Dish,
+,,Strawberry Ramune,740 Likes,Facility: Classy Takeout Counter,,,,,Drink Cabinet,Yes,+104~398 Bells per Dish,
+,,Paw-paw Ice Cream,790 Likes,Facility: Minimalistic Ladder,,,,,Refrigerator,Yes,+108~414 Bells per Dish,
+,,Mango,840 Likes,Facility: Forest Map,,,,,Fruit Cabinet,Yes,+112~430 Bells per Dish,
+,,Sugar Candy,,,,,,,Snack Cabinet,Yes,+42~163 Bells per Dish,
+,,Watermelon Juice,,,,,,,Drink Cabinet,Yes,+47~181 Bells per Dish,
+,,Milk Tea Ice Cream,,,,,,,Refrigerator,Yes,+45~172 Bells per Dish,
+,,Mangosteen,,,,,,,Fruit Cabinet,Yes,+49~190 Bells per Dish,
+,,Milky Steamed Bun,,,,,,,Snack Cabinet,Yes,+117~448 Bells per Dish,
+,,Coconut Juice,,,,,,,Drink Cabinet,Yes,+123~470 Bells per Dish,
+,,Glutinous Rice Ball,,,,,,,Refrigerator,Yes,+129~492 Bells per Dish,
+,,Peach,,,,,,,Fruit Cabinet,Yes,+135~515 Bells per Dish,

@@ -1,0 +1,18 @@
+,egg type,species,pet name,level,star rating,requirements,level needed for next egg:,bells,plates,cod,film,max energy,affection to max
+,dusty egg no. 1,,,,+ 20,2500 star rating,13,,,"39,000",,00:40:00,"45,400"
+,dusty egg no. 2,,,,+ 100,dusty egg no. 1 at level 13,13,,,,740,00:50:00,"101,450"
+,hyperactive egg no. 1,,,,+ 300,dusty egg no. 2 at level 13,13,370,,,,01:05:00,"180,300"
+,normal egg no. 3,,,,+ 360,hyperactive egg no. 1 at level 13,13,390,,,,01:05:00,"200,700"
+,minty egg,awoof,,,+ 400,normal egg no. 3 at level 13,15,,,,980,01:10:00,
+,hyperactive egg no. 2,,,,+ 400,minty egg at level 15,13,390,,,,01:05:00,
+,hyperactive egg no. 3,,,,+ 550,hyperactive egg no. 2 at level 13,13,390,,,,01:05:00,
+,hyperactive egg no. 4,,,,+ 600,hyperactive egg no. 3 at level 13,13,,520,,,01:05:00,
+,dusty egg no. 3,,,,+ 600,hyperactive egg no. 4 at level 13,,,,,850,01:15:00,
+,normal egg no. 1,,,,+ 50,complete aromatic acorn 3-star,13,,,"43,00",,00:40:00,"63,800"
+,normal egg no. 2,,,,+ 150,normal egg no. 1 at level 13,,,530,,,01:00:00,"154,300"
+,bread-flavored egg,coco,,,+ 350,tasks,,,,,850,01:10:00,"214,500"
+,rascal’s egg,cakey,,,+ 400,tasks,,,700,,,01:15:00,"240,100"
+,hypnotic egg,baby horns,,,+ 500,tasks,,,,,810,01:10:00,
+,sparkling egg,sparkle,,,+ 650,tasks,,420,,,,01:05:00,
+,rotund egg,moonie,,,+ 700,tasks,,460,,,,01:10:00,
+,fruity egg,peachy,,,+ 750,tasks,,,560,,,01:05:00,
