@@ -1,7 +1,7 @@
 {
-  "name": "Animal Restaurant Takeout Photo Review Checklist",
-  "short_name": "Takeout Reviews",
-  "description": "Track unlocked Animal Restaurant takeout photo reviews by customer and required item.",
+  "name": "Animal Restaurant Tracker",
+  "short_name": "AR Tracker",
+  "description": "Track Animal Restaurant takeout photo reviews, letters, and customers offline.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
