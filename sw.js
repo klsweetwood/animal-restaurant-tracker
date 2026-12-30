@@ -1,7 +1,9 @@
-const CACHE_NAME = 'ar-takeout-reviews-pwa-v1';
+const CACHE_NAME = 'ar-tracker-pwa-v6';
 const APP_SHELL = [
   './',
   './index.html',
+  './letters.html',
+  './customers.html',
   './manifest.json',
   './icon.svg'
 ];
@@ -30,7 +32,6 @@ self.addEventListener('fetch', event => {
 
   const url = new URL(request.url);
 
-  // Cache-first for local app shell files
   if (url.origin === self.location.origin) {
     event.respondWith(
       caches.match(request).then(cached => {
@@ -46,7 +47,6 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // Runtime cache for Wikia item images and API responses so they persist offline
   if (url.hostname.includes('wikia.nocookie.net') || url.hostname.includes('fandom.com')) {
     event.respondWith(
       caches.match(request).then(cached => {

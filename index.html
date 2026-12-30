@@ -7,11 +7,11 @@
   <meta name="theme-color" content="#d97742">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="Takeout Reviews">
+  <meta name="apple-mobile-web-app-title" content="AR Tracker">
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./icon.svg">
-  <title>Animal Restaurant - Takeout Photo Review Checklist</title>
+  <title>Animal Restaurant - Takeout Photo Reviews</title>
   <style>
     :root {
       --bg: #faf6f0;
@@ -36,47 +36,76 @@
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.5;
-      padding: 2rem 1rem;
+      padding: 1.25rem 0.75rem 2.5rem;
     }
     .container {
-      max-width: 780px;
+      max-width: 880px;
       margin: 0 auto;
       background: var(--card);
-      border-radius: 12px;
+      border-radius: 14px;
       box-shadow: 0 4px 16px rgba(58, 46, 37, 0.08);
       border: 1px solid var(--border);
       overflow: hidden;
     }
+    .top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      background: #f5ede3;
+      border-bottom: 1px solid var(--border);
+      padding: 0.45rem 0.65rem;
+      gap: 0.4rem;
+    }
+    .nav-tab {
+      flex: 1 1 auto;
+      text-align: center;
+      padding: 0.5rem 0.65rem;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--muted);
+      transition: background-color 0.15s, color 0.15s;
+      white-space: nowrap;
+    }
+    .nav-tab:hover {
+      background: rgba(217, 119, 66, 0.12);
+      color: var(--text);
+    }
+    .nav-tab.active {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(217, 119, 66, 0.25);
+    }
     header {
       background: var(--primary);
       color: #ffffff;
-      padding: 1.5rem 1.75rem;
+      padding: 1.35rem 1.5rem;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 1rem;
+      gap: 0.85rem;
     }
     header h1 {
-      font-size: 1.4rem;
+      font-size: 1.35rem;
       font-weight: 700;
-      margin-bottom: 0.2rem;
+      margin-bottom: 0.15rem;
     }
     header p {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       opacity: 0.92;
     }
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 0.6rem;
+      gap: 0.5rem;
       flex-wrap: wrap;
     }
     .progress-badge {
       background: rgba(255, 255, 255, 0.2);
-      padding: 0.45rem 0.9rem;
+      padding: 0.4rem 0.85rem;
       border-radius: 999px;
-      font-size: 0.875rem;
+      font-size: 0.84rem;
       font-weight: 600;
       white-space: nowrap;
     }
@@ -85,24 +114,28 @@
       background: #ffffff;
       color: var(--primary-dark);
       border: none;
-      padding: 0.45rem 0.9rem;
+      padding: 0.4rem 0.85rem;
       border-radius: 999px;
-      font-size: 0.85rem;
+      font-size: 0.83rem;
       font-weight: 700;
       cursor: pointer;
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
-      transition: background-color 0.15s;
     }
     #installBtn:hover {
       background: #fff3e6;
     }
     .controls {
-      padding: 1.15rem 1.75rem;
+      padding: 1rem 1.25rem;
       background: var(--stripe);
       border-bottom: 1px solid var(--border);
       display: flex;
-      flex-wrap: wrap;
+      flex-direction: column;
       gap: 0.75rem;
+    }
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
       align-items: center;
       justify-content: space-between;
     }
@@ -119,7 +152,6 @@
       background: #ffffff;
       color: var(--text);
       outline: none;
-      transition: border-color 0.15s, box-shadow 0.15s;
     }
     #searchInput:focus {
       border-color: var(--primary);
@@ -133,40 +165,66 @@
       background: none;
       border: none;
       color: var(--muted);
-      font-size: 1.1rem;
+      font-size: 1.15rem;
       cursor: pointer;
       display: none;
       padding: 0.2rem 0.4rem;
     }
-    #clearBtn:hover {
-      color: var(--text);
+    .filter-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 0.55rem;
+      width: 100%;
     }
-    .filter-group {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-    }
-    select {
-      padding: 0.6rem 0.75rem;
-      font-size: 0.9rem;
+    select, .btn-reset {
+      padding: 0.55rem 0.7rem;
+      font-size: 0.86rem;
       border: 1px solid var(--border);
       border-radius: 8px;
       background: #ffffff;
       color: var(--text);
       cursor: pointer;
       outline: none;
+      width: 100%;
     }
     select:focus {
       border-color: var(--primary);
     }
-    .count {
-      font-size: 0.85rem;
-      color: var(--muted);
-      font-weight: 500;
+    .btn-reset {
+      background: #f5ede3;
+      font-weight: 600;
+      color: var(--primary-dark);
+      width: auto;
+      white-space: nowrap;
     }
-    .table-wrap {
-      overflow-x: auto;
+    .btn-reset:hover {
+      background: #ebdccc;
+    }
+    .status-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .no-results {
+      display: none;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .filter-group {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+    .filter-group select {
+      width: auto;
     }
     table {
       width: 100%;
@@ -177,24 +235,23 @@
       background: #f5ede3;
       color: var(--text);
       font-weight: 600;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       text-transform: uppercase;
       letter-spacing: 0.04em;
-      padding: 0.8rem 1.25rem;
+      padding: 0.75rem 1rem;
       border-bottom: 1px solid var(--border);
     }
     th.check-col, td.check-col {
-      width: 56px;
+      width: 52px;
       text-align: center;
-      padding-left: 1.25rem;
-      padding-right: 0.5rem;
+      padding-left: 1rem;
+      padding-right: 0.4rem;
     }
     td {
-      padding: 0.65rem 1.25rem;
+      padding: 0.65rem 1rem;
       border-bottom: 1px solid var(--border);
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       vertical-align: middle;
-      transition: background-color 0.15s, color 0.15s;
     }
     tbody tr:nth-child(even) {
       background-color: var(--stripe);
@@ -228,7 +285,7 @@
     .item-wrap {
       display: flex;
       align-items: center;
-      gap: 0.75rem;
+      gap: 0.65rem;
     }
     .item-icon {
       width: 36px;
@@ -259,20 +316,18 @@
     .item-cell a:hover {
       text-decoration: underline;
     }
-    .no-results {
-      display: none;
-      padding: 2.5rem 1.75rem;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
   </style>
 </head>
 <body>
   <div class="container">
+    <nav class="top-nav" aria-label="Tracker pages">
+      <a href="./index.html" class="nav-tab active">Takeout Reviews</a>
+      <a href="./letters.html" class="nav-tab">Letters</a>
+      <a href="./customers.html" class="nav-tab">Customers</a>
+    </nav>
     <header>
       <div>
-        <h1>Takeout Photo Review Checklist</h1>
+        <h1>Takeout Photo Reviews</h1>
         <p>Track unlocked photo reviews by customer and required item</p>
       </div>
       <div class="header-actions">
@@ -281,20 +336,22 @@
       </div>
     </header>
     <div class="controls">
-      <div class="search-wrapper">
-        <input type="text" id="searchInput" placeholder="Filter by customer or item..." autocomplete="off">
-        <button id="clearBtn" title="Clear search" aria-label="Clear search">&times;</button>
-      </div>
-      <div class="filter-group">
-        <select id="statusFilter" aria-label="Filter by status">
-          <option value="all">All Entries</option>
-          <option value="unchecked">Needed Only</option>
-          <option value="checked">Collected Only</option>
-        </select>
-        <div class="count" id="resultCount">Showing 54 of 54</div>
+      <div class="controls-row">
+        <div class="search-wrapper">
+          <input type="text" id="searchInput" placeholder="Filter by customer or item..." autocomplete="off">
+          <button id="clearBtn" title="Clear search" aria-label="Clear search">&times;</button>
+        </div>
+        <div class="filter-group">
+          <select id="statusFilter" aria-label="Filter by status">
+            <option value="all">All Entries</option>
+            <option value="unchecked">Needed Only</option>
+            <option value="checked">Collected Only</option>
+          </select>
+          <span class="count" id="resultCount">Showing 54 of 54</span>
+        </div>
       </div>
     </div>
-    <div class="table-wrap">
+    <div>
       <table id="reviewTable">
         <thead>
           <tr>
@@ -399,9 +456,7 @@
     rows.forEach(row => {
       const id = row.dataset.id;
       const cb = row.querySelector('.item-check');
-      if (savedState[id]) {
-        applyRowState(row, true);
-      }
+      if (savedState[id]) applyRowState(row, true);
 
       cb.addEventListener('change', () => {
         applyRowState(row, cb.checked);
@@ -447,7 +502,6 @@
       searchInput.focus();
     });
 
-    // Query MediaWiki API for exact imageinfo URLs of File: pages (and pageimages as backup)
     async function loadWikiImages() {
       const imgs = Array.from(document.querySelectorAll('.item-icon img[data-files]'));
       if (imgs.length === 0) return;
@@ -487,9 +541,7 @@
             batch.forEach(orig => {
               const n1 = normMap.get(orig) || orig.replace(/_/g, ' ');
               const n2 = redirMap.get(n1) || n1;
-              if (titleToUrl.has(n2)) {
-                fileUrlMap.set(orig, titleToUrl.get(n2));
-              }
+              if (titleToUrl.has(n2)) fileUrlMap.set(orig, titleToUrl.get(n2));
             });
           }
         } catch (e) {}
@@ -518,9 +570,7 @@
             batch.forEach(orig => {
               const n1 = normMap.get(orig) || orig.replace(/_/g, ' ');
               const n2 = redirMap.get(n1) || n1;
-              if (titleToUrl.has(n2)) {
-                pageUrlMap.set(orig, titleToUrl.get(n2));
-              }
+              if (titleToUrl.has(n2)) pageUrlMap.set(orig, titleToUrl.get(n2));
             });
           }
         } catch (e) {}
@@ -554,7 +604,6 @@
       });
     }
 
-    // PWA Service Worker & Install Prompt
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {
         navigator.serviceWorker.register('./sw.js').catch(() => {});
