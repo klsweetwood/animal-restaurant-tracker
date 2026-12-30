@@ -1,0 +1,214 @@
+﻿Unlocked,,0,Yet-to-Unlock,,192,,,,,,,CPM: Cod Per Minute ; CPV: Cod Per View,,,,,
+Bought,Facility,Facility Picture,Facility Name,Requirements ,Required Star Rating,Price (Cod),Price (Diamonds),Increases Rating,Effect,Unlocks,,ROI Stars (Price/Stars),Bonus (Per Customer),"CPM
+(Active)","ROI CPM
+(Price/CPM)","CPV
+(Active)",ROI CPV (Price/CPV)
+Gathering Table,,,,,,,,,,,,,,,,,
+False,Gathering Table,,Stump Long Table,,,Free,,,,,,,,,,,
+False,Gathering Table,,Natural Scenery,,,2000000.0,,50.0,+5% more,,,40000,,,,,
+False,Gathering Table,,Family Table,,,5000000.0,,80.0,+8% more,,,62500,,,,,
+False,Gathering Table,,Academy Meeting,,,8000000.0,,120.0,+10% more,,,66666.66667,,,,,
+False,Gathering Table,,Christmas Long Table,Unlocks from Dec 6 - Jan 18,,10000000.0,,140.0,+12% more,,,71428.57143,,,,,
+False,Gathering Table,,Lively Reunion Table,,,12000000.0,,160.0,+6% more,,,75000,,,,,
+False,Gathering Table,,Candy Feast,,,14000000.0,,175.0,"+200,000 Cod/Visit",,,80000,200000.0,,,,
+False,Gathering Table,,Bustling Feast,,,25000000.0,,330.0,"+220,000 Cod/Visit",,,75757.57576,200000.0,,,,
+False,Gathering Table,,Monster Banquet,,,27500000.0,,360.0,"+230,000 Cod/Visit",,,76388.88889,230000.0,,,,
+False,Gathering Table,,Shaggy Long Table,Complete Aromatic Acorn 3-Star Juding,,,150.0,100.0,+9% more,,,1.5,,,,,
+False,Gathering Table,,Wonderland Banquet,,320000.0,50000000.0,,600.0,"+400,000 Cod/Visit",,,83333.33333,400000.0,,,,
+False,Gathering Table,,Beach Party,,380000.0,65000000.0,,710.0,"+480,000 Cod/Visit",,,91549.29577,480000.0,,,,
+False,Gathering Table,,Magic Banquet,,500000.0,85000000.0,,900.0,"+620,000 Cod/Visit",,,94444.44444,620000.0,,,,
+False,Gathering Table,,Sea Salt Cream,,,30000000.0,,390.0,"+220,000 Cod/Visit",,,76923.07692,220000.0,,,,
+False,Gathering Table,,Sunset Invitation,Obtain from Slumberous Night's Super Reward,,,,100.0,+9% more,,,,,,,,
+Meal Side Cabinet,,,,,,,,,,,,,,,,,
+False,Meal Side Cabinet,,Log Meal Side Cabinet,,,Free,,5.0,+3 Bottles,,,,,,,,
+False,Meal Side Cabinet,,Simple Meal Side Cabinet,,,3000000.0,,90.0,+2 Bottles,,,33333.33333,,,,,
+False,Meal Side Cabinet,,Elegant Cabinet,,,6500000.0,,150.0,+2 Bottles,,,43333.33333,,,,,
+False,Meal Side Cabinet,,Luxurious Meal Side Cabinet,,,12000000.0,,220.0,+2 Bottles,,,54545.45455,,,,,
+False,Meal Side Cabinet,,Warm Meal Side Cabinet,Unlocks from Dec 6 - Jan 18,,14000000.0,,250.0,+2 Bottles,,,56000,,,,,
+False,Meal Side Cabinet,,Chinese Meal Side Cabinet,,,16000000.0,,280.0,+2 Bottles,,,57142.85714,,,,,
+False,Meal Side Cabinet,,Food Truck Cabinet,,,18500000.0,,300.0,+1 Free daily refresh,,,61666.66667,,,,,
+False,Meal Side Cabinet,,Elegant Veil,,,34000000.0,,550.0,+1 Free daily refresh,,,61818.18182,,,,,
+False,Meal Side Cabinet,,Mottled Antique Cabinet,,,38000000.0,,605.0,+1 Free daily refresh,,,62809.91736,,,,,
+False,Meal Side Cabinet,,Spring Cutlery Rack,Complete Aromatic Acorn 3-Star Juding,,,148.0,190.0,+2 Bottles,,,0.7789473684,,,,,
+False,Meal Side Cabinet,,Dreamland Travels,,300000.0,46000000.0,,900.0,+1 Bottle,,,51111.11111,,,,,
+False,Meal Side Cabinet,,Lost Treasure Trove,,360000.0,60000000.0,,1050.0,+1 Bottle,,,57142.85714,,,,,
+False,Meal Side Cabinet,,Midnight Galaxy,,500000.0,78000000.0,,1350.0,+1 Bottle,,,57777.77778,,,,,
+False,Meal Side Cabinet,,Sea Salt Chocolate,,,50000000.0,,660.0,+1 Free daily refresh,,,75757.57576,,,,,
+False,Meal Side Cabinet,,Tolling of Time,Obtain from Slumberous Night's Super Reward,,,,190.0,+2 Bottle,,,,,,,,
+Sink,,,,,,,,,,,,,,,,,
+False,Sink,,Bamboo and Rock Sink,,,400000.0,,30.0,,,,13333.33333,,,,,
+False,Sink,,Solid Wooden Sink,,,1200000.0,,60.0,,,,20000,,,,,
+False,Sink,,Log Aroma,,,2500000.0,,100.0,,Customer: Hoppy the Pika,,25000,,,,,
+False,Sink,,Elegant Style,,,4500000.0,,180.0,,,,25000,,,,,
+False,Sink,,Starry Sink,Unlocks from Dec 6 - Jan 18,,5500000.0,,200.0,,,,27500,,,,,
+False,Sink,,Luck Changing Sink,,,8000000.0,,220.0,,,,36363.63636,,,,,
+False,Sink,,Cherry Mirage,,,11500000.0,,235.0,,,,48936.17021,,,,,
+False,Sink,,Trickling Moments,,,21000000.0,,380.0,,,,55263.15789,,,,,
+False,Sink,,Soul Cleansing,,,23000000.0,,420.0,,,,54761.90476,,,,,
+False,Sink,,Baby Elephant Sink,Complete Aromatic Acorn 3-Star Juding,,,138.0,140.0,,,,0.9857142857,,,,,
+False,Sink,,Colorful Teapot,,280000.0,42000000.0,,450.0,,,,93333.33333,,,,,
+False,Sink,,Octopus Sink,,340000.0,54500000.0,,540.0,,,,100925.9259,,,,,
+False,Sink,,Galactic Dreams,,440000.0,71000000.0,,700.0,,,,101428.5714,,,,,
+False,Sink,,Sea Salt Bubble,,,38000000.0,,450.0,,,,84444.44444,,,,,
+False,Sink,,Approaching Nightfall,Obtain from Slumberous Night's Super Reward,,,,140.0,,,,,,,,,
+Cold Food Section,,,,,,,,,,,,,,,,,
+False,Cold Food Section,,Simple Dining Table,,,1500000.0,,40.0,,,,37500,,,,,
+False,Cold Food Section,,Afternoon Teatime,,,3000000.0,,90.0,,,,33333.33333,,,,,
+False,Cold Food Section,,Grandma's Dining Table,,,6500000.0,,150.0,,,,43333.33333,,,,,
+False,Cold Food Section,,Luxurious Desserts,,,12000000.0,,220.0,,,,54545.45455,,,,,
+False,Cold Food Section,,Sweet Sugar Frosting,Unlocks from Dec 6 - Jan 18,,14000000.0,,250.0,,,,56000,,,,,
+False,Cold Food Section,,Sichuan Style Snack Counter,,,16000000.0,,280.0,,,,57142.85714,,,,,
+False,Cold Food Section,,Reverie Patchwork,,,18500000.0,,300.0,,,,61666.66667,,,,,
+False,Cold Food Section,,Fancy Display,,,34000000.0,,550.0,,,,61818.18182,,,,,
+False,Cold Food Section,,Creepy Dining Table,,,38000000.0,,605.0,,,,62809.91736,,,,,
+False,Cold Food Section,,Floral Snacks,Complete Aromatic Acorn 3-Star Juding,,,145.0,190.0,,,,0.7631578947,,,,,
+False,Cold Food Section,,Curious Desserts,,300000.0,46000000.0,,900.0,,,,51111.11111,,,,,
+False,Cold Food Section,,Summer Sun,,360000.0,60000000.0,,1050.0,,,,57142.85714,,,,,
+False,Cold Food Section,,Rose Blossoms,,460000.0,78000000.0,,1350.0,,,,57777.77778,,,,,
+False,Cold Food Section,,Ocean Blue Flash,,,40000000.0,,660.0,,,,60606.06061,,,,,
+False,Cold Food Section,,Dream Corner,Obtain from Slumberous Night's Super Reward,,,,190.0,,,,,,,,,
+Mysterious Bird Nest,,,,,,,,,,,,,,,,,
+False,Mysterious Bird Nest,,Mysterious Bird Nest,,,400000.0,,30.0,,,,13333.33333,,,,,
+False,Mysterious Bird Nest,,Afternoon Nap,,,1200000.0,,60.0,,,,20000,,,,,
+False,Mysterious Bird Nest,,Mini Wooden House,,,2500000.0,,100.0,,,,25000,,,,,
+False,Mysterious Bird Nest,,Little Ingenuity,,,4500000.0,,180.0,,,,25000,,,,,
+False,Mysterious Bird Nest,,Christmas Tree House,Unlocks from Dec 6 - Jan 18,,5500000.0,,180.0,,,,30555.55556,,,,,
+False,Mysterious Bird Nest,,Good Fortune and Prosperity,,,8000000.0,,220.0,,,,36363.63636,,,,,
+False,Mysterious Bird Nest,,Magic Glasshouse,,,11500000.0,,235.0,,,,48936.17021,,,,,
+False,Mysterious Bird Nest,,Vine Hanging Basket,,,21000000.0,,380.0,,,,55263.15789,,,,,
+False,Mysterious Bird Nest,,Magnolia Wood Clock,,,23000000.0,,420.0,,,,54761.90476,,,,,
+False,Mysterious Bird Nest,,Cute Birdhouse,Complete Aromatic Acrorn 3-Star Judging,,,135.0,140.0,,,,0.9642857143,,,,,
+False,Mysterious Bird Nest,,Tick-tock Pocket Watch,,250000.0,42000000.0,,450.0,,,,93333.33333,,,,,
+False,Mysterious Bird Nest,,Opalescent Shell,,310000.0,54500000.0,,540.0,,,,100925.9259,,,,,
+False,Mysterious Bird Nest,,Rose Anthem,,400000.0,71000000.0,,700.0,,,,101428.5714,,,,,
+False,Mysterious Bird Nest,,Soft Toast Nest,,,25000000.0,,450.0,,,,55555.55556,,,,,
+False,Mysterious Bird Nest,,Lulling Crescent Bay,Obtain from Slumberous Night's Super Reward,,,,140.0,,,,,,,,,
+Floor Lamp,,,,,,,,,,,,,,,,,
+False,Floor Lamp,,Bamboo Floor Lamp,,,450000.0,,30.0,,,,15000,,,,,
+False,Floor Lamp,,Countryside Lights,,,1300000.0,,60.0,,,,21666.66667,,,,,
+False,Floor Lamp,,Iron Floor Lamp,Unlocks from Dec 6 - Jan 18,,2800000.0,,100.0,,,,28000,,,,,
+False,Floor Lamp,,Vibe Night Light,,,5500000.0,,180.0,,Customer: Hoppy the Pika,,30555.55556,,,,,
+False,Floor Lamp,,Teddy Lamp,,,8500000.0,,220.0,,,,38636.36364,,,,,
+False,Floor Lamp,,Slumbering Angel,,,15500000.0,,220.0,,,,70454.54545,,,,,
+False,Floor Lamp,,Spooky Lamp ,,,17000000.0,,350.0,,,,48571.42857,,,,,
+False,Floor Lamp,,Resplendent Star,Unlocks from Dec 6 - Jan 18,,7500000.0,,200.0,,,,37500,,,,,
+False,Floor Lamp,,Cat Ear Lamp,Complete Aromatic Acorn Entrance Exam,,,38.0,45.0,,,,0.8444444444,,,,,
+False,Floor Lamp,,Romantic Candlelight,,230000.0,32000000.0,,300.0,,,,290385.4043,,,,,
+False,Floor Lamp,,Jellyfish Lampshade,,290000.0,41500000.0,,350.0,,,,118571.4286,,,,,
+False,Floor Lamp,,Stardust Glimmer,,370000.0,54000000.0,,450.0,,,,120000,,,,,
+False,Floor Lamp,,Light Croissant,,,18000000.0,,380.0,,,,47368.42105,,,,,
+False,Floor Lamp,,Starry Staff,Obtain from Slumberous Night's Normal Reward,,,,45.0,,,,,,,,,
+Table 1,,,,,,,,,,,,,,,,,
+False,Table 1,,Stump Table,,,600000.0,,15.0,+5% more,,,40000,,,,,
+False,Table 1,,Fabric Round Table,,,1500000.0,,30.0,+5% more,,,50000,,,,,
+False,Table 1,,Elegant Atmosphere,,,3500000.0,,50.0,+5% more,,,70000,,,,,
+False,Table 1,,Elegant Customization,,,6000000.0,,80.0,+10% more,,,75000,,,,,
+False,Table 1,,First Snow Encounter,Unlocks from Dec 6 - Jan 18,,8000000.0,,100.0,+12% more,,,80000,,,,,
+False,Table 1,,Mini Reunion,,,10000000.0,,120.0,+6% more,,,83333.33333,,,,,
+False,Table 1,,Sweet Palate - Blue,,,13000000.0,,135.0,"+150,000 Cod/Visit",,,96296.2963,150000.0,,,,
+False,Table 1,,Exclusive Customization,,,24000000.0,,250.0,"+180,000 Cod/Visit",,,96000,180000.0,,,,
+False,Table 1,,First Dinner,,,26500000.0,,275.0,"+200,000 Cod/Visit",,,96363.63636,200000.0,,,,
+False,Table 1,,Refreshing Table,Complete Aromatic Acorn Entrance Exam,,13000000.0,,65.0,+8% more,,,200000,,,,,
+False,Table 1,,Woodsy Afternoon Tea,,320000.0,48000000.0,,480.0,"+360,000 Cod/Visit",,,100000,360000.0,,,,
+False,Table 1,,Island Round Table,,380000.0,62500000.0,,570.0,"+430,000 Cod/Visit",,,109649.1228,430000.0,,,,
+False,Table 1,,Planetary Orbit,,500000.0,81000000.0,,740.0,"+550,000 Cod/Visit",,,109459.4595,550000.0,,,,
+False,Table 1,,Bear Recess,,,28000000.0,,300.0,"+180,000 Cod/Visit",,,93333.33333,180000.0,,,,
+False,Table 1,,Musing Round Table,Obtain from Slumberous Night's Normal Reward,,,,65.0,+8% more,,,,,,,,
+Table 2,,,,,,,,,,,,,,,,,
+False,Table 2,,Stump Table,,,600000.0,,15.0,+5% more,,,40000,,,,,
+False,Table 2,,Fabric Round Table,,,1500000.0,,30.0,+5% more,,,50000,,,,,
+False,Table 2,,Elegant Atmosphere,,,3500000.0,,50.0,+5% more,,,70000,,,,,
+False,Table 2,,Elegant Customization,,,6000000.0,,80.0,+10% more,,,75000,,,,,
+False,Table 2,,First Snow Encounter,Unlocks from Dec 6 - Jan 18,,8000000.0,,100.0,+12% more,,,80000,,,,,
+False,Table 2,,Mini Reunion,,,10000000.0,,120.0,+6% more,,,83333.33333,,,,,
+False,Table 2,,Sweet Palate - Pink,,,130000000.0,,135.0,"+150,000 Cod/Visit",,,962962.963,150000.0,,,,
+False,Table 2,,Exclusive Customization,,,24000000.0,,250.0,"+180,000 Cod/Visit",,,96000,180000.0,,,,
+False,Table 2,,First Dinner,,,26500000.0,,275.0,"+200,000 Cod/Visit",,,96363.63636,200000.0,,,,
+False,Table 2,,Refreshing Table,Complete Aromatic Acorn Entrance Exam,,13000000.0,,65.0,+8% more,,,200000,,,,,
+False,Table 2,,Woodsy Afternoon Tea,,320000.0,48000000.0,,480.0,"+360,000 Cod/Visit",,,100000,360000.0,,,,
+False,Table 2,,Island Round Table,,380000.0,62500000.0,,570.0,"+430,000 Cod/Visit",,,109649.1228,430000.0,,,,
+False,Table 2,,Planetary Orbit,,500000.0,81000000.0,,740.0,"+550,000 Cod/Visit",,,109459.4595,550000.0,,,,
+False,Table 2,,Bear Recess,,,28000000.0,,300.0,"+180,000 Cod/Visit",,,93333.33333,180000.0,,,,
+False,Table 2,,Musing Round Table,Obtain from Slumberous Night's Normal Reward,,,,65.0,+8% more,,,,,,,,
+Open Air Cinema,,,,,,,,,,,,,,,,,
+False,Open Air Cinema,,Wooden Frame Cinema,,,Free,,5.0,150.0,,,,,,,150,
+False,Open Air Cinema,,Garden Mini Theater,,,1200000.0,,30.0,300.0,,,40000,,,,300,4000
+False,Open Air Cinema,,Childhood Memories,,,2500000.0,,50.0,500.0,,,50000,,,,500,5000
+False,Open Air Cinema,,Low-key Luxury,,,5000000.0,,80.0,1000.0,,,62500,,,,1000,5000
+False,Open Air Cinema,,Bear Party,Unlocks from Dec 6 - Jan 18,,6500000.0,,100.0,1200.0,,,65000,,,,1200,5416.666667
+False,Open Air Cinema,,Happy Family,,,8000000.0,,120.0,1300.0,,,66666.66667,,,,1300,6153.846154
+False,Open Air Cinema,,Strawberry Ball Cinema,,,12000000.0,,120.0,1400.0,,,100000,,,,1400,8571.428571
+False,Open Air Cinema,,Subtle Floral Fragrance,,,22000000.0,,220.0,2000.0,,,100000,,,,2000,11000
+False,Open Air Cinema,,Floating Screen,,,24000000.0,,240.0,2200.0,,,100000,,,,2200,10909.09091
+False,Open Air Cinema,,Teddy Bear's Beautiful Dream,Complete Aromatic Acrorn 3-Star Judging,,,145.0,65.0,750.0,,,2.230769231,,,,750,0.1933333333
+False,Open Air Cinema,,Hatter's Theater,,340000.0,44000000.0,,400.0,3400.0,,,110000,,,,3400,12941.17647
+False,Open Air Cinema,,Underwater Theater,,400000.0,57000000.0,,450.0,4000.0,,,126666.6667,,,,4000,14250
+False,Open Air Cinema,,Theater of Stars,,520000.0,74000000.0,,580.0,5200.0,,,127586.2069,,,,5200,14230.76923
+False,Open Air Cinema,,Cookie Slot Machine,,,26000000.0,,260.0,2000.0,,,100000,,,,2000,13000
+False,Open Air Cinema,,Lovers' Arrow,Obtain from Slumberous Night's Super Reward,,,,65.0,750.0,,,,,,,750,
+Display Stand,,,,,,,,,,,,,,,,,
+False,Display Stand,,Log Cabinet,,,Free,,15.0,150.0,,,,,,,150,
+False,Display Stand,,Simple Storage Shelf,,,1200000.0,,30.0,300.0,,,40000,,,,300,4000
+False,Display Stand,,Classical Collection Counter,,,2500000.0,,50.0,500.0,Customer: Dobermann,,50000,,,,500,5000
+False,Display Stand,,Luxurious Display Case,,,5000000.0,,80.0,1000.0,,,62500,,,,1000,5000
+False,Display Stand,,Surprise Shelf,Unlocks from Dec 6 - Jan 18,,6500000.0,,95.0,1200.0,,,68421.05263,,,,1200,5416.666667
+False,Display Stand,,Rosewood Rack,,,8500000.0,,110.0,1350.0,,,77272.72727,,,,1350,6296.296296
+False,Display Stand,,Cookie Display Stand,,,12000000.0,,120.0,1450.0,,,100000,,,,1450,8275.862069
+False,Display Stand,,Artistic Shelf,,,22000000.0,,220.0,1800.0,,,100000,,,,1800,12222.22222
+False,Display Stand,,Bony Display Stand,,,24500000.0,,240.0,2000.0,,,102083.3333,,,,2000,12250
+False,Display Stand,,Fantasy Collection,Complete Aromatic Acrorn 3-Star Judging,,,140.0,65.0,750.0,,,2.153846154,,,,750,0.1866666667
+False,Display Stand,,Dreamy Treasure Trove,,340000.0,44000000.0,,400.0,3400.0,,,110000,,,,3400,12941.17647
+False,Display Stand,,Sailing Log,,400000.0,57000000.0,,450.0,4000.0,,,126666.6667,,,,4000,14250
+False,Display Stand,,Magic Display Stand,,520000.0,74000000.0,,580.0,5200.0,,,127586.2069,,,,5200,14230.76923
+False,Display Stand,,Cheese Display Stand,,,26000000.0,,260.0,1800.0,,,100000,,,,1800,14444.44444
+False,Display Stand,,Spun Satin,Obtain from Slumberous Night's Super Reward,,,,65.0,750.0,,,,,,,750,
+Telescope,,,,,,,,,,,,,,,,,
+False,Telescope,,Old Telescope,,,500000.0,,15.0,150.0,,,33333.33333,,,,150,3333.333333
+False,Telescope,,Wooden Telescope,,,1200000.0,,30.0,300.0,,,40000,,,,300,4000
+False,Telescope,,Classic Replica,,,2500000.0,,50.0,500.0,,,50000,,,,500,5000
+False,Telescope,,Astronomer,,,5000000.0,,80.0,1000.0,Customer: Dobermann,,62500,,,,1000,5000
+False,Telescope,,Fluffy Telescope,Unlocks from Dec 6 - Jan 18,,6500000.0,,100.0,1200.0,,,65000,,,,1200,5416.666667
+False,Telescope,,Thousand-Mile Telescope,,,8500000.0,,110.0,1350.0,,,77272.72727,,,,1350,6296.296296
+False,Telescope,,Bicolor Telescope,,,12000000.0,,120.0,1450.0,,,100000,,,,1450,8275.862069
+False,Telescope,,Plaster Observatory,,,22000000.0,,220.0,1800.0,,,100000,,,,1800,12222.22222
+False,Telescope,,Prophetic Eye,,,24000000.0,,240.0,2000.0,,,100000,,,,2000.0,12000
+False,Telescope,,Floral Telescope,Complete Aromatic Acrorn 3-Star Judging,,,130.0,65.0,750.0,,,2,,,,750,0.1733333333
+False,Telescope,,White Rabbit Vista Point,,340000.0,44000000.0,,400.0,3400.0,,,110000,,,,3400,12941.17647
+False,Telescope,,Little Submarine,,400000.0,57000000.0,,450.0,4000.0,,,126666.6667,,,,4000,14250
+False,Telescope,,Star Gazing,,520000.0,74000000.0,,580.0,5200.0,,,127586.2069,,,,5200,14230.76923
+False,Telescope,,Bear Telescope,,,26000000.0,,260.0,1800.0,,,100000,,,,1800,14444.44444
+False,Telescope,,Ominiscient View,Obtain from Slumberous Night's Super Reward,,,,65.0,750.0,,,,,,,750,
+Snack Counter,,,,,,,,,,,,,,,,,
+False,Snack Counter,,Simple Snack Counter,,,600000.0,,15.0,200.0,,,40000,,400,1500,,
+False,Snack Counter,,Springtime Snack Mat,,,1500000.0,,30.0,250.0,Customer: Sunny,,50000,,500,3000,,
+False,Snack Counter,,Delectable Snack Table,,,3500000.0,,50.0,300.0,,,70000,,600,5833.333333,,
+False,Snack Counter,,Luxurious Coffee Table,,,7000000.0,,80.0,350.0,,,87500,,700,10000,,
+False,Snack Counter,,Sweet Cat Paw,,,11000000.0,,105.0,370.0,,,104761.9048,,740,14864.86486,,
+False,Snack Counter,,Nibble Counter,,,20000000.0,,180.0,450.0,,,111111.1111,,900,22222.22222,,
+False,Snack Counter,,Wondrous Pumpkin Box,,,22000000.0,,200.0,480.0,,,110000,,960,22916.66667,,
+False,Snack Counter,,Snow-Top Cookie Desk,Unlocks from Dec 6 - Jan 18,,9500000.0,,90.0,360.0,,,105555.5556,,720,13194.44444,,
+False,Snack Counter,,Relaxing Moment,Complete Aromatic Acorn Entrance Exam,,,36.0,22.0,220.0,,,1.636363636,,440,0.08181818182,,
+False,Snack Counter,,Mushroom Counter,,300000.0,40000000.0,,350.0,850.0,,,114285.7143,,1700,23529.41176,,
+False,Snack Counter,,Sea Salt Breeze,,360000.0,52000000.0,,400.0,1000.0,,,130000,,2000,26000,,
+False,Snack Counter,,Galactic Retreat,,470000.0,67500000.0,,520.0,1300.0,,,129807.6923,,2600,25961.53846,,
+False,Snack Counter,,Captives of Wheat,,,24000000.0,,210.0,450.0,,,114285.7143,,900,26666.66667,,
+False,Snack Counter,,Serendipitous Magic Mirror,Obtain from Slumberous Night's Normal Reward,,,,22.0,220.0,,,,,440,,,
+Floor Decorations,,,,,,,,,,,,,,,,,
+False,Floor Decorations,,Plain Fan,,,600000.0,,15.0,200.0,,,40000,,400,1500,,
+False,Floor Decorations,,Rustic Breeze,,,1500000.0,,30.0,250.0,,,50000,,500,3000,,
+False,Floor Decorations,,Classical Style,,,3500000.0,,50.0,300.0,,,70000,,600,5833.333333,,
+False,Floor Decorations,,Melodious Echo,,,7000000.0,,80.0,350.0,Customer: Mad Hatter,,87500,,700,10000,,
+False,Floor Decorations,,Aerial Adventure,,,11000000.0,,105.0,370.0,,,104761.9048,,740,14864.86486,,
+False,Floor Decorations,,Engraved Story,,,20000000.0,,180.0,450.0,,,111111.1111,,900,22222.22222,,
+False,Floor Decorations,,Ghost Hat Rack,,,22000000.0,,200.0,480.0,,,110000,,960,22916.66667,,
+False,Floor Decorations,,Gift Teddy Bear,Unlocks from Dec 6 - Jan 18,,9500000.0,,90.0,360.0,,,105555.5556,,720,13194.44444,,
+False,Floor Decorations,,Flower Umbrella Rack,Complete Aromatic Acorn Entrance Exam,,40.0,,22.0,220.0,,,1.818181818,,440,0.09090909091,,
+False,Floor Decorations,,Vine Clothes Hanger,,300000.0,40000000.0,,350.0,850.0,,,114285.7143,,1700,23529.41176,,
+False,Floor Decorations,,Lifeguard Chair,,360000.0,52000000.0,,400.0,1000.0,,,130000,,2000,26000,,
+False,Floor Decorations,,Elegant Harp,,470000.0,67500000.0,,520.0,1300.0,,,129807.6923,,2600,25961.53846,,
+False,Floor Decorations,,Bread Mobilization,,,24000000.0,,210.0,450.0,,,114285.7143,,900,26666.66667,,
+False,Floor Decorations,,Wishful Hot Air Balloon,Obtain from Slumberous Night's Normal Reward,,,,22.0,22.0,,,,,44,,,
+Total CPM (Active),,,,,,,,,,,,"0/26,804 Cod/min",,,,,
+"Total Meal Bonus* (Active)
+ *Bonus paid by each customer after visit to terrace. Multiply by number of customers in a party to obtain total visit bonus income.",,,,,,,,,,,,0,,,,,
+STATS,Total Stars Earned,"0/48,678",Total Price (Cod) Spent,"0/3,968,250,040",Total Price (Diamonds) Spent,"0/1,205",CPV for Open Air Cinema,"0/26,150",CPV for Display Stand,"0/25,650",,CPV for Telescope,"0/25,650",,,,

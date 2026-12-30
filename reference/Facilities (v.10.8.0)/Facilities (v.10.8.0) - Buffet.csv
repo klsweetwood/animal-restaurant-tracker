@@ -1,0 +1,193 @@
+﻿Unlocked,,0,Yet-to-Unlock,,161,,,,,,,,,,,
+Bought,Facility,Facility Picture,Facility Name,Requirements,Required Star Rating,Price (Cod),Price (Diamonds),Increases Rating,Buffet Income,Effect,Attribute,Unlocks,,ROI Stars (Price/Stars),CPM (Cod per minute),ROI CPM (Price/CPM)
+Last Updated: 01/Feb/2024,,,Latest Version: v10.8.0.g,,,,,,,,,,,,,
+Conveyor Belts,,,,,,,,,,,,,,,,
+False,Conveyer Belt,,Simple Carousel,,,Free,,20.0,3200.0,,,,,,53.33333333,
+False,Conveyer Belt,,Mechanical Carousel,,5000.0,760000.0,,66.0,3800.0,,,,,11515.15152,63.33333333,12000
+False,Conveyer Belt,,Modern Mechanical Carousel,,12000.0,1950000.0,,133.0,4200.0,,,,,14661.65414,70,27857.14286
+False,Conveyer Belt,,Round Carousel,,40000.0,4400000.0,,225.0,5000.0,,,,,19555.55556,83.33333333,52800
+False,Conveyer Belt,,Modern Round Carousel,,70000.0,11600000.0,,600.0,6000.0,,,,,19333.33333,100,116000
+False,Conveyer Belt,,Spiderwebbed Conveyor Belt,,38000.0,8100000.0,,180.0,7000.0,,,,,45000,116.6666667,69428.57143
+False,Conveyer Belt,,Mushroom Conveyor Belt,,85000.0,13000000.0,,620.0,8000.0,,,,,20967.74194,133.3333333,97500
+False,Conveyer Belt,,Marine Conveyor Belt,,105000.0,27350000.0,,640.0,8600.0,,,,,42734.375,143.3333333,190813.9535
+False,Conveyer Belt,,Fruity Conveyor Belt,,90000.0,10500000.0,,255.0,4000.0,,,,,41176.47059,66.66666667,157500
+False,Conveyer Belt,,White Chocolate Conveyor Belt,Sold During Children's Day Event,,2000000.0,,80.0,1800.0,,,,,25000,30,66666.66667
+False,Conveyer Belt,,Mechanical Conveyor Belt,,100000.0,12000000.0,,230.0,4000.0,,,,,52173.91304,66.66666667,180000
+False,Conveyer Belt,,Ghost Conveyor Belt,,,8000000.0,,160.0,3500.0,,,,,50000,58.33333333,137142.8571
+False,Conveyer Belt,,Snowball Conveyor Belt,Sold During Christmas Event,,5000000.0,,150.0,2800.0,,,,,33333.33333,46.66666667,107142.8571
+False,Conveyer Belt,,Sandalwood Conveyor Belt,,,15000000.0,,220.0,4000.0,,,,,68181.81818,66.66666667,225000
+False,Conveyer Belt,,Magical Celestial Conveyor Belt,,170000.0,45000000.0,,800.0,13000.0,,,,,56250,216.6666667,207692.3077
+False,Conveyer Belt,,Elegant Moments Conveyor Belt,,,32000000.0,,570.0,11000.0,,,,,56140.35088,183.3333333,174545.4545
+False,Conveyer Belt,,Furry Conveyor Belt,Complete Aromatic Acorn 2-Star Judging,,,150.0,80.0,4000.0,,,,,1.875,66.66666667,2.25
+False,Conveyer Belt,,Flowing Conveyor Belt,Sold During Chinese New Year Event,,18000000.0,,240.0,4200.0,,,,,75000,70,257142.8571
+False,Conveyer Belt,,Four-Leaf Clover Conveyor Belt,Sold During Children's Day Event,,10000000.0,,160.0,3800.0,,,,,62500,63.33333333,157894.7368
+False,Conveyer Belt,,Cheesy Crunch,,,38000000.0,,680.0,11000.0,,,,,55882.35294,183.3333333,207272.7273
+False,Conveyer Belt,,Magic Conveyor Belt,Complete Aromatic Acorn 2-Star Judging,,,180.0,80.0,4000.0,,,,,2.25,66.66666667,2.7
+False,Conveyer Belt,,Bloody Night Feast,,,30000000.0,,600.0,9000.0,,,,,50000,150,200000
+False,Conveyer Belt,,Snowfield Dinner,Sold During Christmas Event,,8600000.0,,190.0,3000.0,,,,,45263.15789,50,172000
+False,Conveyer Belt,,Imp's Conveyer Belt,,,15000000.0,,250.0,,,,,,60000,,
+False,Conveyer Belt,,Mint Chocolate Loop,,,50000000.0,,260.0,4500.0,,,,,192307.6923,75,666666.6667
+False,Conveyer Belt,,Tidal Wave Conveyor Belt,Obtain from Deep-sea Ballad's Super Reward,,,TBA,80.0,4000.0,,,,,#VALUE!,66.66666667,#VALUE!
+False,Conveyer Belt,,Halloween Memoirs,,,35000000.0,,620.0,9200.0,,,,,56451.6129,153.3333333,228260.8696
+False,Conveyer Belt,,Warm Peaceful Fruit,Sold During Christmas Event,,13000000.0,,220.0,3100.0,,,,,59090.90909,51.66666667,251612.9032
+Gachapon,,,,,,,,,,,,,,,,
+False,Gachapon,,Normal Gachapon,,850.0,920000.0,,45.0,,6.0,Lv. 1 Gachapon,,,20444.44444,,
+False,Gachapon,,Pink Gachapon,,20000.0,2100000.0,,133.0,,8.0,Lv.2 Gachapon,,,15789.47368,,
+False,Gachapon,,Space SSR,,70000.0,20000000.0,,250.0,,10.0,Lv.3 Gachapon,,,80000,,
+False,Gachapon,,Retro Gachapon,,150000.0,50000000.0,,400.0,,16.0,Lv.4 Gachapon,,,125000,,
+False,Gachapon,,Lighthouse Gachapon,,150000.0,39000000.0,,350.0,,10.0,Lv.4 Gachapon,,,111428.5714,,
+False,Gachapon,,Banana Peel Capsule Machine,,150000.0,45000000.0,,500.0,,10.0,Lv.4 Gachapon,,,90000,,
+False,Gachapon,,Cotton Candy Gachapon,Sold During Children's Day Event,,8000000.0,,180.0,,6.0,"Lv.2 Gachapon
+
+Children's Day Gachapon",,,44444.44444,,
+False,Gachapon,,Lightbulb Gachapon,,150000.0,30000000.0,,350.0,,10.0,Lv.4 Gachapon,,,85714.28571,,
+False,Gachapon,,Floating Spirit Gachapon,,,16000000.0,,180.0,,10.0,"Lv.4 Gachapon
+
+Halloween Gachapon",,,88888.88889,,
+False,Gachapon,,Sparkly Gachapon,Sold During Christmas Event,,8000000.0,,150.0,,6.0,"Lv.4 Gachapon
+
+Christmas Gachapon",,,53333.33333,,
+False,Gachapon,,Wooden Gachapon,,,26000000.0,,320.0,,10.0,"Lv.4 Gachapon
+
+Chinese New Year Gachapon",,,81250,,
+False,Gachapon,,Gem Gachapon,,300000.0,90000000.0,,650.0,,12.0,Lv.5 Gachapon,,,138461.5385,,
+False,Gachapon,,Between the Vines,,,65000000.0,,510.0,,16.0,Lv.4 Gachapon,,,127450.9804,,
+False,Gachapon,,Waggly Ears,Complete Aromatic Acorn 2-Star Judging,,,165.0,320.0,,10.0,Lv.4 Gachapon,,,0.515625,,
+False,Gachapon,,Moonlit Universe,Sold During Chinese New Year Event,,22000000.0,,270.0,,10.0,"Lv.4 Gachapon
+
+Chinese New Year Gachapon",,,81481.48148,,
+False,Gachapon,,Nectar-Gathering Gachapon,Sold During Children's Day Event,,17500000.0,,180.0,,6.0,"Lv.4 Gachapon
+
+Children's Day Gachapon",,,97222.22222,,
+False,Gachapon,,Wispy Clouds,,,78000000.0,,610.0,,16.0,Lv.5 Gachapon,,,127868.8525,,
+False,Gachapon,,Wings of Blessing,Complete Aromatic Acorn 2-Star Judging,,,175.0,320.0,,10.0,Lv.5 Gachapon,,,0.546875,,
+False,Gachapon,,Thorny Caged Bird,,15000.0,62500000.0,,550.0,,12.0,"Lv.5 Gachapon
+
+Halloween Gachapon",,,113636.3636,,
+False,Gachapon,,Snowman Gachapon,Sold During Christmas Event,,11000000.0,,550.0,,8.0,"Lv.3 Gachapon
+
+Christmas Gachapon",,,20000,,
+False,Gachapon,,Starry Butterfly Dreams,,160000.0,35000000.0,,380.0,,10.0,Lv.4 Gachapon,,,92105.26316,,
+False,Gachapon,,Oatmeal Shaved Ice,,,38000000.0,,320.0,,10.0,Lv.4 Gachapon,,,118750,,
+False,Gachapon,,Bubble Gachapon,Obtain from Deep-sea Ballad's Super Reward,,,TBA,320.0,,10.0,,,,#VALUE!,,
+False,Gachapon,,Gentleman of Hearts,,15000.0,68000000.0,,580.0,,12.0,"Lv.5 Gachapon
+
+Halloween Gachapon",,,117241.3793,,
+False,Gachapon,,Lucky Sapling,Sold During Christmas Event,,18000000.0,,220.0,,8.0,"Lv.3 Gachapon
+
+Christmas Gachapon",,,81818.18182,,
+Self-serve Drinks,,,,,,,,,,,,,,,,
+False,Self-serve Drinks,,Hot Kettle Combo,,,190000.0,,45.0,,100.0,,,,4222.222222,,
+False,Self-serve Drinks,,Water Dispenser,,9000.0,1600000.0,,133.0,,120.0,,,,12030.07519,,
+False,Self-serve Drinks,,Cheerful Fountain,,20000.0,3100000.0,,250.0,,140.0,,,,12400,,
+False,Self-serve Drinks,,Vending Machine,,52000.0,7600000.0,,400.0,,160.0,,,,19000,,
+False,Self-serve Drinks,,Mysterious Potion,,45000.0,11800000.0,,380.0,,180.0,,,,31052.63158,,
+False,Self-serve Drinks,,Mushroom Beverage,,90000.0,29000000.0,,450.0,,200.0,,,,64444.44444,,
+False,Self-serve Drinks,,Beach Impression,,50000.0,13200000.0,,385.0,,185.0,,,,34285.71429,,
+False,Self-serve Drinks,,Orange Juicer,,60000.0,13500000.0,,275.0,,185.0,,,,49090.90909,,
+False,Self-serve Drinks,,Spinning Teacup Drink,Sold During Children's Day Event,,4200000.0,,150.0,,100.0,,,,28000,,
+False,Self-serve Drinks,,Beep-beep Tea,,80000.0,15000000.0,,260.0,,185.0,,,,57692.30769,,
+False,Self-serve Drinks,,Bloody Feast,,,10500000.0,,250.0,,185.0,,,,42000,,
+False,Self-serve Drinks,,Sleepy Bear Tea Table,Sold During Christmas Event,,6200000.0,,180.0,,160.0,,,,34444.44444,,
+False,Self-serve Drinks,,Open-Air Lidded Bowl Tea,,,20000000.0,,340.0,,180.0,,,,58823.52941,,
+False,Self-serve Drinks,,Warm Summer Night Breeze,,190000.0,55000000.0,,580.0,,300.0,,,,94827.58621,,
+False,Self-serve Drinks,,Sweetness Aplenty,Sold During Children's Day Event,,9000000.0,,200.0,,150.0,,,,45000,,
+False,Self-serve Drinks,,Afternoon Studio,,,26000000.0,,360.0,,180.0,,,,72222.22222,,
+False,Self-serve Drinks,,Ladies' Afternoon Tea,Complete Aromatic Acorn 2-Star Judging,,,158.0,300.0,,150.0,,,,0.5266666667,,
+False,Self-serve Drinks,,Seven Star Corner,Sold During Chinese New Year Event,,17500000.0,,230.0,,160.0,,,,76086.95652,,
+False,Self-serve Drinks,,Floral Dew,Sold During Children's Day Event,,12200000.0,,165.0,,120.0,,,,73939.39394,,
+False,Self-serve Drinks,,Sea Breeze Beverage,,,31000000.0,,430.0,,180.0,,,,72093.02326,,
+False,Self-serve Drinks,,Fantastical Drapes,Complete Aromatic Acorn 2-Star Judging,,,165.0,300.0,,150.0,,,,0.55,,
+False,Self-serve Drinks,,Night Drinking,,,32000000.0,,450.0,,185.0,,,,71111.11111,,
+False,Self-serve Drinks,,Free-flow Hot Tea,Sold During Christmas Event,,13500000.0,,240.0,,165.0,,,,56250,,
+False,Self-serve Drinks,,Bottomless Refills,,85000.0,18000000.0,,280.0,,160.0,,,,64285.71429,,
+False,Self-serve Drinks,,Afternoon Sweet Wine,,,40000000.0,,280.0,,160.0,,,,142857.1429,,
+False,Self-serve Drinks,,Magical Aromatic Tea,Obtain from Deep-sea Ballad's Super Reward,,,TBA,300.0,,150.0,,,,#VALUE!,,
+False,Self-serve Drinks,,All-Night Drinking,,,40000000.0,,480.0,,190.0,,,,83333.33333,,
+False,Self-serve Drinks,,Snowy Kotatsu,Sold During Christmas Event,,25000000.0,,260.0,,165.0,,,,96153.84615,,
+Wall Hangings,,,,,,,,,,,,,,,,
+False,Wall Hangings,,Four Squared Wall Hangings,,600.0,145000.0,,15.0,4000.0,,,,,9666.666667,66.66666667,2175
+False,Wall Hangings,,Eternal Candle,,1000.0,980000.0,,83.0,4500.0,,,,,11807.22892,75,13066.66667
+False,Wall Hangings,,Paper Lanterns,,1800.0,2500000.0,,156.0,5200.0,,,,,16025.64103,86.66666667,28846.15385
+False,Wall Hangings,,Classic Wall Lamps,,3850.0,5600000.0,,300.0,6400.0,,,,,18666.66667,106.6666667,52500
+False,Wall Hangings,,Witch's Broom,,3850.0,11000000.0,,380.0,7500.0,,,,,28947.36842,125,88000
+False,Wall Hangings,,Reverie Wall Lamp,,3850.0,9100000.0,,350.0,8000.0,,,Customer: Bean,,26000,133.3333333,68250
+False,Wall Hangings,,Message Bottle,,15000.0,7600000.0,,280.0,6800.0,,,Customer: Alaska,,27142.85714,113.3333333,67058.82353
+False,Wall Hangings,,Grapes Chandelier,,35000.0,10500000.0,,350.0,5000.0,,,,,30000,83.33333333,126000
+False,Wall Hangings,,Mango Neon Lighting,Sold During Children's Day Event,,3600000.0,,120.0,3000.0,,,,,30000,50,72000
+False,Wall Hangings,,Lace Lightbulb,,50000.0,11500000.0,,200.0,5000.0,,,,,57500,83.33333333,138000
+False,Wall Hangings,,Jingle-jangle,Sold During Christmas Event,,66000000.0,,190.0,3500.0,,,,,347368.4211,58.33333333,1131428.571
+False,Wall Hangings,,Great Harvest,,,16000000.0,,380.0,7000.0,,,,,42105.26316,116.6666667,137142.8571
+False,Wall Hangings,,Classy Chandelier,,120000.0,25000000.0,,450.0,10000.0,,,,,55555.55556,166.6666667,150000
+False,Wall Hangings,,Morning Glory Hanging Basket,,,18000000.0,,340.0,9000.0,,,,,52941.17647,150,120000
+False,Wall Hangings,,Retro Fabric Lamp,Complete Aromatic Acorn 2-Star Judging,,,120.0,200.0,5800.0,,,,,0.6,96.66666667,1.24137931
+False,Wall Hangings,,Myriad Lights,Sold During Chinese New Year Event,,13000000.0,,180.0,3600.0,,,,,72222.22222,60,216666.6667
+False,Wall Hangings,,Flower Lamp,Sold During Children's Day Event,,8000000.0,,130.0,3600.0,,,,,61538.46154,60,133333.3333
+False,Wall Hangings,,Timely Toast,,,48000000.0,,400.0,9000.0,,,,,120000,150,320000
+False,Wall Hangings,,Retro Star Lights,Complete Aromatic Acorn 2-Star Judging,,,130.0,200.0,5800.0,,,,,0.65,96.66666667,1.344827586
+False,Wall Hangings,,Purple Night Glimmer,,,45000000.0,,350.0,9500.0,,,,,128571.4286,158.3333333,284210.5263
+False,Wall Hangings,,Winding Cane,Sold During Christmas Event,,11800000.0,,235.0,3700.0,,,,,50212.76596,61.66666667,191351.3514
+False,Wall Hangings,,Musical Notes Clock,,55000.0,12500000.0,,210.0,5500.0,,,,,59523.80952,91.66666667,136363.6364
+False,Wall Hangings,,Crisp Bellflower,,,42000000.0,,200.0,4200.0,,,,,210000,70,600000
+False,Wall Hangings,,Mysterious Jellyfish Lamp,Obtain from Deep-sea Ballad's Super Reward,,,TBA,200.0,5800.0,,,,,#VALUE!,96.66666667,#VALUE!
+False,Wall Hangings,,Phenomenal Pumpkin,,,52000000.0,,365.0,9800.0,,,,,142465.7534,163.3333333,318367.3469
+False,Wall Hangings,,Vintage Clock,Sold During Christmas Event,,16000000.0,,250.0,3900.0,,,,,64000,65,246153.8462
+Ice Cream,,,,,,,,,,,,,,,,
+False,Ice Cream,,A favorite of both children and adults,,1800.0,250000.0,,25.0,4200.0,,,,,10000,70,3571.428571
+False,Ice Cream,,Sweet Memories,,7000.0,1180000.0,,100.0,4800.0,,,,,11800,80,14750
+False,Ice Cream,,Double Scoop,,16000.0,2900000.0,,218.0,5400.0,,,,,13302.75229,90,32222.22222
+False,Ice Cream,,Sweet Collection,,46000.0,6300000.0,,325.0,6500.0,,,,,19384.61538,108.3333333,58153.84615
+False,Ice Cream,,Pumpkin Dessert,,55000.0,14000000.0,,330.0,7000.0,,,,,42424.24242,116.6666667,120000
+False,Ice Cream,,Fantasy Dreamland,,40000.0,6900000.0,,320.0,8000.0,,,,,21562.5,133.3333333,51750
+False,Ice Cream,,Heartwarming Dessert,,65000.0,18000000.0,,350.0,9000.0,,,"Customer: Bean, Dr. Puppy, Moon Rabbit",,51428.57143,150,120000
+False,Ice Cream,,Handcart Sweets,,50000.0,15600000.0,,280.0,8500.0,,,,,55714.28571,141.6666667,110117.6471
+False,Ice Cream,,Fruit Ice Cream,,50000.0,8000000.0,,210.0,5200.0,,,,,38095.2381,86.66666667,92307.69231
+False,Ice Cream,,Relaxing Summer,Sold During Children's Day Event,,4000000.0,,140.0,3400.0,,,,,28571.42857,56.66666667,70588.23529
+False,Ice Cream,,Automated Refills,,60000.0,9200000.0,,180.0,5200.0,,,,,51111.11111,86.66666667,106153.8462
+False,Ice Cream,,Magic Snowman,Sold During Christmas Event,,5600000.0,,165.0,3000.0,,,,,33939.39394,50,112000
+False,Ice Cream,,Meow Desserts,,,13500000.0,,220.0,6500.0,,,,,61363.63636,108.3333333,124615.3846
+False,Ice Cream,,Celestial Treasure Box,,160000.0,38000000.0,,500.0,12000.0,,,,,76000,200,190000
+False,Ice Cream,,Sweetheart Travels,Sold During Children's Day Event,,7500000.0,,160.0,4600.0,,,,,46875,76.66666667,97826.08696
+False,Ice Cream,,Ladylike Character,,,30000000.0,,400.0,10500.0,,,,,75000,175,171428.5714
+False,Ice Cream,,Penguin Ice Spinner,Complete Aromatic Acorn 3-Star Judging,,,178.0,260.0,6000.0,,,,,0.6846153846,100,1.78
+False,Ice Cream,,Vernal Homecoming,Sold During Chinese New Year Event,,14500000.0,,205.0,3800.0,,,,,70731.70732,63.33333333,228947.3684
+False,Ice Cream,,Nectar Ice Cream,Sold During Children's Day Event,,8500000.0,,135.0,3650.0,,,,,62962.96296,60.83333333,139726.0274
+False,Ice Cream,,Cream Crisp,,,36000000.0,,480.0,10500.0,,,,,75000,175,205714.2857
+False,Ice Cream,,Sweet Baby Pram,Complete Aromatic Acorn 3-Star Judging,,,185.0,260.0,6000.0,,,,,0.7115384615,100,1.85
+False,Ice Cream,,Icy Cross,,,28000000.0,,400.0,8500.0,,,,,70000,141.6666667,197647.0588
+False,Ice Cream,,Teddy Bear's Recommendation,Sold During Christmas Event,,10500000.0,,200.0,3200.0,,,,,52500,53.33333333,196875
+False,Ice Cream,,Little Mouse Ice Cream Machine,,65000.0,40000000.0,,330.0,5600.0,,,,,121212.1212,93.33333333,428571.4286
+False,Ice Cream,,Lightly Sweetened Cream Cone,,,80000000.0,,220.0,4200.0,,,,,363636.3636,70,1142857.143
+False,Ice Cream,,Sea Salt Ice Cream,Obtain from Deep-sea Ballad's Super Reward,,,TBA,260.0,6000.0,,,,,#VALUE!,100,#VALUE!
+False,Ice Cream,,Carousell Night,,,35000000.0,,420.0,8800.0,,,,,83333.33333,146.6666667,238636.3636
+False,Ice Cream,,Railway Train Shaved Ice,Sold During Christmas Event,,25000000.0,,220.0,3300.0,,,,,113636.3636,55,454545.4545
+Sliding Doors,,,,,,,,,,,,,,,,
+False,Sliding Doors,,Simple Wooden Doors,,1500.0,230000.0,,35.0,4800.0,,,,,6571.428571,80,2875
+False,Sliding Doors,,Solid Wooden Doors,,8000.0,1380000.0,,133.0,5400.0,,,,,10375.93985,90,15333.33333
+False,Sliding Doors,,Glass Image,,18000.0,3300000.0,,218.0,6200.0,,,,,15137.61468,103.3333333,31935.48387
+False,Sliding Doors,,Gumi's Custom Doors,,49000.0,7100000.0,,375.0,7600.0,,,,,18933.33333,126.6666667,56052.63158
+False,Sliding Doors,,Ribboned Door,,50000.0,14700000.0,,390.0,8700.0,,,,,37692.30769,145,101379.3103
+False,Sliding Doors,,Mysterious Tree Hole,,70000.0,22000000.0,,400.0,10500.0,,,"Customer: Bean, Dr. Puppy, Moon Rabbit",,55000,175,125714.2857
+False,Sliding Doors,,White Lattice,,100000.0,29000000.0,,420.0,11500.0,,,,,69047.61905,191.6666667,151304.3478
+False,Sliding Doors,,Strawberry Glass Door,,80000.0,16500000.0,,305.0,6500.0,,,,,54098.36066,108.3333333,152307.6923
+False,Sliding Doors,,Cookie Door,Sold During Children's Day Event,,4400000.0,,160.0,3600.0,,,,,27500,60,73333.33333
+False,Sliding Doors,,Rusty Pipe Door,,90000.0,17000000.0,,280.0,6500.0,,,,,60714.28571,108.3333333,156923.0769
+False,Sliding Doors,,Jingle Bell,Sold During Christmas Event,,8500000.0,,210.0,4500.0,,,,,40476.19048,75,113333.3333
+False,Sliding Doors,,Carved Wooden Door,,,19000000.0,,340.0,8000.0,,,,,55882.35294,133.3333333,142500
+False,Sliding Doors,,Pure White Memory,,200000.0,60000000.0,,620.0,16000.0,,,,,96774.19355,266.6666667,225000
+False,Sliding Doors,,Purple Mist,,,22000000.0,,320.0,9500.0,,,,,68750,158.3333333,138947.3684
+False,Sliding Doors,,Daisy Sliding Doors,Complete Aromatic Acorn 2-Star Judging,,,128.0,280.0,6200.0,,,,,0.4571428571,103.3333333,1.238709677
+False,Sliding Doors,,Dreams of Jiangnan,Sold During Chinese New Year Event,,15000000.0,,210.0,3900.0,,,,,71428.57143,65,230769.2308
+False,Sliding Doors,,Floral Honeycomb,Sold During Children's Day Event,,9500000.0,,145.0,3700.0,,,,,65517.24138,61.66666667,154054.0541
+False,Sliding Doors,,Cheesy Impact,,,26000000.0,,380.0,9500.0,,,,,68421.05263,158.3333333,164210.5263
+False,Sliding Doors,,Door of Serenity,Complete Aromatic Acorn 2-Star Judging,,,140.0,280.0,6200.0,,,,,0.5,103.3333333,1.35483871
+False,Sliding Doors,,Summer Rose's Song,,,20500000.0,,320.0,8000.0,,,,,64062.5,133.3333333,153750
+False,Sliding Doors,,Winter Snowscape Door,Sold During Christmas Event,,16500000.0,,300.0,5000.0,,,,,55000,83.33333333,198000
+False,Sliding Doors,,Chain Metal Door,,95000.0,20000000.0,,300.0,6800.0,,,,,66666.66667,113.3333333,176470.5882
+False,Sliding Doors,,Soft Center White Chocolate,,,28000000.0,,280.0,4200.0,,,,,100000,70,400000
+False,Sliding Doors,,Deep-sea Door,Obtain from Deep-sea Ballad's Super Reward,,,TBA,280.0,6200.0,,,,,#VALUE!,103.3333333,#VALUE!
+False,Sliding Doors,,Spooky Tent,,,28500000.0,,350.0,8200.0,,,,,81428.57143,136.6666667,208536.5854
+False,Sliding Doors,,Creamy Gingerbread Door,Sold During Christmas Event,,22000000.0,,320.0,5200.0,,,,,68750,86.66666667,253846.1538
+"Total CPH (Buffet Earning minus Buffet Recipes)
+CPH: Cod Per Hour. Calculate total Buffet earnings per hour by adding Recipe earnings in STAT and Collectible Sheet. ",,,,,,,,,,,,,,"0/660,550 Cod/h",,
+STATS,Total Stars Earned,"0/46,878",Total Price (Cod) Spent,"0/2,924,735,000",Total Price (Diamonds) Spent,"0/1,874",Total Gachapon Spins,0/252,Total Plate Drops/day,"0/4,645",,,,,,

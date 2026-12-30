@@ -1,0 +1,446 @@
+﻿Unlocked Customers,,1,Yet-to-unlock Customers,,239,,,,,,,Orders Completed/Not,,0,31
+Unlocked,Customer Picture,Customer Name,Required Rating,Required Facilities ,Required Recipes,Required Flowers,Required Letters,Required Promo,Required Order,Unlocks,Other Notes,Order,Name,Reward,Completed
+Last Update: 13/Feb/2025,,Version: v10.9.0.g,,,,,,,,,,,,,
+True,,                                                                                                               ,,,Taiyaki,,,,,"Doll Customer: Hanfu White Bunny, Strange Doll",,No,,,
+False,,Brown Bunny,,,,,,,,,,No,,,
+False,,Deer,9.0,,,,,,,,Big Spender: Every payment has a 5% chance to give 8 times the Cod,No,,,
+False,,Mouse,,Wild Fern,Adzuki Bean Dumpling,,,,,,,No,,,
+False,,Striped Yellow Jackal,,,"Purple Sweet Potato Bun, Americano, Steamed Clams",,,,,,Competitive Eater: Will continuously eat 2 dishes. Encouraged by the Competitive Eater the kitchen's cooking speed will increase 20%,No,,,
+False,,Badger,20.0,,,,,Radio Promo or higher,,,,No,,,
+False,,Rich Kid,,,,,,,,,"Every time you tap the Rich Kid, he'll boldy toss out Cod! 
+
+Special customers will not stay to eat",No,,,
+False,,Spotted Deer,120.0,Fruit Platter,Adzuki Bean Dumpling,,,,,,"Big Spender: Every payment, has a 5% chance to give 9 times the amount of Cod",No,,,
+False,,Artist Badger,,,,,,TV Promo or higher,Artist Badger's Morning Coffee,,,Yes,Artist Badger's Morning Coffee,"+30,000 Cod
+ +25 stars",False
+False,,Wounded Bear,,,,,,Cellphone Promo,Wounded Bear's Cookery Lessons,Booth Owner: TBA,Competitive Eater: Will continuously eat 2 dishes. Encouraged by the Competitive Eater the kitchen's cooking speed will increase 30%,Yes,Wounded Bear's Cookery Lessons,"+60,000 Cod
++45 stars",False
+False,,Hedgehog,160.0,,"Matcha Taiyaki, Porridge & Jam",,,,,,,No,,,
+False,,Ad Salesman,,,,,,,,,"Often comes to promote ads, but will also leave behind some secretly-stashed savings as thanks. 
+
+Special customers will not stay to eat",No,,,
+False,,Brown Wolf,,,"Cappuccino, Adzuki Bean Dumpling",,,,,,,No,,,
+False,,Striped Jackal,,Cute Sketch,"Blueberry Pancake, Omurice",,,Radio Promo or higher,,,"Big Spender: Every payment, has a 5% chance to give 10 times the amount of Cod",No,,,
+False,,Blueberry Hedgehog,,,Bibimbap,Daisy,,Radio Promo or higher,,,"Rave Reviewer: After eating, has a 10% chance to give 1 stars",No,,,
+False,,Sheep,,Casual Log,Fries,,,,,,,Yes,Order for the Sheep's Daughter,"+60,000 Cod
++35 stars",False
+False,,Cod-stealing Rabbit,,,,,,,,,"Only goes to places with Cod. He sneakily takes the restaurant's Cod. Tap to chase him away! 
+
+Special customers will not stay to eat",No,,,
+False,,Yellow Jackal,,,"Candied Hawthorn, Fries",,,Radio Promo or higher,,,,No,,,
+False,,Swan,,Blinds,"Curry Rice, Porridge & Jam",,,Radio Promo or higher,,"Doll Customer: Kimono Goose, Lady Yellow Rose",Competitive Eater: Will continuously eat 3 dishes. Encouraged by the Competitive Eater the kitchen's cooking speed will increase 40%,Yes,"Swan's Picnic Bento
+
+(Repeatable)","+40,000 Cod
++30 stars",False
+False,,Wolf,,Fine Wooden Table,"Adzuki Bean Bun, Strawberry Pancake",,,Radio Promo or higher,,,"Big Spender: Every payment, has a 7% chance to give 8 times the amount of Cod",No,,,
+False,,Scarred Bear,220.0,,,,,Radio Promo or higher,,,,No,,,
+False,,Granny Wolf,,,"Roast Shrimp, Fried Shrimp Sushi",Sunflower,,TV Promo or higher,,Doll Customer: Formal Granny Wolf,"Rave Reviewer: After eating, has a 15% chance to give 1 stars",No,,,
+False,,Border Collie,,Elegant Cafe,"Scrambled Eggs & Tomatoes, Blueberry Pancake",,,Radio Promo or higher,,,,Yes,"Border Collie's Train Bento
+
+","+80,000 Cod
++25 stars",False
+False,,Skunk,,,,,,,,,"Unleashes a terrible stench that drives customers away. Tap to chase him away!
+
+Special customers will not stay to eat",No,,,
+False,,French Bulldog,,,"Sake, Cappuccino",,,Radio Promo or higher,,,,No,,,
+False,,Bald Sheep,440.0,,,Rose,,Radio Promo or higher,,,"Rave Reviewer: After eating, has a 20% chance to give 1 stars",Yes,Bald Sheep's Pottage,"+120,000 Cod
+'+55 Stars",False
+False,,Lop-Eared Rabbit,,"Stone Path, Rustic Curtains","Beer, Scrambled Eggs & Tomatoes, Fries",,,Radio Promo or higher,,"Doll Customers: Picnic Lop-Eared Rabbit, Strawberry Sweetie Doll","Competitive Eater: Will continuously eat 3 dishes. Encouraged by the Competitive Eater, the kitchens cooking speed will increase 50%",No,,,
+False,,Otter,,"Wooden Path, Pretty Fridge","Croissant, Adzuki Bean Bun, Sake",,,TV Promo or higher,,Letter: Otter's Letter 1,"Big Spender: Every payment, has a 7% chance to give 9 times the amount of Cod",Yes, Beaver Repair Team's Bento,"+55,000 Cod
++20 Stars",False
+False,,One-Eyed Papillon,,,"Kimbap, Curry Rice, Matcha Taiyaki",Bluebell,,TV Promo or higher,,Booth Owner: Tiny Trampoline,"Rave Reviewer: After eating, has a 25% chance to give 1 stars",Yes,"Papillon's Waste Sorting 
+
+(Repeatable)","+45,000 Cod
++35 Stars",False
+False,,Fox,,"Fine Oven, Ornate Oven","Dumplings, Bagel, Candied Hawthorn",,,TV Promo or higher,,Doll Customer: Mister Fox,,No,"
+",,
+False,,Raccoon,,,,,,TV Promo or higher,Begging Raccoon,Doll Customer: Street Artist,,Yes,Begging Raccoon,"+80,000 Cod
++60 Stars",False
+False,,Card-Playing Mouse,,,,,,Radio Promo or higher,,,"Gamble with the mouse for a chance to gain a huge prize!
+
+Special customers will not stay to eat",No,,,
+False,,Praying Samoyed,,,"Fried Shrimp Sushi, Kimbap, Kebabs, Salmon Sushi",Sakura,,TV Promo or higher,,"Doll Customer: Student Samoyed
+
+Booth Owner: Yaya's Succulents",Sakura will only appear from March to May every year,No,,,
+False,,Penniless Toad,,,"Roast Shrimp, Pizza, Porridge & Jam, Scrambled Eggs & Tomatoes",Four Leaf Clover,,TV Promo or higher,,"Doll Customers: Hip-Hop Toad,  Indoor Toad, Frog Prince",Four leaf clovers will only appear from June to August every year,No,,,
+False,,Hamster,,,"Roast Shrimp, Pizza, Porridge & Jam, Scrambled Eggs & Tomatoes",Maple Leaf,,TV Promo or higher,,Booth Owner: Grilled Toast,Maple leaves will only appear from September to November every year,No,,,
+False,,Cher,,,"Roast Shrimp, Pizza, Porridge & Jam, Scrambled Eggs & Tomatoes",Snowflake,,TV Promo or higher,,Booth Owner: Rainbow Snowboards,Snowflakes will only appear from December every year to February of the following year,No,,,
+False,,Terrier,,,"Custard Bun, Ramen, Scrambled Eggs & Tomatoes",,,Cellphone Promo,,Doll Customer: Scietist Terrier,,No,,,
+False,,Field Dog,,Fine Produce,"Fried Shrimp Sushi, Cup Noodles, Roe Sushi",,,TV Promo or higher,,,Big Spender: Every payment has a 7% chance to give 10 times to amount of Cod,No,,,
+False,,Shiba,,,"Salmon Sushi, Tea, Fries",White Rose,,TV Promo or higher,,"Doll Customer: Shiba Groom
+
+Booth Owner: Old Joe
+","Rave Reviewer: After eating, has a 15% chance to give 2 stars",Yes,Shiba's Wedding,"+180,000 Cod
+'+70 Stars",False
+False,,Wandering Singer,,,,,,Radio Promo or higher,,,"Continuously tap the parrot to make him sing and attract more customers
+
+Special customers will not stay to eat",No,,,
+False,,Ostrich,,Celebrity Chef,"Shaved Ice, Fried Shrimp Sushi, Croissant",,,Cellphone Promo,,,"Competitive eater: Will continuously eat 3 dishes. Encouraged by the Competitive Eater, the kitchen's cooking speed will increase 60%",No,,,
+False,,White Shiba,920.0,,,,,Radio Promo or higher,,Doll Customer: White Shiba Bride,,Yes,White Shiba's Assignment,"+100,000 Cod
++60 Stars",False
+False,,Paper Bagged Ostrich,,,,,,Radio Promo or higher,Mysterious Order,,"Competitive eater: Will continuously eat 3 dishes. Encouraged by the Competitive Eater, the kitchen's cooking speed will increase 70%",Yes,Mysterious Order,"+10,000 Cod
++20 Stars",False
+False,,Berry Hedgehog,,Lavish Cakes,"Kebabs, Shaved Ice, Kimbap",,,Cellphone Promo,,,"Big Spender: Every payment, has a 10% chance to give 8 times the amount of Cod",Yes,"Hedgehog's Sense of Security
+
+(Repeatable)","+35,000 Cod
++35 Stars",False
+False,,Chocolate Lab,,,"Hot Pot, Wrap, Cup Noodles","Daisy, Rose",,Cellphone Promo,,"Booth Owners: Picnicking Duck, Shadow Play Theater","Rave Reviewer: After eating, has a 20% chance to give 2 stars",No,,,
+False,,New Year Mouse,,,,,,,,,"Lunar New Year Event
+
+Hands out red envelopes
+
+Special customers will not stay to eat",No,,,
+False,,Rascal,,,,,,,,,"Lunar New Year Event
+
+The mischievous Rascal will sometimes appear to snatch the red packets from you
+
+Special customers will not stay to eat",No,,,
+False,,Rascal's Dad,,,,,,,,,"Lunar New Year Event
+
+Appears when Rascal is bullied
+
+Special customers will not stay to eat",No,,,
+False,,Rascal's Mom,,,,,,,,,"Lunar New Year Event
+
+Appears when Rascal is bullied
+
+Special customers will not stay to eat",No,,,
+False,,Christmas Elf,,,,,,,,,"Christmas Event
+
+Appears when the event starts
+
+Special customers will not stay to eat",No,,,
+False,,New Year Calf,,,,,,,,,"Lunar New Year Event
+
+Hands out red envelopes
+
+Special customers will not stay to eat",No,,,
+False,,Cowherd,,,,,,,,,"Qixi Festival
+(2022 dates: Aug 3rd to 7th)
+ 
+Special customers will not stay to eat",No,,,
+False,,Weaver Girl,,,,,,,,,"Qixi Festival
+(2022 dates: Aug 3rd to 7th)
+ 
+Special customers will not stay to eat",No,,,
+False,,Dani,,,,,,,,,"Bling Box Memento Event
+
+Special customers will not stay to eat",No,,,
+False,,Halloween Ragdoll,,,,,,,,,"Halloween Event
+
+During Event, play hide-and-seek at friends' restaurants for reward
+
+Special customers will not stay to eat",No,,,
+False,,Snowball 2,,,,,,,,,"Christmas Event 2021
+
+Appears when the event starts
+
+Special customers will not stay to eat",No,,,
+False,,Tiger of Blessings,,,,,,,,,"Lunar New Year Event
+
+Hands out red packets
+
+Special customers will not stay to eat",No,,,
+False,,Auspicious Bunny,,,,,,,,,"Lunar New Year Event
+
+Hands out red packets
+
+Special customers will not stay to eat",No,,,
+False,,Sugar Glider Mimi,,,,,,,,,"Warm Bakery Anniversary Event
+
+Special customers will not stay to eat",No,,,
+False,,Blessed Dragon,,,,,,,,,"Lunar New Year Event
+
+Hands out red packets
+
+Special customers will not stay to eat",No,,,
+False,,Halloween Pumpkin,,,,,,,,,"Halloween Event
+
+Freely tosses around candy and ries to share his own happiness
+
+Special customers will not stay to eat",No,,,
+False,,Felicity Nvwa,,,,,,,,,"Lunar New Year Event
+
+Hands out red packets
+
+Special customers will not stay to eat",No,,,
+False,,Chocolate Border Collie,,"Elegant Window, Elegant Cabinets","Roe Sushi, Salmon Sushi, Tea",,,TV Promo or higher,,,,Yes,Hot Porridge for the Sick,"+130,000 Cod
++65 Stars",False
+False,,Fortuneteller,,,,,,TV Promo or higher,,,"Not even the Fortuneteller herself can clearly say what will happen. Everything is planned by fate!
+
+Special customers will not stay to eat",No,,,
+False,,Boar,1165.0,,,,,TV Promo or higher,,,,Yes,Boar's Banquet,"+60,000 Cod
++60 Stars",False
+False,,Black Shiba,,,"Soy Milk & Cruller, Pizza, Fried Shrimp Sushi, Custard Bun",,,TV Promo or higher,,Doll Customer: Black Shiba Pilot,"Competitive eater: Will continuously eat 4 dishes. Encouraged by the Competitive Eater, the kitchen's cooking speed will increase 60%",No,,,
+False,,Black Lab,,"Oval mat, Artsy Table","Spaghetti, Salmon Sushi, Whiskey, Ramen",,,TV Promo or higher,,,"Big Spender: Every payment, has a 10% chance to give 9 times the amount of Cod",No,,,
+False,,Boston Terrier,,,"Tea, Cup Noodles, Dumplings, Blueberry Pancake","White Rose, Sunflower",,TV Promo or higher,,Booth Owner: Convenience Buns,"Rave Reviewer: After eating, has a 25% chance to give 2 stars",No,,,
+False,,Merle Border Collie,,Advanced Counter,"Taco, Wrap, Hot Pot, Roe Sushi",,,Cellphone Promo,,Doll Customer: Student President Merle Border Collie,,No,,,
+False,,Pug,1500.0,,,,,Cellphone Promo,,Booth Owner: Sky-High Kite,,No,,,
+False,,Corgi,,Lux Red Curtain,"Cupcake, Soy Milk & Cruller, Beer, Fried Shrimp Sushi",,,Cellphone Promo,,Doll Customer: Starstruck Corgi,"Competitive eater: Will continuously eat 4 dishes. Encouraged by the Competitive Eater, the kitchen's cooking speed will increase 70%",No,,,
+False,,Speckled Pig,,,,"Bluebell, Sunflower",,Cellphone Promo,Boar's Banquet,Doll Customer: Speckled Pig Caveman,"Rave Reviewer: After eating, has a 30% chance to give 2 stars",No,,,
+False,,Husky,,Lux Shade,"Chocolate Cake, Tea, Hot Pot, Whiskey",,,TV Promo or higher,,Doll Customer: Bully Husky,"Big Spender: Every payment, has a 10% chance to give 10 times the amount of Cod",No,,,
+False,,Mysterious Merchant,,,,,,Cellphone Promo,,,"So long as you have the money, you can buy all kinds of rare items from the Mysterious Merchant!
+
+Special customers will not stay to eat",No,,,
+False,,Tri-Colored Corgi,,,"Martini, Spaghetti, Hot Pot, Dumplings",,,TV Promo or higher,,,,No,,,
+False,,Pig,2000.0,,,"Bluebell, Daisy",,TV Promo or higher,,,"Rave Reviewer: After eating, has a 25% chance to give 3 stars",Yes,"Diet Order
+
+(Repeatable)","+70,000 Cod
+'+18 Stars",False
+False,,Old Collie,,"Yellow Flower Bed, Blue Flower Bed, Cozy Table",,,,Cellphone Promo,,,,No,,,
+False,,Fennec Fox,,Patisserie Counter,"Ramen, Salmon Sushi, Tea, Espresso",,,Cellphone Promo,,Booth Owner: Grilled Tofu,"Big Spender: Eery payment, has a 10% chance to give 11 times the amount of Cod",No,,,
+False,,Tom,,,"Beer, Pizza, Fried Rice, Montblanc",Sakura,,Cellphone Promo,,,Sakura will only appear from March to May every year,No,,,
+False,,Little Turtle,,,"Beer, Pizza, Fried Rice, Montblanc",Four Leaf Clover,,Cellphone Promo,,"Doll Customer: Little Turtle Sailor
+
+Booth Owner: Strange Chocolate Booth",Four leaf clovers will only appear from June to August every year,No,,,
+False,,Devil Squirrel,,,"Beer, Pizza, Fried Rice, Montblanc",Maple Leaf,,Cellphone Promo,,Doll Customer: Prospero,Maple leaves will only appear from September to November every year,No,,,
+False,,Lady Snow Fox,,,"Beer, Pizza, Fried Rice, Montblanc",Snowflake,,Cellphone Promo,,Customer: Mister Tibetan Fox,Snowflakes will only appear from December every year to February of the following year,No,,,
+False,,Penguin,,High-End Fridge,,,,TV Promo or higher,,"Doll Customers: Painter Penguin Doll, Clockwork Penguin
+
+Booth Owners: Honeydew Shaved Ice, Penguin Coffee Cart","Competitive Eater: Will continuously eat 4 dishes. Encouraged by the Competitive Eater, the kitchen's cooking speed will increase 80%",No,,,
+False,,White-Collar Fox,2800.0,Artsy Table,,,,Cellphone Promo,,,,Yes,"1. Fox's Business Meeting
+(Repeatable)
+
+2. White Collar Fox's Feast","
+
+'+66,000 Cod
++36 Stars
+
+'+50,000 Cod
++30 Stars
+
+",False
+False,,Lynx,,,"Hot Pot, Fried Rice, Kimbap, Cup Noodles","Bluebell, Rose",,Cellphone Promo,,"Doll Customer: Volleyball Second Spiker
+
+Booth Owner: Outdoor Livestream","After eating, has a 30% chance to give 3 stars",Yes,"Lynx's Gratitude
+
+","+120,000 Cod 
++50 Stars",False
+False,,Dachshund,,Fine Liquor,"Wrap, Shaved Ice, Roe Sushi, Ramen",,,TV Promo or higher,,"Doll Customers: Tropical Island, Hot Dog Promoter, Exotic Dancer
+
+Booth Owner: Magic Brooms","Competitive Eater: Will continuously eat 4 dishes. Encouraged by the Competitive Eater, the kitchen's cooking speed will increase 90%",No,,,
+False,,Rescue Dog,,"VIP Treatment, Eagle Express",,,Party Puppy's Response,Cellphone Promo,,"Doll Customers: Tropical Island, Hot Dog Promoter, Exotic Dancer
+
+Booth Owner: Magic Brooms","Big Spender: Every payment, has a 10% chance to give 12 times the amount of Cod",No,,,
+False,,Sloth,,,"Soy Milk & Cruller, Fried Tofu, Cola","Daisy, Sunflower",,Cellphone Promo,,Booth Owner: Garden Plot,"Rave Reviewer: After eating, has a 30% chance to give 4 stars",No,,,
+False,,Polar Bear,,,"Whiskey, Sweet Dumplings, Cupcake",,,TV Promo or higher,,Doll Customer: Novice Baker,,Yes,"Polar Bear's Sushi
+
+(Repeatable)","+50,000 Cod
++40 Stars",False
+False,,Mister Roach,,,,,,Cellphone Promo,,,"If he gets too close to customers, they'll get angry and leave. After all, cleanliness is a restaurant's top priority!
+
+Special customers will not stay to eat",No,,,
+False,,Slim White Dog,3400.0,,,Daisy,,Cellphone Promo,,Doll Customer: Sporty Dog,"Competitive Eater: Will continuously eat 5 dishes. Encouraged by the Competitive Eater, the kitchen's cooking speed will increase 80%",No,,,
+False,,Insta-Pup,,"Stump Mailbox, Hummingbird Post, Eagle Express",,"Daisy, Sunflower, Bluebell",,Cellphone Promo,,Letter: Insta-Pup's Letter,"Big Spender: Every payment, has a 20% chance to give 10 times the amount of Cod",No,,,
+False,,Flamingo,,,"Chocolate Cake, Popcorn, Bento",,,Cellphone Promo,,,,No,,,
+False,,Gnome,,,"Fried Rice, Takoyaki, Chocolate Cake",,,Cellphone Promo,,Booth Owner: Fried Quail Eggs,"Competitive Eater: Will continuously eat 5 dishes. Encouraged by the Competitive Eater, the kitchen's cooking speed will increase 90%",No,,,
+False,,Mushroom Sloth,,"Simple Barbeque, Hanging Barbeque","Wrap, Candied Strawberries, Fried Rice",,,Cellphone Promo,,,,No,,,
+False,,Influencer Flamingo,3500.0,,,"Daisy, Rose, Bluebell",,Cellphone Promo,,,"Rave Reviewer: After eating, has a 30% chance to give 5 stars",Yes,An Influencer's Visit,"+180,000 Cod
++58 Stars",False
+False,,Tiger,,,"Fried Tofu, Cookies, Taco",,,Cellphone Promo,,,"Big Spender: Every payment, has a 20% chance to give 11 times the amount of Cod",No,,,
+False,,Little Black Dog,,"Modern Barbeque, Rotating Barbeque",,,,Cellphone Promo,,,"Competitive Eater: Will continuously eat 5 dishes. Encouraged by the Competitive Eater, the kitchen's cooking speed will increase 100%",No,,,
+False,,White Rabbit,,,"Chicken Burger, Montblanc, Cookies",White Rose,,Cellphone Promo,,Booth Owner: Bear's Takoyaki,"Rave Reviewer: After eating, has a 30% chance to give 6 stars",No,,,
+False,,Cheshire Cat,,Fine Liquor,,,,Cellphone Promo,,,,No,,,
+False,,Reporter,5000.0,,,"Daisy, Rose, Sunflower",,Cellphone Promo,,,"Big Spender: Every payment, has a 20% chance to give 12 times the amount of Cod",No,,,
+False,,Glamourous Lady,,,"Fried Tofu, Sweet Dumplings",,Sunset Luxury Tours,Cellphone Promo,,Doll Customer: Unyoung Lady,"Competitive Eater: Will continuously eat 6 dishes. Encouraged by the Competitive Eater, the kitchen's cooking speed will increase 100%",No,,,
+False,,Scotch Collie,,Fine Liquor,"Martini, Takoyaki, Mango Surprise, Orange Juice ",,,Cellphone Promo,,,,No,,,
+False,,Programmer's Dog,7000.0,,,,,Cellphone Promo,,,"Big Spender: Every payment, has a 20% chance to give 13 times the amount of Cod",Yes,"Programmar's Takeout
+
+(Repeatable)","+99,999 Cod
++48 Stars",False
+False,,Dalmatian,,Fairy Bluebells,,"Daisy, Rose, Bluebell",,Cellphone Promo,,"Booth Owner: Scavenging Puppies and Kitties, Professional Welding Machine,  Fragrant Sticky Rice
+
+Doll Customer: Water-loving Dalmatian","Rave Reviewer: After eating, has a 30% chance to give 8 stars",Yes,"Dalmatian's Dessert
+
+
+(Repeatable)","+90,000 Cod
++30 Stars",False
+False,,Party Puppy,,,"Montblanc, Candied Strawberries, Chicken Burger, Fried Tofu",,,Cellphone Promo,,Booth Owner: Skeleton Puppet Show,"Competitive Eater: Will continuously eat 6 dishes. Encouraged by the Competitive Eater, the kitchen's cooking speed will increase 110%",Yes,Party Order,"+250,000 Cod
++68 Stars",False
+False,,Green-Hat Gnome,,"Bird Bath, River God Pond, Bastet Fountain",,,,Cellphone Promo,,,,No,,,
+False,,Cici,,,"Mango Surprise, Coconut Cassia Wine",,"Party Puppy's Response, New Zealand Journal Page 1, New Zealand Journal Page 2",Cellphone Promo,,"Facility: Gluttonous Tube
+
+Doll Customer: Part-timer Cici","Rave Reviewer: After eating, has a 50% chance to give 20 stars",No,,,
+False,,Lucky Pig,,Hummingbird Post,"Eggscellent Bowl, Takoyaki",,,Cellphone Promo,,,"Competitive Eater: Will continuously eat 6 dishes. Encouraged by the Competitive Eater, the kitchen's cooking speed will increase 120%",No,,,
+False,,Shiba Puppy,10000.0,,"Soy Milk & Cruller, Bento, Popcorn, Cookies",,Shiba's Puppy Photo,Cellphone Promo,,Doll Customer: Uniformed Shiba Puppy,Get the Letter after fulfilling Shiba Puppy's Wedding order,Yes,Buiscuits That The Shibas' Puppy Brought For His Mom,"+99,999 Cod 
++99 Stars",False
+False,,Duke Swallow,,,"Coconut Cassia Wine, Cold Watermelon, Spicy Crawdads, Strawberry Shaved Ice, Chilled Edamame",Sakura,,Cellphone Promo,,,Sakura will only appear from March to May every year,No,,,
+False,,Fashionable Zebra,,,"Coconut Cassia Wine, Cold Watermelon, Spicy Crawdads, Strawberry Shaved Ice, Chilled Edamame, Strawberry Pudding",Four Leaf Clover,,Cellphone Promo,,,Four leaf clovers will only appear from June to August every year,No,,,
+False,,Wandering Bard,,,"Coconut Cassia Wine, Cold Watermelon, Spicy Crawdads, Bah Kut Teh, Chilled Edamame",Maple Leaf,,Cellphone Promo,,,Maple leaves will only appear from September to November every year,No,,,
+False,,Mister Tibetan Fox,,,"Coconut Cassia Wine, Cold Watermelon, Spicy Crawdads, Roast Turkey",Snowflake,,Cellphone Promo,,,Snowflakes will only appear from December every year to February of the following year,No,,,
+False,,Alpaca,14000.0,,"Cupcake, Hot Pot, Cola, Spaghetti",,New Zealand Journal Page 1,Cellphone Promo,,"Facilities: Composite Stove, Mutant Stove
+
+Doll Customer: Starlight Researcher",,Yes,Heat-intolerant Alpaca's Order,"+88,888 Cod 
++88 Stars",False
+False,,Little Lion,,"Blue Folding Curtain, Dreams of Tattered Leaves","Coconut Cassia Wine, Cold Watermelon, Spicy Crawdads",,,Cellphone Promo,,"Booth Owner: Inconspicuous Roasted Chestnuts
+
+
+Doll Customer: Lion Farmer","Competitive Eater: Will continuously eat 5 dishes. Encouraged by the Competitive Eater, the kitchen's cooking speed will increase 120%",No,,,
+False,,Abi,,Starry Fantasy,"Coconut Cassia Wine, Cold Watermelon, Spicy Crawdads, Strawberry Shaved Ice, Avocado Sandwich","White Rose, Rose, Bluebell",,Cellphone Promo,,Facility: Classic Round Window,,Yes,Abi's Takeout,"+150,000 Cod
++120 Stars",False
+False,,Little Fox,,,"Buckwheat Noodles, Chilled Edamame","Sunflower, Rose, Bluebell",Little Fox's Letter,Cellphone Promo,,Doll Customer: LIttle Fox in Raincoat,,No,,,
+False,,Squirrel,,"The Days of Old, Mushroom Love",Buckwheat Noodles,,,Cellphone Promo,,Doll Customer: Lucky,,Yes,"Squirrel's Grain Reserves
+
+(Repeatable)","+60,000 Cod
+'+45 Stars",False
+False,,Wild Duck,,Sweet Love,Chilled Edamame,,"Eggy's Diary 2, Old Journal Page 2",Cellphone Promo,,Doll Customer: Wild Duck Navigator,,No,,,
+False,,Wood-chuckin' Beaver,,Mushroom Forest,"Coconut Cassia Wine, Cold Watermelon, Iced Lemon Tea",,Otter's Letter 1,Cellphone Promo,,"Booth Owners: Sweet Ding Ding Candy, Airplane Kiddie Ride",,No,,,
+False,,Brown Horse,,"Sadako's Well, Pumpkin Chest, Tree of Despair, Monster Dessert","Takoyaki, Spicy Crawdads, Chilled Edamame, Snail Noodles",,,Cellphone Promo,,Booth Owner: Mr. Horse's Vegetables,,No,,,
+False,,Clown,,,"Bat Candy, Mummy Gingersnap, Eyeball Candy, Spider Dessert",,,,,,"Special Customer, will only appear during the Halloween Event
+
+Competitive Eater: Will continuously eat 2 dishes. Cooking speed will increase 20%",No,,,
+False,,Vampire,500.0,,"Bat Candy, Mummy Gingersnap, Eyeball Candy, Spider Dessert",,,Radio Promo or higher,,,"Special Customer, will only appear during the Halloween Event
+
+Competitive Eater: Will continuously eat 2 dishes. Cooking speed will increase 50%",No,,,
+False,,Werewolf,1500.0,,"Bat Candy, Mummy Gingersnap, Eyeball Candy, Spider Dessert",,,TV Promo or higher,,,"Special Customer, will only appear during the Halloween Event
+
+Competitive Eater: Will continuously eat 3 dishes. Cooking speed will increase 80%",No,,,
+False,,Ghoul,3000.0,,"Bat Candy, Mummy Gingersnap",,,Cellphone Promo,,,"Special Customer, will only appear during the Halloween Event
+
+Competitive Eater: Will continuously eat 3 dishes. Cooking speed will increase 100%",No,,,
+False,,Mummy,6000.0,,"Eyeball Candy, Spider Dessert",,,Cellphone Promo,,,"Special Customer, will only appear during the Halloween Event
+
+Competitive Eater: Will continuously eat 4 dishes. Cooking speed will increase 100%",No,,,
+False,,Witch,12000.0,,Spider Dessert,,,,,,"Special Customer, will only appear during the Halloween Event
+
+Competitive Eater: Will continuously eat 4 dishes. Cooking speed will increase 100%",No,,,
+False,,Yorkie Mom,,"Reverie Fridge, Fantasy Carrot, Mushroom Forest, Monster Dessert","Takoyaki, Spicy Crawdads, Snail Noodles, Black Sesame Paste",,,Cellphone Promo,,,,Yes,"Yorkie Mom's Surprise 
+
+
+(Repeatable)","+120,000 Cod
+'+60 Stars",False
+False,,Yorkie Dad,45000.0,"Tree of Despair, Bone Shelf, Scrumptious Dinner","Coconut Cassia Wine, Strawberry Shaved Ice, Mapo Tofu, Black Sesame Paste",,,Cellphone Promo,,,,No,,,
+False,,Pink Piggy,48000.0,"Tree of Despair, Bone Shelf, Scrumptious Dinner, Reverie Fridge","Spicy Crawdads, Avocado Sandwich, Mapo Tofu, Black Sesame Paste",,,Cellphone Promo,,"Doll Customer: Ballet Piggy
+
+Doll Customer: Sideline Piggy",,No,,,
+False,,Yorkie Pup,,"Reverie Table, Reverie Coffee Bar, Reverie Fence","Cookies, Spicy Crawdads, Snail Noodles, Black Sesame Paste",,,Cellphone Promo,,Doll Customer: Uniformed Yorkie Pup,,No,,,
+False,,Bean,,"Reverie Table, Reverie Wall Lamp, Mysterious Tree Hole, Heartwarming Dessert","Spicy Crawdads, Snail Noodles, Pearl Milk Tea",,,Cellphone Promo,,,,No,,,
+False,,Dr. Puppy,,"Reverie Table, Mysterious Tree Hole, Heartwarming Dessert","Spicy Crawdads, Black Sesame Paste, Roasted Sweet Potato",,,Cellphone Promo,,,,No,,,
+False,,Moon Rabbit,,"Heartwarming Dessert, Mysterious Tree Hole, Seashell Counter","Eight Treasure Rice Pudding, Black Sesame Paste, Roasted Sweet Potato",,,Cellphone Promo,,,,No,,,
+False,,Capybara,,Cod under the Sun,"Fried Shrimp Sushi, Kimbap, Kebabs, Salmon Sushi",,,TV Promo or higher,,,,No,,,
+False,,Pangolin Baby,,,"Eggscellent Bowl, Mugwort Dumpling, Takoyaki",,,TV Promo or higher,,"Letter: Pangolin Baby's Letter
+
+Doll Customer: Little Racer",,No,,,
+False,,Pangolin Mama,,,"Eight Treasure Rice Pudding, Strawberry Pudding, Mugwort Dumpling",,,TV Promo or higher,,Letter: Pangolin Baby's Letter,,No,,,
+False,,Guru,,,"Sweet Dumplings, Crispy Fried Meat, Snail Noodles, Black Sesame Paste",,,TV Promo or higher,,Doll Customer: Summer Waitress,,Yes,Auntie's Order,"+100,000 Cod
+'+60 Stars",False
+False,,Red Squirrel,,,"Eggscellent Bowl, Mugwort Dumpling, Takoyaki, Parfait",,,TV Promo or higher,,Doll Customer: Hale,,No,,,
+False,,Beaver Engineer,,,"Sweet Dumplings, Crispy Fried Meat, Snail Noodles, Hot Dry Noodles",,,TV Promo or higher,,,,Yes,"Beaver Engineer's Work Meal 
+
+(Repeatable)","+60,000 Cod
++12 Stars",False
+False,,Infernal Emissary,,,"Bat Candy, Mummy Gingersnap, Eyeball Candy, Spider Dessert",,,Cellphone Promo,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Old Captain,1200.0,,"Mummy Gingersnap, Spider Dessert",,,Cellphone Promo,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Hopping Zombie,4500.0,,"Eyeball Candy, Spider Dessert",,,Cellphone Promo,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Little Dino,8000.0,,Bat Candy,,,Cellphone Promo,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Gnome Bean,,,"Bat Candy, Mummy Gingersnap, Eyeball Candy, Spider Dessert",,,,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Alaska,,"The Days of Old, Message Bottle, Kitty Seat","Sweet and Sour Pork, Salmon Sushi, Whiskey",,,TV Promo or higher,,Booth Customer: Crispy Wafer Rolls Booth,,No,,,
+False,,Asian Elephant,,Reverie Takeout Counter,"Colonel Nuggets, Montblanc, Fried Tofu",,,TV Promo or higher,,"Doll Customer: Sleeping Baby Elephant
+
+Booth Owner: Sweet Coconut Water",Competitive Eater: Will continuously eat 3 dishes,No,,,
+False,,Mister Gecko,,,"Pineapple Rice, Cold Watermelon, Strawberry Shaved Ice, Chilled Edamame",Sakura,,Cellphone Promo,,,Sakura will only appear from March to May every year,No,,,
+False,,Tapir,,,"Pineapple Rice, Cold Watermelon, Spicy Crawdads, Chilled Edamame, Strawberry Pudding",Four Leaf Clover,,Cellphone Promo,,,Four leaf clovers will only appear from June to August every year,No,,,
+False,,Prawny,,,"Pineapple Rice, Cold Watermelon, Chilled Edamame, Strawberry Pudding, Pineapple Bun",Maple Leaf,,Cellphone Promo,,Doll Customer: Demure Maiden,Maple leaves will only appear from September to November every year,No,,,
+False,,Seal Pup,,,"Pineapple Rice, Cold Watermelon, Chilled Edamame, Strawberry Pudding, Pineapple Bun",Snowflake,,Cellphone Promo,,Doll Customer: Seal Pup,Snowflakes will only appear from December every year to February of the following year,,,,
+False,,"Hippopotamus
+",,,"Rice Pudding, Snail Noodles, Iced Lemon Tea, Curried Crab",,,Cellphone Promo,,,,No,,,
+False,,Snow Leopard Pup,,,"Rice Pudding, Bah Kut Teh, Spicy Chicken Skewers, Colonel Nuggets",,,Cellphone Promo,,Customer: Snow Leopard,,No,,,
+False,,Snow Leopard,,,"Pineapple Rice, Bah Kut Teh, Spicy Chicken Skewers, Eight Teasure Rice Pudding",,,Cellphone Promo,,,,No,,,
+False,,Adventurer Stoat,,,"Fried Shrimp Sushi, Fried Rice, Kebabs, Salmon Sushi",,,Cellphone Promo,,Booth Owner: Wondrous Christmas Tree,,No,,,
+False,,Beancurd,,,"Beer, Kebabs",,,Cellphone Promo,,Doll Customer: Little Lady,,,,,
+False,,Rice Cake,,,"Martini, Takoyaki, Mango Surprise, Orange Juice",,,Cellphone Promo,,Booth Owner: Cutie Manicure,,,,,
+False,,Moose,,,"Buckwheat Noodles, Chilled Edamame",,,Cellphone Promo,,,,Yes,"Moose's Order
+
+(Repeatable)","+50,000 Cod
++15 Stars",False
+False,,Aries,15000.0,,"Beer, Fried Rice, Eight Treasure Rice Pudding, Orange Juice, Roast Turkey",,,Cellphone Promo,,Doll Customer: Kungfu Kid,,No,,,
+False,,Curly,,,"Bah Kut Teh, Pizza, Mugwort Dumpling, Fish of Abundance, Curried Crab",,,Cellphone Promo,,"Doll Customer: Lucky Curly Sheet
+
+Booth Owner: TBA",Big Spender: Every payment has a 20% chance to give 11 times the amount of Cod,No,,,
+False,,Sheepie,,,"Pineapple Rice, Cold Watermelon, Strawberry Shaved Ice, Chilled Edamame",Sakura,,Cellphone Promo,,Booth Owner: Knitting Lamb,Sakura will only appear from March to May every year,No,,,
+False,,Old Gene,,,"Pineapple Rice, Cold Watermelon, Strawberry Shaved Ice, Chilled Edamame",Four Leaf Clover,,Cellphone Promo,,,Four leaf clovers will only appear from June to August every year,No,,,
+False,,Leopard,,,"Pineapple Rice, Cold Watermelon, Strawberry Shaved Ice, Chilled Edamame, Dongpo Pork",Maple Leaf,,Cellphone Promo,,,Maple leaves will only appear from September to November every year,No,,,
+False,,Upturned-Brows Penguin,,,"Pineapple Rice, Cold Watermelon, Strawberry Shaved Ice, Chilled Edamame, Dongpo Pork",Snowflake,,Cellphone Promo,,,Snowflakes will only appear from December every year to February of the following year,No,,,
+False,,Dorkie,,,"Glutinous Rice Cake, Black Sesame Paste, Steamboat, Mushroom Pasta","Daisy, Rose",,Cellphone Promo,,,,No,,,
+False,,Little Koala,,,"Boston Lobster, Cold Watermelon, Strawberry Shaved Ice, Chilled Edamame",,,Cellphone Promo,,Booth Owner: Handicrafts For Charity,"Rave Reviewer: After eating, has a 30% chance to give 5 stars",No,,,
+False,,Yannis,,,"Roujiamo, Takoyaki, Mango Surprise, Orange Juice",,,Cellphone Promo,,Booth Owner: Handmade Lemon Water,Competitive Eater: Will continuously eat 5 dishes,No,,,
+False,,Hoppy the Pika ,,"Vibe Night Light, Log Aroma",Candied Strawberries,,,Local Promo,,,,No,,,
+False,,Bouncy the Pika,,,"Mango Sticky Rice, Steamboat",,,Local Promo,,,,No,,,
+False,,Dobermann,,"Astronomer, Classical Collection Counter","Matcha Cake Roll, Orange Juice",,,Regional Promo,,,,No,,,
+False,,Sunny,,Springtime Snack Mat,"Matcha Cake Roll, Mango Sticky Rice, Orange Juice, Fried Potato",,,Regional Promo,,,,No,,,
+False,,Mad Hatter,,Melodious Echo,"Match Cake Roll, Mango Sticky Rice, Rice Pudding, Fried Potato",,,National Promo,,Booth Owner: Mad Hatter's Afternoon Tea,,No,,,
+False,,Mooey,,,"Cola Wings, Mango Sticky Rice, Cola, Mapo Tofu",,,Cellphone Promo,,,,No,,,
+False,,Mr. Bharal,,,"Banana Boat, Mango Sticky Rice, Rice Pudding, Sweet Dumplings",,,Cellphone Promo,,,,No,,,
+False,,Chihuahua,30.0,,,,,Radio Promo or higher,,"Doll Customer: Magic Chihuahua
+
+Booth Owner: Artisan Chihuahua",,No,,,
+False,,Brown Chihuahua,150.0,,"Curry Rice, Porridge & Jam",,,Radio Promo or higher,,,,No,,,
+False,,Black & White Chihuahua,1200.0,,,Bluebell,,Radio Promo or higher,,Doll Customer: King Chihuahua,,No,,,
+False,,Lilith,,,"Cola Wings, Mango Sticky Rice, Cola, Mapo Tofu, Coconut Cassia Wine",,,Cellphone Promo,,Letter: Lilith's Ramblings,,No,,,
+False,,Rose,,,,,,Cellphone Promo,,,Competitive Eater: Will continuously eat 2 dishes,No,,,
+False,,Frankenpooch,,,,,,Radio Promo or higher,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Party Skeleton,,,,,,TV Promo or higher,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Invisible Bunny,2000.0,,,,,TV Promo or higher,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Little Red Riding Hood,4500.0,,,,,Cellphone Promo,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Little Yeti,8000.0,,,,,Cellphone Promo,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Ghost Soldier,10000.0,,,,,Cellphone Promo,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Snowy,,,"Roujiamo, Takoyaki, Mango Surprise, Orange Juice, Mulled Wine",,,Cellphone Promo,,Doll Customer: Snow Queen,,No,,,
+False,,Sleepwalking Lion,,,"Roujiamo, Chilled Edamame, Pineapple Rice, Orange Juice",,,Cellphone Promo,,Booth Owner: Strongman Game,,No,,,
+False,,Arctic Hare,,,"Roujiamo, Chilled Edamame, Boston Lobster, Orange Juice, Mulled Wine",,,Cellphone Promo,,,,No,,,
+False,,Mystifying Crane,,,"Roujiamo, Chilled Edamame, Boston Lobster, Orange Juice, Mulled Wine, Chicken Feet in Black Bean Sauce",,,Cellphone Promo,,,,No,,,
+False,,Nozy,,,"Roujiamo, Chilled Edamame, Boston Lobster, Orange Juice, Mulled Wine, Shumai",,,Cellphone Promo,,,,No,,,
+False,,Black Papillon,,,Pumpkin Soup,Daisy,,TV Promo or higher,,,,No,,,
+False,,Eugene the Tree- kangaroo,10000.0,,"Meat, Egg, and Mushroom Beancurd Roll, Shumai",,,Cellphone Promo,,,,No,,,
+False,,Little Beagle,,,"Banana Boat, Dongpo Pork, Mulled Wine, Meat, Egg, and Mushroom Beancurd Roll",Sakura,,Cellphone Promo,,Doll Customer: Bee Puppy,Sakura will only appear from March to May every year,No,,,
+False,,Greedy Hedgehog,,,"Meat, Egg, and Mushroom Beancurd Roll, Bouquet Cake, Boneless Chicken Tenders",Four Leaf Clover,,Cellphone Promo,,,Four leaf clovers will only appear from June to August every year,No,,,
+False,,Binturong,,"Delicious Baskets of Bread, Yellow Silk Curtain",,Maple Leaf,,Cellphone Promo,,Booth Owner: Magic Tiny Train,Maple leaves will only appear from September to November every year,No,,,
+False,,Arctic Wolf,,,"Baked Fish, Roast Turkey, Boneless Chicken Tenders, Crispy Fried Meat",Snowflake,,Cellphone Promo,,,Snowflakes will only appear from December every year to February of the following year,No,,,
+False,,Bernese Mountain Pup,25000.0,,,"White Rose, Bluebell",,Cellphone Promo,,,"Rave Reviewer: After eating, has a 30% chance to give 10 stars",No,,,
+False,,Miss Rhino,,"Starry Fantasy, Scrumptious Dinner",,,,Cellphone Promo,,,Competitive Eater: Will continuously eat 2 dishes,No,,,
+False,,Manager Bear,,,,"Daisy, Rose, Bluebell",,Cellphone Promo,,"Letter: The Misplaced Schedule Sheet
+
+Doll Customer: Little Bunny Bear Sheet
+
+Booth Owner: Cozy Churros",Big Spender: Every payment has a 20% chance to give 8 times the amount of Cod,No,,,
+False,,Golden Retriever,,,,,,Cellphone Promo,,,Competitive Eater: Will continuously eat 3 dishes,No,,,
+False,,Little Colt,,,Bouquet Cake,,,Cellphone Promo,,Doll Customer: Unicorn,"Rave Reviewer: After eating, has a 25% chance to give 5 stars",No,,,
+False,,White Mouse,80.0,,"Buttered Toast, Fries",,,,,,Booth Owner: Mint Chocolate Cones,No,,,
+False,,Fancy Rat,,,,Sunflower,,TV Promo or higher,,"Booth Owner: Crackling Grilled Sausages
+
+Doll Customer: Candy Emissary","Rave Reviewer: After eating, has a 10% chance to give 2 stars",No,,,
+False,,Grandpa Spirit Bear,,,,,,Cellphone Promo,,,"Rave Reviewer: After eating, has a 25% chance to give 5 stars",No,,,
+False,,Amber,20000.0,,"Cream of Mushroom Soup, Escargot",,,Cellphone Promo,,,,No,,,
+False,,Dracula,,,,,,Cellphone Promo,,,"Rave Reviewer: After eating, has a 25% chance to give 5 stars",No,,,
+False,,Chainsaw Puppy,,,,,,,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Nine-tailed Fox,,,,,,,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Old Fan,,,,,,,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Old Xie,,,,,,,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Supernatural Enthusiast,,,,,,,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Exorcism Descendant,,,,,,,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Ahau,,Automated Refills,"Boston Lobster, Beeef Wellington, Escargot",,,Cellphone Promo,,,,No,,,
+False,,Lil' Duckling,,,"Hot Dry Noodles, Snail Noodles, Pearl Milk Tea, Parfait",,,TV Promo or higher,,,,No,,,
+False,,Longevity Fox,,,"Kebabs, Tea, Wrap",,,Radio Promo,,,,No,,,
+False,,Deer of Nine Colors,,,"Longjing Prawns, Hot Dry Noodles, Exquisite Eggnog",Rose,,Cellphone Promo,,,,No,,,
+False,,Dragony,,Banana Peel Capsule Machine,"Chinese Cabbage Broth, Longjing Prawns, Chicken Feet in Black Bean Sauce, Roast Turkey",,,Cellphone Promo,,,Big Spender: Every payment has a 15% chance to give 9 times the amount of Cod,No,,,
+False,,Weeping Croc,28000.0,,"Parfait, Spicy Chicken Skewers, Cola Wings, Chicken Feet in Black Bean Sauce, Springtime Bamboo Stuffed Rice",Daisy,,Cellphone Promo,,Booth Owner: Sixth Bookstore,,No,,,
+False,,Axolotl,28000.0,,"Glutinous Rice Cake, Mango Sticky Rice, Banana Boat, Shumai, Pumpkin Soup",,,Cellphone Promo,,,,No,,,
+False,,Platypus,,,"Matcha Tayaki, Longjing Prawns, Blueberry Pancake, Beef Wellington, Bouquet Cake",Sakura,,Cellphone Promo,,,Sakura will only appear from March to May every year,No,,,
+False,,Goofy,,,"Pineapple Bun, Cola WIngs, Coconut Milk Pudding, Boneless Chicken Tenders, Christmas Pudding",Sunflower,,Cellphone Promo,,,,No,,,
+False,,Honey Badger,,,"Beef Wellington, Cream of Mushroom Soup, Pumpkin Soup, Longjing Prawns, Christmas Pudding",Daisy,,Cellphone Promo,,,,No,,,
+False,,Lil' Giraffe,,,"Mango sticky Rice, Soy Milk & Cruller,Taco, Chinese Cabbage Broth, Wrap",Bluebell,,Cellphone Promo,,,,No,,,
+False,,Goober,,,"Parfait, Bibimbap, Pineapple Bun, Playful Cake, Popcorn",Four Leaf Clover,,Cellphone Promo,,,Four leaf clovers will only appear from June to August every year,No,,,
+False,,Quokka,,,"Eggscellent Bowl, Blueberry Pancake, Pumpkin Soup, Crispy Fried Meat, Strawberry and Cream Toast",Sunflower,,Cellphone Promo,,,,No,,,
+False,,German Shepherd,,,"Longjing Prawns, Spicy Chicken Skewers, Cola Wings, Beef Wellington, Soy Milk & Cruller",Bluebell,,Cellphone Promo,,,,No,,,
+False,,Donkey,,"Moonlight Aria, Rose of Truth","Eggscellent Bowl, Crispy Fried Meat, Coconut Milk Pudding, Pumpkin Soup, Strawberry and Cream Toast",Maple Leaf,,Cellphone Promo,,,Maple leaves will only appear from September to November every year,No,,,
+False,,Annie,,,"Hot Dry Noodles, Soy Mulk & Cruller, Taco, Boneless Chicken Tenders, Exquisite Eggnog",Sunflower,,Cellphone Promo,,,,No,,,
+False,,Harpy Eagle Wizard,,,,,,Cellphone Promo,,,"Rave Reviewer: After eating, has a 25% chance to give 5 stars",No,,,
+False,,God of Wine,,,,,,,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Spartan Warrior,,,,,,,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Trumpeting Angel,,,,,,,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Imp,,,,,,,,,"Special Customer, will only appear during the Halloween Event",No,,,
+False,,Mole,,,"Snail Noodles, Hot Dry Noodles, Soy Milk & Cruller, Roast Turkey",Snowflake,,Cellphone Promo,,,Snowflakes will only appear from December every year to February of the following year,No,,,
+False,,Black Panther,,,"Coconut Milk Pudding, Exquisite Eggnog, Strawberry and Cream Toast, Pumpkin Soup, Omurice",,,Cellphone Promo,,,,No,,,
+False,,Cong Cong ,,,"Fried Shrimp in Red Rice Noodle Rolls, Hot Pot, Popcorn",,,Radio Promo,,,,No,,,
+False,,Er Shu,,,"Hot Dry Noodles, Crab-Stuffed Orange, Steamboat",Rose,,Cellphone Promo,,,,No,,,
+False,,Cyborg Danny,,,"Chinese Cabbage Broth, Spicy Chicken Skewers, Baked Fish, Taco, Playful Cake",Sunflower,,Cellphone Promo,,,,No,,,
+False,,Fuzzy,,,"Longjing Prawns, Crispy Fried Meat, Soy Milk & Cruller, Smoked Ham, Boneless Chicken Tenders",Bluebell,,Cellphone Promo,,,,No,,,

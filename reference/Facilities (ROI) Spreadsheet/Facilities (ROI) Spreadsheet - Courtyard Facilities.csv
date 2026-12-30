@@ -1,0 +1,326 @@
+﻿Unlocked,,0,Yet-to-Unlock,,291,,,,,,,,,,,
+Unlocked,Facility,Facility Picture,Facility Name,Requirements ,Required Star Rating,Price,Increases Rating,Increases Profit,Effect,,ROI Stars (Cod Price/Stars),ROI Stars (Film Price/Stars,ROI Cod (Cod Price/Cod Profit),ROI Film (Cod Price/Film Profit),ROI Cod (Film Price/Cod Profit),ROI Film (Film Price/Film Profit)
+Last Updated: 10/12/2021,,,Latest Version: v9.0.3.g,,,,,,,,,,,,,
+Friends Board,,,,,,,,,,,,,,,,
+False,Friends Board,,Log Friends Board,,,Free,,,+10 Friend Limit,,,,,,,
+False,Friends Board,,Refreshing Friends Board,,,"8,000 Film",,,+10 Friend Limit,,,,,,,
+False,Friends Board,,Old Friends Board,,,"22,400 Film",,,+10 Friend Limit,,,,,,,
+False,Friends Board,,BFF Board,,,"48,000 Film",,,+10 Friend Limit,,,,,,,
+False,Friends Board,,Pineapple Waves,,,"80,000 Film",,,+10 Friend Limit,,,,,,,
+False,Friends Board,,Steam-powered FM Radio,,,"16,000 Film",,,+5 Friend Limit,,,,,,,
+False,Friends Board,,Christmas Greetings,,,"18,000 Film",,,+5 Friend Limit,,,,,,,
+Speaker,,,,,,,,,,,,,,,,
+False,Speaker,,Simple Speaker,,,Free,+5 Stars,+1~19 Film,,,0.0,,,0.0,,
+False,Speaker,,Flower Speaker,Radio Promo or higher,,"500,000 Cod",+10 Stars,+3~58 Film,,,50000,,,16393.44262,,
+False,Speaker,,Memories Record Player,TV Promo or higher,,"2,000,000 Cod",+15 Stars,+6~115 Film,,,133333.3333,,,33057.85124,,
+False,Speaker,,Delicious Hard Candy,Cellphone Promo,,"9,600,000 Cod",+20 Stars,+10~192 Film,,,480000,,,95049.50495,,
+False,Speaker,,Banana Speakers,Cellphone Promo,,"16,000,000 Cod",+25 Stars,+13~269 Film,,,640000,,,113475.1773,,
+False,Speaker,,Universe Loundspeaker,Cellphone Promo,,"1,000,000 Cod",+12 Stars,+4~77 Film,,,83333.33333,,,24691.35802,,
+Game Machine,,,,,,,,,,,,,,,,
+False,Game Machine,,Vintage Game Machine,,,200 Film,,,,,,,,,,
+False,Game Machine,,Lucky Game Machine,,,"8,000 Film",,,+10% Chance of getting a free revive,,,,,,,
+False,Game Machine,,Blue Dance,,,"19,200 Film",,,+15% Chance of getting a free revive,,,,,,,
+False,Game Machine,,Reverie Rainbow,,,"50,000 Film",,,+20% Chance of getting a free revive,,,,,,,
+False,Game Machine,,Energetic Orange Juicer,,,"96,000 Film",,,+25% Chance of getting a freee revive,,,,,,,
+False,Game Machine,,Christmas Lucky Star,Obtain from 19 Dec - 19 Jan,,"80,000 Film",,,+10% Chance of getting a daily extra game chance,,,,,,,
+False,Game Machine,,Auspicious Game Machine,Obtain from 8 Feb - 24 Mar,,"18,000 Film",,,+5% Chance of getting a daily extra game chance,,,,,,,
+False,Game Machine,,Wind-up Game Machine,,,"20,000 Film",,,+5% Chance of getting a daily extra game chance,,,,,,,
+House Type,,,,,,,,,,,,,,,,
+False,House Type,,Tree House,,,Free,+2 Stars,"+595~4,800 Cod",,,,0.0,,,0.0,
+False,House Type,,Burrow,,,"7,200 Film",+6 Stars,"+143~7,200 Cod",,,,1200,,,1.961051341,
+False,House Type,,Windmill House,,,"32,000 Film",+20 Stars,"+190~9,600 Cod",,,,1600,,,6.537282942,
+False,House Type,,Candy House,,,"70,000 Film",+40 Stars,"+285~14,400 Cod",,,,1750,,,9.533537623,
+False,House Type,,Strawberry House,,,"128,000 Film",+80 Stars,"+380~19,200 Cod",,,,1600,,,13.07456588,
+False,House Type,,Castle of Screams,,,"16,000 Film",+10 Stars,"+181~9,120 Cod",,,,1600,,,3.44049027,
+False,House Type,,Lucky Mansion,Obtain from 8 Feb - 24 Mar,,"36,000 Film",+24 Stars,"+209~10,560 Cod",,,,1500,,,6.685857554,
+False,House Type,,Teapot House,,,"186,000 Film",+100 Stars,"+475~24,000 Cod",,,,1860,,,15.19918284,
+False,House Type,,Mobile House,,,"18,000 Film",+10 Stars,"+171~8,640 Cod",,,,1800,,,4.085801839,
+False,House Type,,Christmas House,,,"26,000 Film",+16 Stars,"+181~9,120 Cod",,,,,,,,
+Light 1,,,,,,,,,,,,,,,,
+False,Light 1,,Old Lightbulb,,1000.0,Free,+1 Star,,"Unlocks Performer
++1 Free daily invite",,,0.0,,,,
+False,Light 1,,Old Fashioned Stage Lights,Facility: Old Lightbulb 1,1000.0,"6,000 Film",+12 Stars,,+4% Chance of inviting a Performer,,,500,,,,
+False,Light 1,,Windmill Stage Lights,Facility: Old Lightbulb 1,1000.0,"30,000 Film",+60 Stars,,+6% Chance of inviting a Performer,,,500,,,,
+False,Light 1,,Big Candy Light,Facility: Old Lightbulb 1,20000.0,"80,000 Film",+140 Stars,,+1 Free daily invite,,,571.4285714,,,,
+False,Light 1,,Fairy Tale Hat Light,Facility: Old Lightbulb 1,40000.0,"200,000 Film",+300 Stars,,+1 Free daily invite,,,666.6666667,,,,
+False,Light 1,,Full Energy,Facility: Old Lightbulb 1,,"20,000 Film",+30 Stars,,+4% Chance of inviting a Performer ,,,666.6666667,,,,
+False,Light 1,,Skeleton Lamp,Facility: Old Lightbulb 1,100.0,"40,000 Film",+35 Stars,,+4% Chance of inviting a Performer,,,1142.857143,,,,
+False,Light 1,,Winter's Symphonic Movement,,,"20,000 Film",+20 Stars,,+1 Free Daily Invite,,,1000,,,,
+Light 2,,,,,,,,,,,,,,,,
+False,Light 2,,Old Lightbulb,,1000.0,"1,500 Film",+1 Star,,"Unlocks Performer
++1 Free daily invite",,,1500,,,,
+False,Light 2,,Old Fashioned Stage Lights,Facility: Old Lightbulb 2,,"9,000 Film",+12 Stars,,+4% Chance of inviting a Performer,,,750,,,,
+False,Light 2,,Windmill Stage Lights,Facility: Old Lightbulb 2,,"40,000 Film",+60 Stars,,+6% Chance of inviting a Performer,,,666.6666667,,,,
+False,Light 2,,Big Candy Light,Facility: Old Lightbulb 2,20000.0,"100,000 Film",+140 Stars,,+1 Free daily invite,,,714.2857143,,,,
+False,Light 2,,Fairy Tale Hat Light,Facility: Old Lightbulb 2,40000.0,"220,000 Film",+300 Stars,,+1 Free Daily Invite,,,733.3333333,,,,
+False,Light 2,,Full Energy,Facility: Old Lightbulb 2,,"25,000 Film",+30 Stars,,+4% Chance of inviting a Performer,,,833.3333333,,,,
+False,Light 2,,Skeleton Lamp,Facility: Old Lightbulb 2,100.0,"40,000 Film",+35 Stars,,+4% Chance of inviting a Performer,,,1142.857143,,,,
+False,Light 2,,Winter's Symphonic Movement,,,"24,000 Film",+20 Stars,,+1 Free Daily Invite,,,1200,,,,
+Light 3,,,,,,,,,,,,,,,,
+False,Light 3,,Old Lightbulb,,,"3,000 Film",+1 Star,,"Unlocks Performer
++1 Free daily invite",,,3000,,,,
+False,Light 3,,Old Fashioned Stage Lights,Facility: Old Lightbulb 3,,"12,000 Film",+12 Stars,,+4% Chance of inviting a Performer,,,1000,,,,
+False,Light 3,,Windmill Stage Lights,Facility: Old Lightbulb 3,,"50,000 Film",+60 Stars,,+6% Chance of inviting a Performer,,,833.3333333,,,,
+False,Light 3,,Big Candy Light,Facility: Old Lightbulb 3,20000.0,"120,000 Film",+140 Stars,,+1 Free daily invite,,,857.1428571,,,,
+False,Light 3,,Fairy Tale Hat Light,Facility: Old Lightbulb 3,40000.0,"260,000 Film",+300 Stars,,+1 Free daily invite,,,866.6666667,,,,
+False,Light 3,,Full Energy,Facility: Old Lightbulb 3,,"30,000 Film",+30 Stars,,+4 Chance of inviting a performer,,,1000,,,,
+False,Light 3,,Skeleton Lamp,Facility: Old Lightbulb 3,,"40,000 Film",+35 Stars,,+4% Chance of inviting a Performer,,,1142.857143,,,,
+False,Light 1,,Winter's Symphonic Movement,,,"28,000 Film",+20 Stars,,+1 Free Daily Invite,,,1400,,,,
+Light 4,,,,,,,,,,,,,,,,
+False,Light 4,,Old Lightbulb,,,"4,500 Film",+1 Star,,"Unlocks Performer
++1 Free daily invite",,,4500,,,,
+False,Light 4,,Old Fashioned Stage Lights,Facility: Old Lightbulb 4,,"15,000 Film",+12 Stars,,+4% Chance of inviting a Performer,,,1250,,,,
+False,Light 4,,Windmill Stage Lights,Facility: Old Lightbulb 4,,"60,000 Film",+60 Stars,,+6% Chance of inviting a Performer,,,1000,,,,
+False,Light 4,,Big Candy Light,Facility: Old Lightbulb 4,20000.0,"140,000 Film",+140 Stars,,+1 Free daily invite,,,1000,,,,
+False,Light 4,,Fairy Tale Hat Light,Facility: Old Lightbulb 4,40000.0,"300,000 Film",+300 Stars,,+1 Free daily invite,,,1000,,,,
+False,Light 4,,Full Energy,Facility: Old Lightbulb 4,,"35,000 Film",+30 Stars,,+4% Chance of inviting a performer,,,1166.666667,,,,
+False,Light 4,,Skeleton Lamp,Facility: Old Lightbulb 4,,"40,000 Film",+35 Stars,,+4% Chance of inviting a Performer,,,1142.857143,,,,
+False,Light 4,,Winter's Symphonic Movement,,,"32,000 Film",+20 Stars,,+1 Free Daily Invite,,,1600,,,,
+Playbill Board,,,,,,,,,,,,,,,,
+False,Playbill Board,,Log Plank,,1000.0,Free,+18 Stars,,,,,0.0,,,,
+False,Playbill Board,,Secret of the Vines,,1000.0,"20,000 Film",+60 Stars,,,,,333.3333333,,,,
+False,Playbill Board,,Windmill Memories,,1000.0,"80,000 Film",+220 Stars,,,,,363.6363636,,,,
+False,Playbill Board,,Sweet Impression,,1000.0,"180,000 Film",+460 Stars,,,,,391.3043478,,,,
+False,Playbill Board,,Wonderful Dream,,1000.0,"380,000 Film",+800 Stars,,,,,475,,,,
+False,Playbill Board,,Galactic News,,1000.0,"60,000 Film",+100 Stars,,,,,600,,,,
+False,Playbill Board,,Moment Of Silence,,1000.0,"80,000 Film",+110 Stars,,,,,727.2727273,,,,
+False,Playbill Board,,Cozy Christmas Night,,1000.0,"45,000 Film",+140 Stars,,,,,321.4285714,,,,
+Ticket Booth,,,,,,,,,,,,,,,,
+False,Ticket Booth,,Simple Ticket Booth,,1000.0,Free,,,+10 Number of fan tips,,,,,,,
+False,Ticket Booth,,Pine Ticket Booth ,,1000.0,"30,000 Film",,,+5 Number of fan tips,,,,,,,
+False,Ticket Booth,,Classy Ticket Booth,,1000.0,"100,000 Film",,,+5 Number of fan tips,,,,,,,
+False,Ticket Booth,,Cute Ticket Booth ,,1000.0,"220,000 Film",,,+10 Number of fan tips,,,,,,,
+False,Ticket Booth,,Mystery Ticket Booth,,1000.0,"460,000 Film",,,+15 Number of fan tips ,,,,,,,
+False,Ticket Booth,,Manual Ticket Booth,,,"80,000 Film",,,+8 Number of fan tips,,,,,,,
+False,Ticket Booth,,Guarded Ticket Booth,,1000.0,"120,000 Film",,,+10 Number of fan tips,,,,,,,
+False,Ticket Booth,,Snowball Ticket Booth,,1000.0,"60,000 Film",,,+5 Number of fan tips,,,,,,,
+Door,,,,,,,,,,,,,,,,
+False,Door,,Log Door,,,Free,+1 Star,"+95~4,800 Cod",,,0.0,,0.0,,,
+False,Door,,Green Round Door,,,"200,000 Cod",+2 Stars,"+143~7,200 Cod",,,100000,,54.47364837,,,
+False,Door,,Tropical Island,,,"1,200,000 Cod",+12 Stars,"+190~9,600 Cod",,,100000,,245.1481103,,,
+False,Door,,Sweet Arch,,,"3,200,000 Cod",+24 Stars,"+285~14,400 Cod",,,133333.3333,,435.8188628,,,
+False,Door,,Cool Black Door,,,"5,600,000 Cod",+48 Stars,"+380~19,200 Cod",,,116666.6667,,572.0122574,,,
+False,Door,,Strange Stone Door,,,"800,000 Cod",+6 Stars,"+162~8,160 Cod",,,133333.3333,,192.2614756,,,
+False,Door,,New Year's Round Door,Obtain from 8 Feb - 24 Mar,,"1,600,000 Cod",+16 Stars,"+171~8,640 Cod",,,100000,,363.1823857,,,
+False,Door,,Fantasy Exploration,,,"8,200,000 Cod",+54 Stars,"+475~24,000 Cod",,,151851.8519,,670.0715015,,,
+False,Door,,Brass Heart Locked Door,,,"800,000 Cod",+6 Stars,"+171~8,640 Cod",,,133333.3333,,181.5911928,,,
+Window,,,,,,,,,,,,,,,,
+False,Window,,Simple Window,,,"30,000 Cod",+1 Star,"+114~5,760 Cod",,,30000,,10.2145046,,,
+False,Window,,Green Flutter,,,"250,000 Cod",+2 Stars,"+171~8,640 Cod",,,125000,,56.74724776,,,
+False,Window,,Blue Fragrance,,,"1,250,000 Cod",+12 Stars,"+238~12,000 Cod",,,104166.6667,,204.2817454,,,
+False,Window,,Sweet Biscuits,,,"3,600,000 Cod",+24 Stars,"+333~16,800 Cod",,,150000,,420.2416389,,,
+False,Window,,Polka Dot Window,,,"7,000,000 Cod",,"+428~21,600 Cod",,,,,635.5547485,,,
+False,Window,,Ruined Window,,,"700,000 Cod",+4 Stars,"+190~9,600 Cod",,,175000,,143.0030644,,,
+False,Window,,Long Reunion Window,Obtain from 8 Feb - 24 Mar,,"800,000 Cod",+6 Stars,"+200~10,080 Cod",,,133333.3333,,145.4545455,,,
+False,Window,,Hiding Bunny,,,"9,400,000 Cod",+54 Stars,"+523~26,400 Cod",,,174074.0741,,698.2877094,,,
+False,Window,,Afternoon Waiting,,,"900,000 Cod",+6 Stars,"+190~9,600 Cod",,,150000,,183.8610827,,,
+Table 1,,,,,,,,,,,,,,,,
+False,Table 1,,Log Table,,,"70,000 Cod",+2 Stars,+1~19 Film,,,35000,,,7000,,
+False,Table 1,,Picnic Cloth,,,"300,000 Cod",+4 Stars,+4~77 Film,,,75000,,,7407.407407,,
+False,Table 1,,Wooden Low Table,,,"1,300,000 Cod",+18 Stars,+7~134 Film,,,72222.22222,,,11555.55556,,
+False,Table 1,,Sea Breeze and Afternoon Tea,,,"3,600,000 Cod",+30 Stars,+10~192 Film,,,120000,,,35643.56436,,
+False,Table 1,,Chubby Biscuits,,,"8,400,000 Cod",+60 Stars,+67~318 Film,,,140000,,,69709.54357,,
+False,Table 1,,Orange Low Table,,,"14,000,000 Cod",+90 Stars,+14~288 Film,,,155555.5556,,,92715.23179,,
+False,Table 1,,Strawberry Printed Table,,,"19,600,000 Cod",+120 Stars,+17~346 Film,,,163333.3333,,,107988.9807,,
+False,Table 1,,Count's Coffee Table,,,"950,000 Cod",+6 Stars,+5~96 Film,,,158333.3333,,,18811.88119,,
+False,Table 1,,Gift Box,Obtain from 19 Dec - 19 Jan,,"6,000,000 Cod",+38 Stars,+8~154 Film,,,157894.7368,,,74074.07407,,
+False,Table 1,,Bamboo Table,Obtain from 8 Feb - 24 Mar,,"3,200,000 Cod",+28 Stars,+6~115 Film,,,114285.7143,,,52892.56198,,
+False,Table 1,,Checkered Long Table,,,"25,200,000Cod",+140 Stars,+20~403 Film,,,180000,,,119148.9362,,
+False,Table 1,,Thick Wooden Long Table,,,"800,000 Cod",+6 Stars,+4~77 Film,,,133333.3333,,,19753.08642,,
+Table 2,,,,,,,,,,,,,,,,
+False,Table 2,,Log Table,,,"1,200 Film",+2 Stars,+2~38 Film,,,,600,,,,60
+False,Table 2,,Picnic Cloth,,,"3,600 Film",+4 Stars,+6~115 Film,,,,900,,,,59.50413223
+False,Table 2,,Wooden Low Table,,,"9,600 Film",+18 Stars,+10~192 Film,,,,533.3333333,,,,95.04950495
+False,Table 2,,Sea Breeze and Afternoon Tea,,,"28,000 Film",+30 Stars,+14~288 Film,,,,933.3333333,,,,185.4304636
+False,Table 2,,Chubby Biscuits,,,"64,000 Film",+60 Stars,+16~326 Film,,,,1066.666667,,,,374.2690058
+False,Table 2,,Orange Low Table,,,"108,000 Film",+90 Stars,+19~384 Film,,,,1200,,,,535.9801489
+False,Table 2,,Strawberry Printed Table,,,"148,000 Film",+120 Stars,+22~442 Film,,,,1233.333333,,,,637.9310345
+False,Table 2,,Count's Coffee Table,,,"10,000 Film",+6 Stars,+8~154 Film,,,,1666.666667,,,,123.4567901
+False,Table 2,,Gift Box,Obtain from 19 Dec - 19 Jan,,"48,000 Film",+38 Stars,+10~192 Film,,,,400,,,,475.2475248
+False,Table 2,,Bamboo Table,Obtain from 8 Feb - 24 Mar,,"26,000 Film",+28 Stars,+6~115 Film,,,,928.5714286,,,,429.7520661
+False,Table 2,,Checkered Long Table,,,"188,000 Film",+140 Stars,+25~499 Film,,,,1342.857143,,,,717.5572519
+False,Table 2,,Thick Wooden Long Table,,,"6,000 Film",+6 Star,+5~96 Film,,,,1000,,,,118.8118812
+Table 3,,,,,,,,,,,,,,,,
+False,Table 3,,Log Table,,,"90,000 Cod",+2 Stars,+1~19 Film,,,45000,,,9000,,
+False,Table 3,,Picnic Cloth,,,"400,000 Cod",+4 Stars,+4~77 Film,,,100000,,,9876.54321,,
+False,Table 3,,Wooden Low Table,,,"1,500,000 Cod",+18 Stars,+7~134 Film,,,83333.33333,,,21276.59574,,
+False,Table 3,,Sea Breeze and Afternoon Tea,,,"3,800,000 Cod",+30 Stars,+10~192 Film,,,126666.6667,,,37623.76238,,
+False,Table 3,,Chubby Biscuits,,,"8,800,000 Cod",+60 Stars,+11~230 Film,,,146666.6667,,,73029.04564,,
+False,Table 3,,Orange Low Table,,,"14,500,000 Cod",+90 Stars,+14~288 Film,,,161111.1111,,,96026.49007,,
+False,Table 3,,Strawberry Printed Table,,,"19,600,000 Cod",+120 Stars,+17~346 Film,,,163333.3333,,,107988.9807,,
+False,Table 3,,Count's Coffee Table,,,"1,000,000 Cod",+6 Stars,+5~96 Film,,,166666.6667,,,19801.9802,,
+False,Table 3,,Gift Box,Obtain from 19 Dec - 19 Jan,,"6,500,000 Cod",+38 Stars,+10~192 Film,,,171052.6316,,,64356.43564,,
+False,Table 3,,Bamboo Table,Obtain from 8 Feb - 24 Mar,,"3,600,000 Cod",+28 Stars,+6~115 Film,,,128571.4286,,,59504.13223,,
+False,Table 3,,Checkered Long Table,,,"25,200,000 Cod",+140 Stars,+25~499 Film,,,180000,,,96183.20611,,
+False,Table 3,,Thick Wooden Long Table,,,"1,000,000 Cod",+6 Stars,+4~77 Film,,,166666.6667,,,24691.35802,,
+Stool 1,,,,,,,,,,,,,,,,
+False,Stool 1,,Wooden Stool,,,"80,000 Cod",+1 Star,"+48~2,400 Cod",,,80000,,65.35947712,,,
+False,Stool 1,,Mushroom Stool,,,"550,000 Cod",+2 Stars,"+95~4,800 Cod",,,275000,,224.7191011,,,
+False,Stool 1,,Forest Stool,,,"1,650,000 Cod",+12 Stars,"+143~7,200 Cod",,,137500,,449.4075991,,,
+False,Stool 1,,Elegant Lounge Chair,,,"3,000,000 Cod",+24 Stars,"+190~9,600 Cod",,,125000,,612.8702758,,,
+False,Stool 1,,Paw Print Stool,,,"5,000,000 Cod",+40 Stars,"+238~12,000 Cod",,,125000,,695.4102921,,,
+False,Stool 1,,Circle Mat,,,"7,500,000 Cod",+60 Stars,"+285~14,400 Cod",,,125000,,1021.45046,,,
+False,Stool 1,,Macaron Stool,,,"10,000,000 Cod",+80 Stars,"+333~16,800 Cod",,,125000,,1167.337886,,,
+False,Stool 1,,Watermelon Stool,,,"12,500,000 Cod",+100 Stars,"+380~19,200 Cod",,,125000,,1276.813075,,,
+False,Stool 1,,Orange Stool,,,"15,000,000 Cod",+120 Stars,"+428~21,600 Cod",,,125000,,1361.903033,,,
+False,Stool 1,,Simple Stool,,,"17,500,000 Cod",+140 Stars,"+475~24,000 Cod",,,125000,,1430.030644,,,
+False,Stool 1,,Hopping Stool,,,"800,000 Cod",+4 Stars,"+171~8,640 Cod",,,200000,,181.5911928,,,
+False,Stool 1,,Christmas Lounge Chair,Obtain from 19 Dec - 19 Jan,,"4,200,000 Cod",+28 Stars,"+304~15,360 Cod",,,150000,,536.2614913,,,
+False,Stool 1,,Futon,Obtain from 8 Feb - 24 Mar,,"2,600,000 Cod",+18 Stars,"+266~13,440 Cod",,,144444.4444,,379.395885,,,
+False,Stool 1,,Dropped Hat,,,"20,000,000 Cod",+150 Stars,"+523~26,400 Cod",,,133333.3333,,1485.718531,,,
+False,Stool 1,,Screw Stool,,,"600,000 Cod",+4 Stars,"+105~5,280 Cod",,,150000,,222.8412256,,,
+Stool 2,,,,,,,,,,,,,,,,
+False,Stool 2,,Wooden Stool,,,"90,000 Cod",+1 Star,"+48~2,400 Cod",,,90000,,73.52941176,,,
+False,Stool 2,,Mushroom Stool,,,"600,000 Cod",+2 Stars,"+95~4,800 Cod",,,300000,,245.1481103,,,
+False,Stool 2,,Forest Stool,,,"1,700,000 Cod",+12 Stars,"+143~7,200 Cod",,,141666.6667,,463.0260112,,,
+False,Stool 2,,Elegant Lounge Chair,,,"3,400,000 Cod",+24 Stars,"+190~9,600 Cod",,,141666.6667,,694.5863126,,,
+False,Stool 2,,Paw Print Stool,,,"5,800,000 Cod",+40 Stars,"+238~12,000 Cod",,,145000,,8066.759388,,,
+False,Stool 2,,Circle Mat,,,"8,000,000 Cod",+60 Stars,"+285~14,400 Cod",,,133333.3333,,1089.547157,,,
+False,Stool 2,,Macaron Stool,,,"11,000,000 Cod",+80 Stars,"+333~16,800 Cod",,,137500,,1284.071675,,,
+False,Stool 2,,Watermelon Stool,,,"13,500,000 Cod",+100 Stars,"+380~19,200 Cod",,,135000,,1378.958121,,,
+False,Stool 2,,Orange Stool,,,"16,000,000 Cod",+120 Stars,"+428~21,600 Cod",,,133333.3333,,1452.696568,,,
+False,Stool 2,,Simple Stool,,,"18,000,000 Cod",+140 Stars,"+475~24,000 Cod",,,128571.4286,,1470.888662,,,
+False,Stool 2,,Mummy Stool,,,"850,000 Cod",+4 Stars,"+171~8,640 Cod",,,212500,,192.9406424,,,
+False,Stool 2,,Christmas Lounge Chair,Obtain from 19 Dec - 19 Jan,,"4,400,000 Cod",+28 Stars,"+304~15,360 Cod",,,157142.8571,,561.7977528,,,
+False,Stool 2,,Small Drum Stool,Obtain from 8 Feb - 24 Mar,,"2,800,000 Cod",+18 Stars,"+266~13,440 Cod",,,155555.5556,,408.5801839,,,
+False,Stool 2,,Dropped Hat,,,"21,000,000 Cod",+150 Stars,"+523~26,400 Cod",,,140000,,1560.004457,,,
+False,Stool 2,,Screw Stool,,,"700,000 Cod",+4 Stars,"+105~5,280 Cod",,,175000,,259.9814299,,,
+Stool 3,,,,,,,,,,,,,,,,
+False,Stool 3,,Wooden Stool,,,800 Film,+1 Star,"+48~2,400 Cod",,,,800,,,0.6535947712,
+False,Stool 3,,Mushroom Stool,,,"1,600 Film",+2 Stars,"+95~4,800 Cod",,,,800,,,0.6537282942,
+False,Stool 3,,Forest Stool,,,"5,000 Film",+12 Stars,"+143~7,200 Cod",,,,416.6666667,,,1.361841209,
+False,Stool 3,,Elegant Lounge Chair,,,"14,000 Film",+24 Stars,"+190~9,600 Cod",,,,583.3333333,,,2.860061287,
+False,Stool 3,,Paw Print Stool,,,"24,000 Film",+40 Stars,"+238~12,000 Cod",,,,600,,,33.37969402,
+False,Stool 3,,Circle Mat,,,"34,000 Film",+60 Stars,"+285~14,400 Cod",,,,566.6666667,,,4.630575417,
+False,Stool 3,,Macaron Stool,,,"44,000 Film",+80 Stars,"+333~16,800 Cod",,,,550,,,5.136286698,
+False,Stool 3,,Watermelon Stool,,,"54,000 Film",+100 Stars,"+380~19,200 Cod",,,,540,,,5.515832482,
+False,Stool 3,,Orange Stool,,,"64,000 Film",+120 Stars,"+428~21,600 Cod",,,,533.3333333,,,5.810786272,
+False,Stool 3,,Simple Stool,,,"74,000 Film",+140 Stars,"+475~24,000 Cod",,,,528.5714286,,,6.046986721,
+False,Stool 3,,Hopping Stool,,,"8,000 Film",+4 Stars,"+171~8,640 Cod",,,,2000,,,1.815911928,
+False,Stool 3,,Christmas Lounge Chair,Obtain from 19 Dec - 19 Jan,,"38,000 Film",+28 Stars,"+304~15,360 Cod",,,,1357.142857,,,4.851889683,
+False,Stool 3,,Futon,Obtain from 8 Feb - 24 Mar,,"16,000 Film",+18 Stars,"+266~13,440 Cod",,,,888.8888889,,,2.334743908,
+False,Stool 3,,Dropped Hat,,,"84,000 Film",+150 Stars,"+523~26,400 Cod",,,,560,,,6.240017829,
+False,Stool 3,,Screw Stool,,,"3,500 Film",+4 Stars,"+114~5,760 Cod",,,,875,,,1.191692203,
+Stool 4,,,,,,,,,,,,,,,,
+False,Stool 4,,Wooden Stool,,,"1,000 Film",+1 Star,"+48~2,400 Cod",,,,1000,,,0.8169934641,
+False,Stool 4,,Mushroom Stool,,,"2,000 Film",+2 Stars,"+95~4,800 Cod",,,,1000,,,0.8171603677,
+False,Stool 4,,Forest Stool,,,"6,000 Film",+12 Stars,"+143~7,200 Cod",,,,500,,,1.634209451,
+False,Stool 4,,Elegant Lounge Chair,,,"15,000 Film",+24 Stars,"+190~9,600 Cod",,,,625,,,3.064351379,
+False,Stool 4,,Paw Print Stool,,,"25,000 Film",+40 Stars,"+238~12,000 Cod",,,,625,,,34.7705146,
+False,Stool 4,,Circle Mat,,,"35,000 Film",+60 Stars,"+285~14,400 Cod",,,,583.3333333,,,4.766768812,
+False,Stool 4,,Macaron Stool,,,"45,000 Film",+80 Stars,"+333~16,800 Cod",,,,562.5,,,5.253020487,
+False,Stool 4,,Watermelon Stool,,,"55,000 Film",+100 Stars,"+380~19,200 Cod",,,,550,,,5.617977528,
+False,Stool 4,,Orange Stool,,,"65,000 Film",+120 Stars,"+428~21,600 Cod",,,,541.6666667,,,5.901579808,
+False,Stool 4,,Simple Stool,,,"75,000 Film",+140 Stars,"+475~24,000 Cod",,,,535.7142857,,,6.128702758,
+False,Stool 4,,Mummy Stool,,,"9,000 Film",+4 Stars,"+171~8,640 Cod",,,,2250,,,2.042900919,
+False,Stool 4,,Christmas Lounge Chair,Obtain from 19 Dec - 19 Jan,,"39,000 Film",+28 Stars,"+304~15,360 Cod",,,,1392.857143,,,4.979570991,
+False,Stool 4,,Small Drum Stool,Obtain from 8 Feb - 24 Mar,,"18,000 Film",+18 Stars,"+266~13,440 Cod",,,,1000,,,2.626586896,
+False,Stool 4,,Dropped Hat,,,"85,000 Film",+150 Stars,"+523~26,400 Cod",,,,566.6666667,,,6.314303755,
+False,Stool 4,,Screw Stool,,,"4,500 Film",+4 Film,"+114~5,760 Cod",,,,1125,,,1.532175689,
+Stool 5,,,,,,,,,,,,,,,,
+False,Stool 5,,Wooden Stool,,,"1,200 Film",+1 Star,"+48~2,400 Cod",,,,1200,,,0.9803921569,
+False,Stool 5,,Mushroom Stool,,,"2,400 Film",+2 Stars,"+95~4,800 Cod",,,,1200,,,0.9805924413,
+False,Stool 5,,Forest Stool,,,"7,000 Film",+12 Stars,"+143~7,200 Cod",,,,583.3333333,,,1.906577693,
+False,Stool 5,,Elegant Lounge Chair,,,"17,000 Film",+24 Stars,"+190~9,600 Cod",,,,708.3333333,,,3.472931563,
+False,Stool 5,,Paw Print Stool,,,"27,000 Film",+40 Stars,"+238~12,000 Cod",,,,675,,,37.55215577,
+False,Stool 5,,Circle Mat,,,"37,000 Film",+60 Stars,"+285~14,400 Cod",,,,616.6666667,,,5.039155601,
+False,Stool 5,,Macaron Stool,,,"47,000 Film",+80 Stars,"+333~16,800 Cod",,,,587.5,,,5.486488064,
+False,Stool 5,,Watermelon Stool,,,"57,000 Film",+100 Stars,"+380~19,200 Cod",,,,570,,,5.82226762,
+False,Stool 5,,Orange Stool,,,"67,000 Film",+120 Stars,"+428~21,600 Cod",,,,558.3333333,,,6.083166879,
+False,Stool 5,,Simple Stool,,,"77,000 Film",+140 Stars,"+475~24,000 Cod",,,,550,,,6.292134831,
+False,Stool 5,,Hopping Stool,,,"10,000 Film",+4 Stars,"+171~8,640 Cod",,,,2500,,,2.26988991,
+False,Stool 5,,Christmas Lounge Chair,Obtain from 19 Dec - 19 Jan,,"40,000 Film",+28 Stars,"+304~15,360 Cod",,,,1428.571429,,,5.107252298,
+False,Stool 5,,Futon,Obtain from 8 Feb - 24 Mar,,"20,000 Film",+18 Stars,"+266~13,440 Cod",,,,1111.111111,,,2.918429885,
+False,Stool 5,,Dropped Hat,,,"87,000 Film",+150 Stars,"+523~26,400 Cod",,,,580,,,6.462875608,
+False,Stool 5,,Screw Stool,,,"5,500 Film",+4 Stars,"+114~5,760 Cod",,,,1375,,,1.872659176,
+Stool 6,,,,,,,,,,,,,,,,
+False,Stool 6,,Wooden Stool,,,"1,400 Film",+1 Star,"+48~2,400 Cod",,,,1400,,,1.14379085,
+False,Stool 6,,Mushroom Stool,,,"3,000 Film",+2 Stars,"+95~4,800 Cod",,,,1500,,,1.225740552,
+False,Stool 6,,Forest Stool,,,"9,000 Film",+12 Stars,"+143~7,200 Cod",,,,750,,,2.451314177,
+False,Stool 6,,Elegant Lounge Chair,,,"18,000 Film",+24 Stars,"+190~9,600 Cod",,,,750,,,3.677221655,
+False,Stool 6,,Paw Print Stool,,,"28,000 Film",+40 Stars,"+238~12,000 Cod",,,,700,,,38.94297636,
+False,Stool 6,,Circle Mat,,,"38,000 Film",+60 Stars,"+285~14,400 Cod",,,,633.3333333,,,5.175348996,
+False,Stool 6,,Macaron Stool,,,"48,000 Film",+80 Stars,"+333~16,800 Cod",,,,600,,,5.603221853,
+False,Stool 6,,Watermelon Stool,,,"58,000 Film",+100 Stars,"+380~19,200 Cod",,,,580,,,5.924412666,
+False,Stool 6,,Orange Stool,,,"68,000 Film",+120 Stars,"+428~21,600 Cod",,,,566.6666667,,,6.173960414,
+False,Stool 6,,Simple Stool,,,"78,000 Film",+140 Stars,"+475~24,000 Cod",,,,557.1428571,,,6.373850868,
+False,Stool 6,,Mummy Stool,,,"11,000 Film",+4 Stars,"+171~8,640 Cod",,,,2750,,,2.496878901,
+False,Stool 6,,Christmas Lounge Chair,Obtain from 19 Dec - 19 Jan,,"41,000 Film",+28 Stars,"+304~15,360 Cod",,,,1464.285714,,,5.234933606,
+False,Stool 6,,Small Drum Stool,Obtain from 8 Feb - 24 Mar,,"22,000 Film",+18 Stars,"+266~13,440 Cod",,,,1222.222222,,,3.210272873,
+False,Stool 6,,Dropped Hat,,,"88,000 Film",+150 Stars,"+523~26,400 Cod",,,,586.6666667,,,6.537161535,
+False,Stool 6,,Screw Stool,,,"6,500 Film",+4 Stars,"+114~5,760 Cod",,,,1625,,,2.213142663,
+Short Fence,,,,,,,,,,,,,,,,
+False,Short Fence,,Pine Fence,,,"2,500 Film",+2 Stars,+3~58 Film,,,,1250,,,,81.96721311
+False,Short Fence,,Stake Fence,,,"5,000 Film",+4 Stars,+7~134 Film,,,,1250,,,,70.92198582
+False,Short Fence,,Beach Fence,,,"12,000 Film",+14 Stars,+11~230 Film,,,,857.1428571,,,,99.58506224
+False,Short Fence,,Sweet Fence,,,"34,000 Film",+28 Stars,+15~307 Film,,,,1214.285714,,,,211.1801242
+False,Short Fence,,Strawberry Fence,,,"60,000 Film",+56 Stars,+19~384 Film,,,,1071.428571,,,,297.7667494
+False,Short Fence,,Twisted Iron Fence,,,"10,500 Film",+12 Stars,+8~154 Film,,,,875,,,,129.6296296
+False,Short Fence,,Striped Fence,Obtain from 19 Dec - 19 Jan,,"18,000 Film",+16 Stars,+8~154 Film,,,,1125,,,,222.2222222
+False,Short Fence,,Oriental Railing,Obtain from 8 Feb - 24 Mar,,"12,000 Film",+10 Stars,+6~115 Film,,,,1200,,,,198.3471074
+False,Short Fence,,Rabbit Fence,,,"90,000 Film",+80 Stars,+20.9~422.4 Film,,,,1125,,,,406.0455673
+False,Short Fence,,Rusty Iron Fence,,,"8,000 Film",+4 Stars,+7~134 Film,,,,2000,,,,113.4751773
+Short Fence 2,,,,,,,,,,,,,,,,
+False,Short Fence 2,,Pine Fence,,,"2,500 Film",+2 Stars,+3~58 Film,,,,625,,,,81.96721311
+False,Short Fence 2,,Stake Fence,,,"5,000 Film",+4 Stars,+7~134 Film,,,,1250,,,,70.92198582
+False,Short Fence 2,,Beach Fence,,,"12,000 Film",+14 Stars,+11~230 Film,,,,857.1428571,,,,99.58506224
+False,Short Fence 2,,Sweet Fence,,,"34,000 Film",+28 Stars,+15~307 Film,,,,1214.285714,,,,211.1801242
+False,Short Fence 2,,Strawberry Fence,,,"60,000 Film",+56 Stars,+19~384 Film,,,,1071.428571,,,,297.7667494
+False,Short Fence 2,,Twisted Iron Fence,,,"10,500 Film",+12 Stars,+8~154 Film,,,,875,,,,129.6296296
+False,Short Fence 2,,Striped Fence,,,"18,000 Film",+16 Stars,+8~154 Film,,,,1125,,,,209.3023256
+False,Short Fence 2,,Oriental Railing,,,"12,000 Film",+10 Stars,+6~115 Film,,,,1200,,,,198.3471074
+False,Short Fence 2,,Rabbit Fence,,,"90,000 Film",+80 Stars,+21~422 Film,,,,1125,,,,406.3205418
+False,Short Fence 2,,Rusty Iron Fence,,,"8,000 Film",+4 Stars,+7~134 Film,,,,2000,,,,113.4751773
+Long Fence,,,,,,,,,,,,,,,,
+False,Long Fence,,Pine Fence,,,"3,000 Film",+2 Stars,+3~58 Film,,,,1500,,,,98.36065574
+False,Long Fence,,Stake Fence,,,"9,600 Film",+4 Stars,+7~134 Film,,,,2400,,,,136.1702128
+False,Long Fence,,Beach Fence,,,"24,000 Film",+14 Stars,+11~230 Film,,,,1714.285714,,,,199.1701245
+False,Long Fence,,Sweet Fence,,,"48,000 Film",+28 Stars,+15~307 Film,,,,1714.285714,,,,298.136646
+False,Long Fence,,Strawberry Fence,,,"75,000 Film",+56 Stars,+19~384 Film,,,,1339.285714,,,,372.2084367
+False,Long Fence,,Twisted Iron Fence,,,"12,000 Film",+12 Stars,+8~154 Film,,,,1000,,,,148.1481481
+False,Long Fence,,Striped Fence,Obtain from 19 Dec - 19 Jan,,"20,000 Film",+16 Stars,+8~154 Film,,,,1250,,,,246.9135802
+False,Long Fence,,Oriental Railing,Obtain from 8 Feb - 24 Mar,,"16,000 Film",+10 Stars,+6~115 Film,,,,1600,,,,264.4628099
+False,Long Fence,,Rabbit Fence,,,"105,000 Film",+80 Stars,+20.9~422.4 Film,,,,1312.5,,,,473.7198286
+False,Long Fence,,Rusty Iron Fence,,,"10,000 Film",+4 Stars,+7~134 Film,,,,2500,,,,141.8439716
+Long Fence 2,,,,,,,,,,,,,,,,
+False,Long Fence 2,,Pine Fence,,,"4,500 Film",+2 Stars,+3~58 Film,,,,2250,,,,147.5409836
+False,Long Fence 2,,Stake Fence,,,"10,800 Film",+4 Stars,+7~134 Film,,,,2700,,,,153.1914894
+False,Long Fence 2,,Beach Fence,,,"22,000 Film",+14 Stars,+11~230 Film,,,,1571.428571,,,,182.5726141
+False,Long Fence 2,,Sweet Fence,,,"50,000 Film",+28 Stars,+15~307 Film,,,,1785.714286,,,,310.5590062
+False,Long Fence 2,,Strawberry Fence,,,"80,000 Film",+56 Stars,+19~384 Film,,,,1428.571429,,,,397.0223325
+False,Long Fence 2,,Twisted Iron Fence,,,"14,000 Film",+12 Stars,+8~154 Film,,,,1166.666667,,,,172.8395062
+False,Long Fence 2,,Striped Fence,Obtain from 19 Dec - 19 Jan,,"22,000 Film",+16 Stars,+8~154 Film,,,,1375,,,,271.6049383
+False,Long Fence 2,,Oriental Railing,Obtain from 8 Feb - 24 Mar,,"18,000 Film",+10 Stars,+6~115 Film,,,,1800,,,,297.5206612
+False,Long Fence 2,,Rabbit Fence,,,"110,000 Film",+80 Stars,+20.9~422.4 Film,,,,1375,,,,496.2779156
+False,Long Fence 2,,Rusty Iron Fence,,,"12,000 Film",+4 Stars,+7~134 Film,,,,3000,,,,170.212766
+Long Fence 3,,,,,,,,,,,,,,,,
+False,Long Fence 3,,Pine Fence,,,"3,000 Film",+2 Stars,+3~58 Film,,,,1500,,,,98.36065574
+False,Long Fence 3,,Stake Fence,,,"9,600 Film",+4 Stars,+7~134 Film,,,,2400,,,,136.1702128
+False,Long Fence 3,,Beach Fence,,,"24,000 Film",+14 Stars,+11~230 Film,,,,1714.285714,,,,199.1701245
+False,Long Fence 3,,Sweet Fence,,,"48,000 Film",+28 Stars,+15~307 Film,,,,1714.285714,,,,298.136646
+False,Long Fence 3,,Strawberry Fence,,,"75,000 Film",+56 Stars,+19~384 Film,,,,1339.285714,,,,372.2084367
+False,Long Fence 3,,Twisted Iron Fence,,,"12,000 Film",+12 Stars,+8~154 Film,,,,1000,,,,148.1481481
+False,Long Fence 3,,Striped Fence,,,"20,000 Film",+16 Stars,+8~154 Film,,,,1250,,,,246.9135802
+False,Long Fence 3,,Oriental Railing,,,"16,000 Film",+10 Stars,+6~115 Film,,,,1600,,,,264.4628099
+False,Long Fence 3,,Rabbit Fence,,,"105,000 Film",+80 Stars,+21~422 Film,,,,1312.5,,,,474.0406321
+False,Long Fence 3,,Rusty Iron Fence,,,"10,000 Film",+4 Stars,+7~134 Film,,,,2500,,,,141.8439716
+Long Fence 4,,,,,,,,,,,,,,,,
+False,Long Fence 4,,Pine Fence,,,"4,500 Film",+2 Stars,+3~58 Film,,,,2250,,,,147.5409836
+False,Long Fence 4,,Stake Fence,,,"10,800 Film",+4 Stars,+7~134 Film,,,,2700,,,,153.1914894
+False,Long Fence 4,,Beach Fence,,,"22,000 Film",+14 Stars,+11~230 Film,,,,1571.428571,,,,182.5726141
+False,Long Fence 4,,Sweet Fence,,,"50,000 Film",+28 Stars,+15~307 Film,,,,1785.714286,,,,310.5590062
+False,Long Fence 4,,Strawberry Fence,,,"80,000 Film",+56 Stars,+19~384 Film,,,,1428.571429,,,,397.0223325
+False,Long Fence 4,,Twisted Iron Fence,,,"14,000 Film",+12 Stars,+8~154 Film,,,,1166.666667,,,,172.8395062
+False,Long Fence 4,,Striped Fence,,,"22,000 Film",+16 Stars,+8~154 Film,,,,1375,,,,271.6049383
+False,Long Fence 4,,Oriental Railing,,,"18,000 Film",+10 Stars,+6~115 Film,,,,1800,,,,297.5206612
+False,Long Fence 4,,Rabbit Fence,,,"110,000 Film",+80 Stars,+21~422 Film,,,,1375,,,,496.6139955
+False,Long Fence 4,,Rusty Iron Fence,,,"12,000 Film",+4 Stars,+7~134 Film,,,,3000,,,,170.212766
+Water Fountain,,,,,,,,,,,,,,,,
+False,Water Fountain,,Simple Water Fountain,,,"3,000 Film",+2 Stars,+2~72 Film,,,,1500,,,,81.08108108
+False,Water Fountain,,Barrel Water Fountain,,,"10,000 Film",+12 Stars,+11~288 Film,,,,833.3333333,,,,66.88963211
+False,Water Fountain,,Island Water Fountain,,,"60,000 Film",+70 Stars,+19~480 Film,,,,857.1428571,,,,240.4809619
+False,Water Fountain,,Sweet Paper Cups,,,"130,000 Film",+140 Stars,+38~960 Film,,,,928.5714286,,,,260.5210421
+False,Water Fountain,,Bottomless Teacup,,,"280,000 Film",+260 Stars,"+57~1,152 Film",,,,1076.923077,,,,463.1927213
+False,Water Fountain,,Wind-up Drinking Fountain,,,"40,000 Film",+30 Stars,+15~307 Film,,,,1333.333333,,,,248.447205
+False,Water Fountain,,Pumpkin Water Fountain,,,"20,000 Film",+14 Stars,+12~250 Film,,,,1428.571429,,,,152.6717557
+False,Water Fountain,,Lucky Water Fountain,,,"25,000 Film",+18 Stars,+13~269 Film,,,,1388.888889,,,,177.3049645

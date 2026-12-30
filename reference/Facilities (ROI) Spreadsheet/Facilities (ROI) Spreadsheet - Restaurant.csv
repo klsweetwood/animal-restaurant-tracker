@@ -1,0 +1,227 @@
+﻿Unlocked,,0,Yet-to-Unlock,,210,,,,,,,,,
+Unlocked,Facility,Picture,Name,Requirements ,Required Star Rating,Price (Cod),Increases Rating,Increases Tips,Effect,Unlocks,,ROI Stars (Price/Stars),CPM (Cod per minute),ROI CPM (Price/CPM)
+Last Updated: 10/12/2021,,,Latest Version: v9.0.3.g,,,,,,,,,,,
+Tip Desk,,,,,,,,,,,,,,
+False,Tip Desk,,Stone Bowl,,,1000.0,+3 Stars,+5 Cod/min,"+10,000 Cod increased tip cap",,,333.3333333,5.0,200
+False,Tip Desk,,Savings Jar,,130.0,14000.0,+6 Stars,,"+25,000 Cod increased tip cap",,,2333.333333,,
+False,Tip Desk,,Piggy Bank,,240.0,88000.0,+12 Stars,,"+40,000 Cod increased tip cap",,,7333.333333,,
+False,Tip Desk,,Cash Register,,900.0,200000.0,+32 Stars,,"+65,000 Cod increased tip cap",,,6250,,
+False,Tip Desk,,Reverie Register,,6600.0,1520000.0,+140 Stars,,"+180,000 Cod increased tip cap",,,10857.14286,,
+False,Tip Desk,,Pumpkin Tip Desk,,3000.0,540000.0,+32 Stars,,"+80,000 Cod increased tip cap",,,16875,,
+False,Tip Desk,,Chimney Counter,Obtain during 19 Dec - 19 Jan,30000.0,4500000.0,+35 Stars,,"+200,000 Cod increased tip cap",,,128571.4286,,
+False,Tip Desk,,Abacus Counter,,35000.0,5000000.0,+50 Stars,,"+200,000 Cod increased tip cap",,,100000,,
+False,Tip Desk,,Seashell Counter,,80000.0,21000000.0,+160 Stars,,"+220,000 Cod increased tip cap",Customer: Moon Rabbit,,131250,,
+False,Tip Desk,,Cod under the Sun,Obtain during 1 Jun - 30 Jun,,1000000.0,+38 Stars,,"+100,000 Cod increased tip cap",Customer: Capybara,,26315.78947,,
+False,Tip Desk,,Cashier Cart,,,2000000.0,+25 Stars,,"+30,000 Cod increased tip cap",,,80000,,
+False,Tip Desk,,Celestial Scales,,120000.0,35000000.0,+220 Stars,,"+300,000 Cod increased tip cap",,,159090.9091,,
+False,Tip Desk,,Precious Collection,,,1800000.0,+10 Stars,,"+25,000 Cod increased tip cap",,,180000.0,,
+False,Tip Desk,,Ghost Treasure Chest,,,5000000.0,+40 Stars,,"+100,000 Cod increased tip cap",,,125000,,
+Table 1,,,,,,,,,,,,,,
+False,Table 1,,Small Stump,,,150.0,+3 Stars,+4 Cod/min,,,,50,4.0,37.5
+False,Table 1,,Small Table,,100.0,9000.0,+5 Stars,+4 Cod/min,,,,1800,4.0,2250
+False,Table 1,,Elegant Table,,260.0,62000.0,+8 Stars,+7 Cod/min,,,,7750,7.0,8857.142857
+False,Table 1,,VIP Table,,950.0,140000.0,+10 Stars,+11 Cod/min,,,,14000,11.0,12727.27273
+False,Table 1,,Blue Dream,,7000.0,800000.0,+220 Stars,+13 Cod/min,,,,3636.363636,13.0,61538.46154
+False,Table 1,,Mushroom Table,,20000.0,4000000.0,+480 Stars,+15 Cod/min,,,,8333.333333,15.0,266666.6667
+False,Table 1,,Spiderwebbed Table,,3500.0,750000.0,+80 Stars,+12 Cod/min,,,,9375,12.0,62500
+False,Table 1,,Jack-o'-Lantern,,25000.0,1550000.0,+200 Stars,+15 Cod/min,,,,7750,15.0,103333.3333
+False,Table 1,,Concealing Table,,,460000.0,+230 Stars,+15 Cod/min,,,,2000,15.0,30666.66667
+False,Table 1,,Mirrored Table,,,2000000.0,+80 Stars,+17 Cod/min,,,,25000,17.0,117647.0588
+False,Table 1,,Mahjong Table,,35000.0,6000000.0,+100 Stars,+17 Cod/min,,,,60000,17.0,352941.1765
+False,Table 1,,Sailor Table,,45000.0,8000000.0,+120 Stars,+20 Cod/min,,,,66666.66667,20.0,400000
+False,Table 1,,Chocolate Dream,Obtain during 1 Jun - 30 Jun,,240000.0,+12 Stars,,,,,20000,,
+False,Table 1,,Strawberry Candy Table,,5000.0,900000.0,+20 Stars,,,,,45000,,
+False,Table 1,,Christmas Round Table,Obtain during 19 Dec - 19 Jan,,1600000.0,+30 Stars,,,,,53333.33333,,
+False,Table 1,,Divination Table,,60000.0,10000000.0,+140 Stars,+22 Cod/min,,,,71428.57143,22.0,454545.4545
+False,Table 1,,Mysterious Iron Trunk,,,1000000.0,+15 Stars,,,,,66666.66667,,
+Table 2,,,,,,,,,,,,,,
+False,Table 2,,Small Stump,,,200.0,+3 Stars,+4 Cod/min,,,,66.66666667,4.0,50
+False,Table 2,,Small Table,,110.0,12000.0,+5 Stars,+4 Cod/min,,,,2400,4.0,3000
+False,Table 2,,Elegant Table,,280.0,67000.0,+8 Stars,+7 Cod/min,,,,8375,7.0,9571.428571
+False,Table 2,,VIP Table,,1000.0,160000.0,+10 Stars,+11 Cod/min,,,,16000,11.0,14545.45455
+False,Table 2,,Blue Dream,,7500.0,1200000.0,+220 Stars,+13 Cod/min,,,,5454.545455,13.0,92307.69231
+False,Table 2,,Mushroom Table,,22000.0,5000000.0,+480 Stars,+15 Cod/min,,,,10416.66667,15.0,333333.3333
+False,Table 2,,Spiderwebbed Table,,30000.0,2200000.0,+240 Stars,+18 Cod/min,,,,9166.666667,18.0,122222.2222
+False,Table 2,,Jack-o'-Lantern,,35000.0,3200000.0,+250 Stars,+20 Cod/min,,,,12800,20.0,160000
+False,Table 2,,Concealing Table,,25000.0,1900000.0,+230 Stars,+18 Cod/min,,,,8260.869565,18.0,105555.5556
+False,Table 2,,Mirrored Table,,30000.0,4100000.0,+85 Stars,+16 Cod/min,,,,48235.29412,16.0,256250
+False,Table 2,,Mahjong Table,,45000.0,7000000.0,+105 Stars,+17 Cod/min,,,,66666.66667,17.0,411764.7059
+False,Table 2,,Sailor Table,,50000.0,9000000.0,+120 Stars,+20 Cod/min,,,,75000,20.0,450000
+False,Table 2,,Chocolate Dream,Obtain during 1 Jun - 30 Jun,,280000.0,+12 Stars,,,,,23333.33333,,
+False,Table 2,,Strawberry Candy Table,,6000.0,1200000.0,+22 Stars,,,,,54545.45455,,
+False,Table 2,,Christmas Round Table,Obtain during 19 Dec - 19 Jan,,1900000.0,+32 Stars,,,,,59375,,
+False,Table 2,,Divination Table,,65000.0,12000000.0,+145 Stars,+24 Cod/min,,,,82758.62069,24.0,500000
+False,Table 2,,Mysterious Iron Trunk,,,1500000.0,+20 Stars,,,,,75000,,
+Table 3,,,,,,,,,,,,,,
+False,Table 3,,Small Stump,,,600.0,+3 Stars,+4 Cod/min,,,,200,4.0,150
+False,Table 3,,Small Table,,120.0,16000.0,+5 Stars,+4 Cod/min,,,,3200,4.0,4000
+False,Table 3,,Elegant Table,,300.0,70000.0,+8 Stars,+7 Cod/min,,,,8750,7.0,10000
+False,Table 3,,VIP Table,,1050.0,180000.0,+10 Stars,+11 Cod/min,,,,18000,11.0,16363.63636
+False,Table 3,,Blue Dream,,8000.0,1600000.0,+220 Stars,+13 Cod/min,,,,7272.727273,13.0,123076.9231
+False,Table 3,,Mushroom Table,,24000.0,5800000.0,+480 Stars,+15 Cod/min,,,,12083.33333,15.0,386666.6667
+False,Table 3,,Spiderwebbed Table,,32000.0,5200000.0,+240 Stars,+14 Cod/min,,,,21666.66667,14.0,371428.5714
+False,Table 3,,Jack-o'-Lantern,,36000.0,5700000.0,+250 Stars,+15 Cod/min,,,,22800,15.0,380000
+False,Table 3,,Concealing Table,,28000.0,4700000.0,+230 Stars,+12 Cod/min,,,,20434.78261,12.0,391666.6667
+False,Table 3,,Mirrored Table,,30000.0,5100000.0,+90 Stars,+18 Cod/min,,,,56666.66667,18.0,283333.3333
+False,Table 3,,Mahjong Table,,45000.0,7500000.0,+110 Stars,+20 Cod/min,,,,68181.81818,20.0,375000
+False,Table 3,,Sailor Table,,55000.0,9500000.0,+125 Stars,+22 Cod/min,,,,76000,22.0,431818.1818
+False,Table 3,,Chocolate Dream,Obtain during 1 Jun - 30 Jun,,320000.0,+12 Stars,,,,,26666.66667,,
+False,Table 3,,Strawberry Candy Table,,7000.0,1500000.0,+24 Stars,,,,,62500,,
+False,Table 3,,Christmas Round Table,Obtain during 19 Dec - 19 Jan,,2200000.0,+34 Stars,,,,,64705.88235,,
+False,Table 3,,Divination Table,,70000.0,14000000.0,+150 Stars,+26 Cod/min,,,,93333.33333,26.0,538461.5385
+False,Table 3,,Mysterious Iron Trunk,,,2000000.0,+25 Stars,,,,,80000,,
+Plant,,,,,,,,,,,,,,
+False,Plant,,Wild Fern,,,1200.0,+4 Stars,+5 Cod/min,,Customer: Mouse,,300,5.0,240
+False,Plant,,Houseplant,,120.0,11000.0,+8 Stars,+7 Cod/min,,,,1375,7.0,1571.428571
+False,Plant,,Cactus,,300.0,75000.0,+16 Stars,+10 Cod/min,,,,4687.5,10.0,7500
+False,Plant,,Lux Shade,,1800.0,340000.0,+20 Stars,+14 Cod/min,,Customer: Husky,,17000,14.0,24285.71429
+False,Plant,,Mushroom Forest,Letter: Insta Pup's Letter,,4200000.0,+320 Stars,+30 Cod/min,,"Customer: Wood-chuckin' Beaver, Yorkie Mom",,13125,30.0,140000
+False,Plant,,Tree of Dispair,Recipe: Iced Lemon Tea,,820000.0,+50 Stars,+15 Cod/min,,"Customer: Brown Horse, Yorkie Dad, Pink Piggy",,16400,15.0,54666.66667
+False,Plant,,Christmas Tree,Obtain during 19 Dec - 19 Jan,,800000.0,+50 Stars,+15 Cod/min,,,,16000,15.0,53333.33333
+False,Plant,,Rock Garden,,,830000.0,+50 Stars,+15 Cod/min,,,,16600,15.0,55333.33333
+False,Plant,,Tropical Coconut,,75000.0,23000000.0,+150 Stars,+20 Cod/min,,,,153333.3333,20.0,1150000
+False,Plant,,Botanical Ferris Wheel,Obtain during 1 Jun - 30 Jun,,3500000.0,+52 Stars,+8 Cod/min,,,,67307.69231,8.0,437500
+False,Plant,,Sweet and Sour Lemon Tree,,,2400000.0,+20 Stars,+6 Cod/min,,,,120000,6.0,400000
+False,Plant,,Greenhouse Rose,,90000.0,40000000.0,+230 Stars,+34 Cod/min,,,,173913.0435,34.0,1176470.588
+False,Plant,,Lightbulb Tree,Obtain via Anniversary 2021 Event,,3000000.0,+10 Stars,+6 Cod/min,,,,300000,6.0,500000
+Dessert Bar,,,,,,,,,,,,,,
+False,Dessert Bar,,Fruit Platter,,,2000.0,+9 Stars,,+40 Cod after each purchase,Customer: Spotted Deer,,222.2222222,200,10
+False,Dessert Bar,,Afternoon Tea Table,,,52000.0,+18 Stars,,+70 Cod after each purchase,,,2888.888889,350,148.5714286
+False,Dessert Bar,,Lavish Cakes,,380.0,125000.0,+28 Stars,,+110 Cod after each purchase,Customer: Berry Hedgehog,,4464.285714,550,227.2727273
+False,Dessert Bar,,Patisserie Counter,,1200.0,380000.0,+50 Stars,,+160 Cod after each purchase,Customer: Fennec Fox,,7600,800,475
+False,Dessert Bar,,Candy Hearts Cabinet,Letter: Alice's Storybook 2,,6600000.0,+140 Stars,,+300 Cod after each purchase,,,47142.85714,1500,4400
+False,Dessert Bar,,Monster Dessert,,,7300000.0,+160 Stars,,+320 Cod after each purchase,"Customer: Brown Horse, Yorkie Mom",,45625,1600,4562.5
+False,Dessert Bar,,Heartwarming Winter,Obtain during 19 Dec - 19 Jan,50000.0,10000000.0,+180 Stars,,+340 Cod after each purchase,,,55555.55556,1700,5882.352941
+False,Dessert Bar,,Pastry Table,,60000.0,13500000.0,+190 Stars,,+350 Cod after each purchase,,,71052.63158,1750,7714.285714
+False,Dessert Bar,,See Breeze Dessert,,80000.0,38500000.0,+250 Stars,,+390 Cod after each purchase,,,154000,1950,19743.58974
+False,Dessert Bar,,Cooling Summer,Obtain during 1 Jun - 30 Jun,,480000.0,+24 Stars,,+180 Cod after each purchase,,,20000,900,533.3333333
+False,Dessert Bar,,Fruit Cart,,,600000.0,+18 Stars,,+140 Cod after each purchase,,,33333.33333,700.0,857.1428571
+False,Dessert Bar,,Delicious Magic,,120000.0,58000000.0,+320 Stars,,+500 Cod after each purchase,,,181250,2500.0,23200
+False,Dessert Bar,,Mechanical Heart,,,3500000.0,+120 Stars,,+140 Cod after each purchase,,,29166.66667,700,5000
+Table 4,,,,,,,,,,,,,,
+False,Table 4,,Small Stump,,,4000.0,+3 Stars,+4 Cod/min,,,,1000,4.0,1000
+False,Table 4,,Small Table,,130.0,23000.0,+5 Stars,+4 Cod/min,,,,4600,4.0,5750
+False,Table 4,,Elegant Table,,320.0,85000.0,+8 Stars,+7 Cod/min,,,,10625,7.0,12142.85714
+False,Table 4,,VIP Table,,1100.0,200000.0,+10 Stars,+11 Cod/min,,,,20000,11.0,18181.81818
+False,Table 4,,Blue Dream,,8500.0,2000000.0,+220 Stars,+13 Cod/min,,,,9090.909091,13.0,153846.1538
+False,Table 4,,Mushroom Table,,26000.0,6700000.0,+480 Stars,+15 Cod/min,,,,13958.33333,15.0,446666.6667
+False,Table 4,,Spiderwebbed Table,,35000.0,7400000.0,+240 Stars,+19 Cod/min,,,,30833.33333,19.0,389473.6842
+False,Table 4,,Jack-o'-Lantern,,40000.0,7800000.0,+250 Stars,+21 Cod/min,,,,31200,21.0,371428.5714
+False,Table 4,,Concealing Table,,30000.0,7200000.0,+230 Stars,+17 Cod/min,,,,31304.34783,17.0,423529.4118
+False,Table 4,,Mirrored Table,,30000.0,6100000.0,+95 Stars,+22 Cod/min,,,,64210.52632,22.0,277272.7273
+False,Table 4,,Mahjong Table,,45000.0,8000000.0,+115 Stars,+23 Cod/min,,,,69565.21739,23.0,347826.087
+False,Table 4,,Sailor Table,,60000.0,10000000.0,+130 Stars,+25 Cod/min,,,,76923.07692,25.0,400000
+False,Table 4,,Chocolate Dream,Obtain during 1 Jun - 30 Jun,,360000.0,+12 Stars,,,,,30000,,
+False,Table 4,,Strawberry Candy Table,,8000.0,1800000.0,+28 Stars,,,,,64285.71429,,
+False,Table 4,,Christmas Round Table,Obtain during 19 Dec - 19 Jan,,2500000.0,+36 Stars,,,,,69444.44444,,
+False,Table 4,,Divination Table,,75000.0,16000000.0,+155 Stars,+28 Cod/min,,,,103225.8065,28.0,571428.5714
+False,Table 4,,Mysterious Iron Trunk,,,2500000.0,+30 Stars,,,,,83333.33333,,
+Table 5,,,,,,,,,,,,,,
+False,Table 5,,Small Stump,,,48000.0,+3 Stars,+4 Cod/min,,,,16000,4.0,12000
+False,Table 5,,Small Table,,140.0,28000.0,+5 Stars,+4 Cod/min,,,,5600,4.0,7000
+False,Table 5,,Elegant Table,,340.0,90000.0,+8 Stars,+7 Cod/min,,,,11250,7.0,12857.14286
+False,Table 5,,VIP Table,,1150.0,220000.0,+10 Stars,+11 Cod/min,,,,22000,11.0,20000
+False,Table 5,,Blue Dream,,9000.0,2400000.0,+220 Stars,+13 Cod/min,,,,10909.09091,14.0,171428.5714
+False,Table 5,,Mushroom Table,,28000.0,8000000.0,+480 Stars,+15 Cod/min,,,,16666.66667,15.0,533333.3333
+False,Table 5,,Spiderwebbed Table,,40000.0,9200000.0,+240 Stars,+25 Cod/min,,,,38333.33333,25.0,368000
+False,Table 5,,Jack-o'-Lantern,,45000.0,9600000.0,+250 Stars,+28 Cod/min,,,,38400,28.0,342857.1429
+False,Table 5,,Concealing Table,,35000.0,8500000.0,+230 Stars,+17 Cod/min,,,,36956.52174,17.0,500000
+False,Table 5,,Mirrored Table,,35000.0,7000000.0,+100 Stars,+24 Cod/min,,,,70000,24.0,291666.6667
+False,Table 5,,Mahjong Table,,50000.0,9000000.0,+120 Stars,+25 Cod/min,,,,75000,25.0,360000
+False,Table 5,,Sailor Table,,65000.0,12000000.0,+135 Stars,+26 Cod/min,,,,88888.88889,26.0,461538.4615
+False,Table 5,,Chocolate Dream,Obtain during 1 Jun - 30 Jun,,400000.0,+12 Stars,,,,,33333.33333,,
+False,Table 5,,Strawberry Candy Table,,9000.0,2100000.0,+30 Stars,,,,,70000,,
+False,Table 5,,Christmas Round Table,Obtain during 19 Dec - 19 Jan,,2800000.0,+38 Stars,,,,,73684.21053,,
+False,Table 5,,Divination Table,,80000.0,18000000.0,+160 Stars,+30 Cod/min,,,,112500,30.0,600000
+False,Table 5,,Mysterious Iron Trunk,,,3000000.0,+35 Stars,,,,,85714.28571,,
+Table 6,,,,,,,,,,,,,,
+False,Table 6,,Small Stump,,,7600.0,+3 Stars,+4 Cod/min,,,,2533.333333,4.0,1900
+False,Table 6,,Small Table,,150.0,35000.0,+5 Stars,+4 Cod/min,,,,7000,4.0,8750
+False,Table 6,,Elegant Table,,360.0,95000.0,+8 Stars,+7 Cod/min,,,,11875,7.0,13571.42857
+False,Table 6,,VIP Table,,1200.0,240000.0,+10 Stars,+11 Cod/min,,,,24000,11.0,21818.18182
+False,Table 6,,Blue Dream,,9500.0,2800000.0,+220 Stars,+13 Cod/min,,,,12727.27273,13.0,215384.6154
+False,Table 6,,Mushroom Table,,30000.0,9000000.0,+480 Stars,+15 Cod/min,,,,18750,15.0,600000
+False,Table 6,,Spiderwebbed Table,,40000.0,11500000.0,+240 Stars,+19 Cod/min,,,,47916.66667,19.0,605263.1579
+False,Table 6,,Jack-o'-Lantern,,45000.0,13800000.0,+250 Stars,+25 Cod/min,,,,55200,25.0,552000
+False,Table 6,,Concealing Table,,35000.0,9300000.0,+230 Stars,+17 Cod/min,,,,40434.78261,17.0,547058.8235
+False,Table 6,,Mirrored Table,,35000.0,8300000.0,+90 Stars,+26 Cod/min,,,,92222.22222,26.0,319230.7692
+False,Table 6,,Mahjong Table,,50000.0,12000000.0,+130 Stars,+28 Cod/min,,,,92307.69231,28.0,428571.4286
+False,Table 6,,Sailor Table,,68000.0,13500000.0,+140 Stars,+30 Cod/min,,,,96428.57143,30.0,450000
+False,Table 6,,Chocolate Dream,Obtain during 1 Jun - 30 Jun,,440000.0,+12 Stars,,,,,36666.66667,,
+False,Table 6,,Strawberry Candy Table,,10000.0,2400000.0,+32 Stars,,,,,75000,,
+False,Table 6,,Christmas Round Table,Obtain during 19 Dec - 19 Jan,,3100000.0,+40 Stars,,,,,77500,,
+False,Table 6,,Divination Table,,85000.0,20000000.0,+165 Stars,+32 Cod/min,,,,121212.1212,32.0,625000
+False,Table 6,,Mysterious Iron Trunk,,,3500000.0,+40 Stars,,,,,87500,,
+Mat,,,,,,,,,,,,,,
+False,Mat,,Green Grass,,,1500.0,+2 Stars,+4 Cod/min,,,,750,4.0,375
+False,Mat,,Blanket,,100.0,9500.0,+4 Stars,+5 Cod/min,,,,2375,5.0,1900
+False,Mat,,Cute Fleece,,220.0,45000.0,+8 Stars,+8 Cod/min,,,,5625,8.0,5625
+False,Mat,,Oval Mat,,700.0,210000.0,+16 Stars,+12 Cod/min,,Customer: Black Lab,,13125,12.0,17500
+False,Mat,,Cozy Round Rug,,11000.0,3000000.0,+200 Stars,+18 Cod/min,,,,15000,18.0,166666.6667
+False,Mat,,Poker Rug,,36000.0,9900000.0,+900 Stars,+80 Cod/min,,,,11000,80.0,123750
+False,Mat,,Fur Carpet,Recipe: Avocado Sandwich,,9800000.0,+600 Stars,+60 Cod/min,,,,16333.33333,60.0,163333.3333
+False,Mat,,Carpet of Wealth,,40000.0,15000000.0,+250 Stars,+70 Cod/min,,,,60000,70.0,214285.7143
+False,Mat,,Sailor Mat,Recipe: Fried Potato,,9400000.0,+180 Stars,+60 Cod/min,,,,52222.22222,60.0,156666.6667
+False,Mat,,Paw Prints and Chocolate,Obtain during 1 Jun - 30 Jun,,45000.0,+6 Stars,+4 Cod/min,,,,7500,4.0,11250
+False,Mat,,Orange Mat,,,3000000.0,+20 Stars,+7 Cod/min,,,,150000,7.0,428571.4286
+False,Mat,,Knitted Carpet,,60000.0,24000000.0,+280 Stars,+80 Cod/min,,,,85714.28571,80.0,300000
+False,Mat,,Map Mat,,,3200000.0,+10 Stars,+6 Cod/min,,,,320000,6.0,533333.3333
+Curtains,,,,,,,,,,,,,,
+False,Curtains,,Wooden Blinds,,,2100.0,+5 Stars,+3 Cod/min,,,,420,3.0,700
+False,Curtains,,Cloth Curtain,,150.0,19500.0,+10 Stars,+5 Cod/min,,,,1950,5.0,3900
+False,Curtains,,Rustic Curtain,,320.0,75000.0,+18 Stars,+8 Cod/min,,Customer: Lop-Eared Rabbit,,4166.666667,8.0,9375
+False,Curtains,,Lux Red Curtain,,1300.0,265000.0,+25 Stars,+12 Cod/min,,Customer: Corgi,,10600,12.0,22083.33333
+False,Curtains,,Blue Folding Curtain,Letter: Alice's Storybook 1,,4900000.0,+100 Stars,+14 Cod/min,,Customer: Little Lion,,49000,14.0,350000
+False,Curtains,,Dreams of Tattered Leaves,Letter: Alice's Storybook 1,,6800000.0,+300 Stars,+28 Cod/min,,Customer: Little Lion,,22666.66667,28.0,242857.1429
+False,Curtains,,Starry Fantasy,,26000.0,9000000.0,+700 Stars,+66 Cod/min,,Customer: Abi,,12857.14286,66.0,136363.6364
+False,Curtains,,Spiderweb ,Letter: Beaver's Letter 2,,12000000.0,+860 Stars,+75 Cod/min,,,,13953.48837,75.0,160000
+False,Curtains,,Christmas Wind Chimes,,15000.0,6400000.0,+120 Stars,+20 Cod/min,,,,53333.33333,20.0,320000
+False,Curtains,,Blue Cloth Curtains,,20000.0,8400000.0,+130 Stars,+30 Cod/min,,,,64615.38462,30.0,280000
+False,Curtains,,Seashell Wind Chime,,35000.0,12000000.0,+135 Stars,+32 Cod/min,,,,88888.88889,32.0,375000
+False,Curtains,,Sweet Kiss,Obtain during 1 Jun - 30 Jun,,300000.0,+15 Stars,+6 Cod/min,,,,20000,6.0,50000
+False,Curtains,,Orange Curtain,,,500000.0,+10 Stars,+7 Cod/min,,,,50000,7.0,71428.57143
+False,Curtains,,Soft Weave,,,18000000.0,+150 Stars,+35 Cod/min,,,,120000,35.0,514285.7143
+False,Curtains,,Pure White Lace,,,5800000.0,+36 Stars,+10 Cod/min,,,,161111.1111,10.0,580000
+Wall Decor,,,,,,,,,,,,,,
+False,Wall Decor,,Freehand Scribbles,,,2600.0,+6 Stars,+4 Cod/min,,,,433.3333333,4.0,650
+False,Wall Decor,,Cute Sketch,,,22000.0,+12 Stars,+6 Cod/min,,Customer: Striped Jackal,,1833.333333,6.0,3666.666667
+False,Wall Decor,,Celebrity Chef,,400.0,98000.0,+22 Stars,+9 Cod/min,,Customer: Ostrich,,4454.545455,9.0,10888.88889
+False,Wall Decor,,Trophy Wall,,1600.0,405000.0,+34 Stars,+13 Cod/min,,,,11911.76471,13.0,31153.84615
+False,Wall Decor,,Hanging Honors,,14000.0,7900000.0,+480 Stars,+30 Cod/min,,,,16458.33333,30.0,263333.3333
+False,Wall Decor,,Halloween Streamers,,14000.0,60000.0,+17 Stars,+12 Cod/min,,,,3529.411765,12.0,5000
+False,Wall Decor,,Winter Snowscape,,,500000.0,+25 Stars,+10 Cod/min,,,,20000,10.0,50000
+False,Wall Decor,,Year of the Rat Painting,,,1280000.0,+40 Stars,+15 Cod/min,,,,32000,15.0,85333.33333
+False,Wall Decor,,Ocean Fishing Net,,20000.0,5400000.0,+40 Stars,+18 Cod/min,,,,135000,18.0,300000
+False,Wall Decor,,Sweet View,Obtain during 1 Jun - 30 Jun,,660000.0,+33 Stars,+5 Cod/min,,,,20000,5.0,132000
+False,Wall Decor,,Fruit Gathering,,,5200000.0,+30 Stars,+8 Cod/min,,,,173333.3333,8.0,650000
+False,Wall Decor,,Star Gazing,,,8000000.0,+60 Stars,+24 Cod/min,,,,133333.3333,24.0,333333.3333
+False,Wall Decor,,Soaring Airship,,,6000000.0,+40 Stars,+10 Cod/min,,,,150000,10.0,600000
+False,Wall Decor,,Haunted Magic Mirror,,,1200000.0,+15 Stars,+6 Cod/min,,,,80000,6.0,200000
+Coffee Bar,,,,,,,,,,,,,,
+False,Coffee Bar,,Casual Log,,,8000.0,+12 Stars,,+80 Cod after each purchase,Customer: Sheep,,666.6666667,400.0,20
+False,Coffee Bar,,Fine Wooden Table,,150.0,65000.0,+24 Stars,,+110 Cod after each purchase,Customer: Wolf,,2708.333333,550.0,118.1818182
+False,Coffee Bar,,Elegant Cafe,,420.0,135000.0,+32 Stars,,+150 Cod after each purchase,Customer: Border Collie,,4218.75,750.0,180
+False,Coffee Bar,,VIP Treatment,,1800.0,450000.0,+60 Stars,,+200 Cod after each purchase,Customer: Rescue Dog,,7500,1000.0,450
+False,Coffee Bar,,Magic Coffee Bar,,1350.0,270000.0,+29 Stars,,+160 Cod after each purchase,,,9310.344828,800.0,337.5
+False,Coffee Bar,,Reverie Coffee Bar,,75000.0,26500000.0,+125 Stars,,+220 Cod after each purchase,Customer: Yorkie Pup,,212000,1100.0,24090.90909
+False,Coffee Bar,,Grand Piano,,68000.0,27000000.0,+100 Stars,,+210 Cod after each purchase,,,270000,1050.0,25714.28571
+False,Coffee Bar,,Antique Tea Table,,,3500000.0,+45 Stars,,+180 Cod after each purchase,,,77777.77778,900.0,3888.888889
+False,Coffee Bar,,Octopus Coffee,,80000.0,28500000.0,+130 Stars,,+200 Cod after each purchase,,,219230.7692,1000.0,28500
+False,Coffee Bar,,Rainbow Teahouse,Obtain during 1 Jun - 30 Jun,,650000.0,+33 Stars,,+200 Cod after each purchase,,,19696.9697,1000.0,650
+False,Coffee Bar,,Fruit Coffee,,,16000000.0,+80 Stars,,+200 Cod after each purchase,,,200000,1000.0,16000
+False,Coffee Bar,,Magic Afternoon Tea,,140000.0,38000000.0,+160 Stars,,+260 Cod after each purchase,,,237500,1300.0,29230.76923
+False,Coffee Bar,,Coffee Research Bar,,,18000000.0,+80 Stars,,+200 Cod after each purchase,,,225000,1000,18000
+Bar,,,,,,,,,,,,,,
+False,Bar,,Bamboo Keg,,,5800.0,+10 Stars,,+60 Cod after each purchase,,,580,300.0,19.33333333
+False,Bar,,Draft Beer Keg,,,57000.0,+20 Stars,,+90 Cod after each purchase,,,2850,450.0,126.6666667
+False,Bar,,German Beer Keg,,440.0,150000.0,+30 Stars,,+130 Cod after each purchase,,,5000,650.0,230.7692308
+False,Bar,,Fine Liquor,,2000.0,600000.0,+55 Stars,,+180 Cod after each purchase,"Customer: Dachshund, Cheshire Cat, Scotch Collie",,10909.09091,900.0,666.6666667
+False,Bar,,Magic Drink,,1400.0,330000.0,+25 Stars,,+150 Cod after each purchase,,,13200,750.0,440
+False,Bar,,Reverie Bar,Letter: Eggy's Diary 6,,31000000.0,+680 Stars,,+220 Cod after each purchase,,,45588.23529,1100.0,28181.81818
+False,Bar,,Mr. Snowman,,,32000000.0,+38 Stars,,+140 Cod after each purchase,,,842105.2632,700.0,45714.28571
+False,Bar,,Sake Pool,Recipe: Sycee Dumplings,,25000000.0,+280 Stars,,+200 Cod after each purchase,,,89285.71429,1000.0,25000
+False,Bar,,Conch Brew,,75000.0,36000000.0,+300 Stars,,+250 Cod after each purchase,,,120000,1250.0,28800
+False,Bar,,Pastel Love,Obtain during 1 Jun - 30 Jun,,800000.0,+40 Stars,,+180 Cod after each purchase,,,20000,900.0,888.8888889
+False,Bar,,Pineapple Beer,,,11000000.0,+180 Stars,,+180 Cod after each purchase,,,61111.11111,900.0,12222.22222
+False,Bar,,Rose Wine,,150000.0,48000000.0,+350 Stars,,+240 Cod after each purchase,,,137142.8571,1200.0,40000
+False,Bar,,Tipsy Steam,,,12000000.0,+60 Stars,,+180 Cod after each purchase,,,200000,900,13333.33333
