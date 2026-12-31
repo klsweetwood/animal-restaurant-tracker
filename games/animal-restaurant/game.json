@@ -228,7 +228,6 @@
       },
       "unconfirmed": [
         "recipes",
-        "facilities",
         "promo",
         "flowers"
       ],
@@ -313,11 +312,6 @@
         {
           "id": "recipes",
           "label": "Recipes",
-          "type": "text"
-        },
-        {
-          "id": "facilities",
-          "label": "Facilities",
           "type": "text"
         },
         {
@@ -498,6 +492,143 @@
         {
           "id": "description",
           "label": "Description",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "facilities",
+      "name": "Facilities",
+      "description": "Everything you can buy or win for each area, and what it needs",
+      "items": "facilities.json",
+      "groups": [
+        "area",
+        "place"
+      ],
+      "checks": [
+        {
+          "id": "have",
+          "label": "Owned"
+        }
+      ],
+      "ready": {
+        "label": "Ready to buy"
+      },
+      "unconfirmed": [
+        "event"
+      ],
+      "fields": [
+        {
+          "id": "area",
+          "label": "Area",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "options": [
+            {
+              "value": "Restaurant",
+              "tone": "slate"
+            },
+            {
+              "value": "Kitchen",
+              "tone": "slate"
+            },
+            {
+              "value": "Garden",
+              "tone": "slate"
+            },
+            {
+              "value": "Buffet",
+              "tone": "slate"
+            },
+            {
+              "value": "Takeout",
+              "tone": "slate"
+            },
+            {
+              "value": "Terrace",
+              "tone": "slate"
+            },
+            {
+              "value": "Courtyard",
+              "tone": "slate"
+            },
+            {
+              "value": "Concert",
+              "tone": "slate"
+            },
+            {
+              "value": "Pets",
+              "tone": "slate"
+            },
+            {
+              "value": "Vegetable Garden",
+              "tone": "slate"
+            },
+            {
+              "value": "Signature Store",
+              "tone": "slate"
+            }
+          ]
+        },
+        {
+          "id": "place",
+          "label": "Place",
+          "type": "choice",
+          "show": "badge",
+          "tone": "slate"
+        },
+        {
+          "id": "bonus",
+          "label": "Bonus",
+          "type": "number",
+          "show": "badge",
+          "prefix": "★ +",
+          "sort": true,
+          "tone": "gold"
+        },
+        {
+          "id": "event",
+          "label": "Event",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "emptyLabel": "Not from an event",
+          "tone": "purple"
+        },
+        {
+          "id": "currency",
+          "label": "Paid with",
+          "type": "choice",
+          "show": "none",
+          "filter": true
+        },
+        {
+          "id": "series",
+          "label": "Series",
+          "type": "choice",
+          "filter": true
+        },
+        {
+          "id": "rating",
+          "label": "Rating",
+          "type": "number",
+          "show": "none",
+          "sort": true
+        },
+        {
+          "id": "price",
+          "label": "Price",
+          "type": "text"
+        },
+        {
+          "id": "effect",
+          "label": "Effect",
+          "type": "text"
+        },
+        {
+          "id": "note",
+          "label": "Sources differ",
           "type": "text"
         }
       ]

@@ -268,6 +268,7 @@ export function checkGame(game, itemsByList) {
       if (!item.id || !item.name) problems.push(`${list.id}: an entry has no id or name (${JSON.stringify(item).slice(0, 60)})`);
       if (ids[list.id].has(item.id)) problems.push(`${list.id}: "${item.id}" is used twice`);
       ids[list.id].add(item.id);
+      for (const id of list.groups || []) if (typeof item[id] !== 'string' || !item[id]) problems.push(`${list.id}/${item.id}: has no "${id}" to group it by`);
       for (const f of list.fields.filter(f => f.options)) {
         const allowed = f.options.map(optionValue);
         for (const v of valuesOf(item, f)) if (!allowed.includes(v)) problems.push(`${list.id}/${item.id}: ${f.id} "${v}" is not one of its options`);

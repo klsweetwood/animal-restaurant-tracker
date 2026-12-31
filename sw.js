@@ -1,6 +1,6 @@
 // Keeps the app and every game's data available offline. Saved copies are used
 // straight away and refreshed in the background, so changes show on the next visit.
-const SHELL_CACHE = 'tracker-shell-v2';
+const SHELL_CACHE = 'tracker-shell-v3';
 const IMAGE_CACHE = 'tracker-images-v1';
 const SHELL = ['./', './index.html', './app.css', './app.js', './engine.js', './images.js', './progress.js', './manifest.json', './icon.svg', './letters.html', './customers.html', './games/index.json'];
 
