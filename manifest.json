@@ -1,12 +1,12 @@
 {
-  "name": "Animal Restaurant Tracker",
-  "short_name": "AR Tracker",
-  "description": "Track Animal Restaurant takeout photo reviews, letters, and customers offline.",
+  "name": "Game tracker",
+  "short_name": "Game tracker",
+  "description": "Track your progress in the games you play, offline.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#faf6f0",
-  "theme_color": "#d97742",
+  "theme_color": "#3a2e25",
   "orientation": "portrait-primary",
   "icons": [
     {

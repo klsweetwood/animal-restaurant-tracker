@@ -5,9 +5,9 @@ particular game: each game is a folder of data files in `games/`. Animal Restaur
 
 | File | What it does |
 | --- | --- |
-| `index.html`, `app.js`, `app.css` | The pages |
+| `index.html`, `app.js`, `app.css` | The header, the dashboard and each game's pages |
 | `engine.js` | Filters, sorting, "ready" rules, data checks |
-| `progress.js` | Saved progress and backup files |
+| `progress.js` | Saved progress, dashboard settings and backup files |
 | `images.js` | Finds pictures, including on Fandom wikis |
 | `sw.js` | Offline use |
 | `letters.html`, `customers.html` | Forward old bookmarks |
@@ -15,6 +15,15 @@ particular game: each game is a folder of data files in `games/`. Animal Restaur
 
 To run it, serve the folder (`python3 -m http.server`) and open it in a browser.
 To check the code and every game's data, run `node --test tests/*.test.mjs`.
+
+## The dashboard
+
+It shows when no game is open. A game is in My Games once the player adds it or starts tracking it, until
+they remove it. Which games those are, the pinned ones and the card or list view are saved as settings.
+The completion percentage counts every tick in every list equally; something with levels counts for how far up it is.
+
+A backup file (format 2) holds every game's progress and the settings. Files from before the
+dashboard (format 1, one game) can still be imported.
 
 ## Adding a game
 

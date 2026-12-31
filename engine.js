@@ -126,7 +126,9 @@ export function whatNext(game, itemsByList, state) {
   return [...steps.values()]
     .map(step => ({ ...step, status: checkStatus(step.item, step.check, step.list, game, state), unlocks: unlockedBy(step) }))
     .filter(s => s.status !== 'blocked')
-    .sort((a, b) => b.unlocks.length - a.unlocks.length || b.waiting.length - a.waiting.length || (a.status === 'check') - (b.status === 'check'));
+    .sort((a, b) => b.unlocks.length - a.unlocks.length || b.waiting.length - a.waiting.length
+      // With nothing waiting for either, new things come before upgrades.
+      || (!a.unlocks.length && Boolean(a.value) - Boolean(b.value)) || (a.status === 'check') - (b.status === 'check'));
 }
 
 function matchesField(item, field, wanted, mode) {
@@ -233,6 +235,24 @@ export function progress(list, items, state) {
       { label: `at ${levelName(check, levelsOf(check).at(-1))}`, done: count(v => isComplete(check, v)), total },
     ];
   });
+}
+
+// How much of a whole game is done, from 0 to 1. Every tick counts the same, and
+// something with levels counts for as far up as it has got.
+export function completion(game, itemsByList, state) {
+  let done = 0;
+  let total = 0;
+  for (const list of game.lists) {
+    for (const check of list.checks) {
+      const levels = levelsOf(check);
+      for (const item of itemsByList[list.id].filter(i => appliesTo(check, i))) {
+        const value = valueOf(state.ticks, list.id, item.id, check.id);
+        total += 1;
+        done += levels ? (levels.indexOf(value) + 1) / levels.length : Number(Boolean(value));
+      }
+    }
+  }
+  return total ? done / total : 0;
 }
 
 // Problems with a game's files, as sentences. An empty array means the game is usable.
