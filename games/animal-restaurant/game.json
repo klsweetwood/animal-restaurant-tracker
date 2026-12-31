@@ -385,15 +385,6 @@
           "emptyLabel": "Not limited"
         },
         {
-          "id": "confirmed",
-          "label": "Checked",
-          "type": "choice",
-          "show": "badge",
-          "filter": true,
-          "tone": "slate",
-          "emptyLabel": "Seen in the game"
-        },
-        {
           "id": "rating",
           "label": "Rating",
           "type": "number",
