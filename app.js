@@ -1,6 +1,6 @@
 import { appliesTo, checkGame, choicesFor, completion, findCheck, isComplete, levelName, levelsOf, needMet, nextLevel, optionValue, parseRef, progress, readiness, requirements, sortsFor, valueOf, visibleItems, whatNext } from './engine.js';
 import { loadImages, pageUrl } from './images.js';
-import { checkProgress, hasSaved, isMine, loadSettings, loadState, makeBackup, movePage, readBackup, saveBackup, saveSettings, saveState, setTick, sortGames, sortPages } from './progress.js';
+import { checkProgress, hasSaved, isMine, loadSettings, loadState, makeBackup, mergeProgress, movePage, readBackup, saveBackup, saveSettings, saveState, setTick, sortGames, sortPages } from './progress.js';
 
 const root = document.getElementById('app');
 const MATCH_LABELS = { all: 'Match ALL selected', any: 'Match ANY selected', only: 'Can make with ONLY selected' };
@@ -381,7 +381,12 @@ function showList({ game, items }, list) {
 function backupSection(redraw, current) {
   const message = h('p', { role: 'status' });
   const dialogText = h('p');
-  const dialog = h('dialog', {}, dialogText, h('form', { method: 'dialog' }, h('button', { value: 'cancel' }, 'Cancel'), h('button', { value: 'ok', class: 'main' }, 'Replace my progress')));
+  const addText = h('p', {}, 'Add keeps everything you have ticked and adds what is in the file.');
+  const add = h('button', { value: 'add', class: 'main' }, 'Add to my progress');
+  const replace = h('button', { value: 'ok' }, 'Replace my progress');
+  const dialog = h('dialog', {}, dialogText, addText, h('form', { method: 'dialog' }, h('button', { value: 'cancel' }, 'Cancel'), replace, add));
+  // The open game's progress comes from the page, as in an export.
+  const progressNow = id => (current?.id === id ? current.state : loadState(id));
 
   function exportFile() {
     const games = Object.fromEntries(gameIds.filter(hasSaved).map(id => [id, loadState(id)]));
@@ -395,6 +400,7 @@ function backupSection(redraw, current) {
   async function importFile(picked) {
     const backup = readBackup(await picked.text());
     const states = {};
+    const added = {};
     const names = [];
     let count = 0;
     let skipped = 0;
@@ -404,6 +410,7 @@ function backupSection(redraw, current) {
       const { game, items } = await loadGame(id);
       const checked = checkProgress(saved, game, items);
       states[id] = checked.state;
+      added[id] = mergeProgress(progressNow(id), checked.state, game);
       names.push(game.name);
       count += checked.count;
       skipped += checked.skipped;
@@ -411,15 +418,21 @@ function backupSection(redraw, current) {
     if (!names.length && !backup.settings) throw new Error('That backup is for a game this tracker does not have.');
     const when = backup.savedAt ? ` from ${new Date(backup.savedAt).toLocaleString()}` : '';
     const replaced = [names.length && `progress for ${names.join(', ')}`, backup.settings && 'dashboard settings'].filter(Boolean).join(' and your ');
-    dialogText.textContent = `Import ${count} saved entries${when}? This replaces your ${replaced} in this browser.`
+    dialogText.textContent = `Import ${count} saved entries${when}? Replace swaps out your ${replaced} in this browser.`
       + (skipped ? ` ${skipped} saved entries do not match this version and will be left out.` : '')
       + (unknown ? ` ${unknown} ${unknown === 1 ? 'game is' : 'games are'} not in this version and will be left out.` : '');
+    // Nothing to add to in a browser with no progress for these games.
+    const canAdd = Object.keys(states).some(id => hasSaved(id) || Object.keys(progressNow(id).ticks).length);
+    add.hidden = !canAdd;
+    addText.hidden = !canAdd;
+    replace.classList.toggle('main', !canAdd);
     dialog.returnValue = '';
     dialog.onclose = async () => {
-      if (dialog.returnValue !== 'ok') return;
-      if (!saveBackup(states, backup.settings)) { message.textContent = 'This browser is not letting the tracker save, so nothing was imported.'; return; }
+      const adding = dialog.returnValue === 'add';
+      if (!adding && dialog.returnValue !== 'ok') return;
+      if (!saveBackup(adding ? added : states, adding ? null : backup.settings)) { message.textContent = 'This browser is not letting the tracker save, so nothing was imported.'; return; }
       settings = loadSettings();
-      (await redraw())?.(`Imported ${count} saved entries.`);
+      (await redraw())?.(`${adding ? 'Added' : 'Imported'} ${count} saved entries.`);
       window.scrollTo(0, 0);
     };
     dialog.showModal();

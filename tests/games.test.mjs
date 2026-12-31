@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { checkGame, completion, progress, readiness, visibleItems, whatNext } from '../engine.js';
-import { checkProgress, cleanSettings, makeBackup, movePage, readBackup, sortGames, sortPages } from '../progress.js';
+import { checkProgress, cleanSettings, makeBackup, mergeProgress, movePage, readBackup, sortGames, sortPages } from '../progress.js';
 
 const read = path => JSON.parse(readFileSync(new URL(`../games/${path}`, import.meta.url)));
 
@@ -160,4 +160,13 @@ test('theme files exist and only style their own game', () => {
     }
     assert.equal(depth, 0);
   }
+});
+
+test('adding a file keeps existing progress and the higher level', () => {
+  const g = { lists: [fish, { id: 'staff', checks: [{ id: 'raise', levels: { from: 0, to: 12 } }] }] };
+  const mine = { ticks: { fish: { caught: { cod: true } }, staff: { raise: { a: '10', b: '2' } } }, player: { level: 7 } };
+  const file = { ticks: { fish: { caught: { eel: true } }, staff: { raise: { a: '9', b: '11' } } }, player: { level: 3 } };
+  const before = structuredClone(mine);
+  assert.deepEqual(mergeProgress(mine, file, g), { ticks: { fish: { caught: { cod: true, eel: true } }, staff: { raise: { a: '10', b: '11' } } }, player: { level: 7 } });
+  assert.deepEqual(mine, before);
 });
