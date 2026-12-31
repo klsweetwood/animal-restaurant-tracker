@@ -1,0 +1,198 @@
+[
+  {
+    "id": "morgana",
+    "name": "Morgana",
+    "arcana": "Magician",
+    "time": "Story",
+    "area": "Yongen-Jaya",
+    "perk": "Making infiltration tools"
+  },
+  {
+    "id": "ryuji",
+    "name": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "time": "Daytime",
+    "area": "Shujin Academy",
+    "perk": "Defeating weak enemies on sight"
+  },
+  {
+    "id": "ann",
+    "name": "Ann Takamaki",
+    "arcana": "Lovers",
+    "time": "Daytime",
+    "area": "Shibuya",
+    "perk": "Negotiating with shadows",
+    "needs": [
+      "palaces/castle"
+    ],
+    "ranks": {
+      "2": {
+        "needs": [
+          {
+            "item": "stats/kindness",
+            "atLeast": "2"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "yusuke",
+    "name": "Yusuke Kitagawa",
+    "arcana": "Emperor",
+    "time": "Daytime",
+    "area": "Shibuya",
+    "perk": "Copying skill cards",
+    "needs": [
+      "palaces/museum"
+    ],
+    "ranks": {
+      "6": {
+        "needs": [
+          {
+            "item": "stats/proficiency",
+            "atLeast": "4"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "makoto",
+    "name": "Makoto Niijima",
+    "arcana": "Priestess",
+    "time": "Daytime",
+    "area": "Shujin Academy",
+    "perk": "Seeing enemy details",
+    "needs": [
+      "palaces/bank",
+      {
+        "item": "stats/knowledge",
+        "atLeast": "3"
+      }
+    ],
+    "ranks": {
+      "6": {
+        "needs": [
+          {
+            "item": "stats/charm",
+            "atLeast": "5"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "sojiro",
+    "name": "Sojiro Sakura",
+    "arcana": "Hierophant",
+    "time": "Evening",
+    "area": "Yongen-Jaya",
+    "perk": "Brewing coffee and curry",
+    "ranks": {
+      "7": {
+        "needs": [
+          {
+            "item": "stats/kindness",
+            "atLeast": "5"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "takemi",
+    "name": "Tae Takemi",
+    "arcana": "Death",
+    "time": "Daytime",
+    "area": "Yongen-Jaya",
+    "perk": "Better medicine",
+    "ranks": {
+      "2": {
+        "needs": [
+          {
+            "item": "stats/guts",
+            "atLeast": "2"
+          }
+        ]
+      },
+      "7": {
+        "needs": [
+          "requests/medical-error"
+        ]
+      }
+    }
+  },
+  {
+    "id": "iwai",
+    "name": "Munehisa Iwai",
+    "arcana": "Hanged Man",
+    "time": "Evening",
+    "area": "Shibuya",
+    "perk": "Customising guns",
+    "needs": [
+      "palaces/castle",
+      {
+        "item": "stats/guts",
+        "atLeast": "4"
+      }
+    ]
+  },
+  {
+    "id": "kawakami",
+    "name": "Sadayo Kawakami",
+    "arcana": "Temperance",
+    "time": "Evening",
+    "area": "Yongen-Jaya",
+    "perk": "More free time",
+    "needs": [
+      {
+        "item": "stats/guts",
+        "atLeast": "3"
+      }
+    ],
+    "ranks": {
+      "MAX": {
+        "needs": [
+          "requests/maid"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mishima",
+    "name": "Yuuki Mishima",
+    "arcana": "Moon",
+    "time": "Evening",
+    "area": "Shibuya",
+    "perk": "More experience for the team",
+    "needs": [
+      "palaces/castle"
+    ]
+  },
+  {
+    "id": "yoshida",
+    "name": "Toranosuke Yoshida",
+    "arcana": "Sun",
+    "time": "Evening",
+    "area": "Shibuya",
+    "perk": "Better shadow bargains",
+    "needs": [
+      "palaces/castle"
+    ]
+  },
+  {
+    "id": "hifumi",
+    "name": "Hifumi Togo",
+    "arcana": "Star",
+    "time": "Evening",
+    "area": "Kanda",
+    "perk": "Swapping party members mid-battle",
+    "needs": [
+      {
+        "item": "stats/charm",
+        "atLeast": "3"
+      }
+    ]
+  }
+]

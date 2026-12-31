@@ -1,0 +1,27 @@
+[
+  {
+    "id": "knowledge",
+    "name": "Knowledge",
+    "raise": "Studying and answering in class"
+  },
+  {
+    "id": "guts",
+    "name": "Guts",
+    "raise": "Challenging meals and scary films"
+  },
+  {
+    "id": "proficiency",
+    "name": "Proficiency",
+    "raise": "Making infiltration tools"
+  },
+  {
+    "id": "kindness",
+    "name": "Kindness",
+    "raise": "Looking after the plant in your room"
+  },
+  {
+    "id": "charm",
+    "name": "Charm",
+    "raise": "Visiting the bathhouse"
+  }
+]

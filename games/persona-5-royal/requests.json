@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ex-boyfriend",
+    "name": "Beware of Clingy Ex-Boyfriend",
+    "rank": "D",
+    "reward": "Mementos opens up",
+    "needs": [
+      "palaces/castle"
+    ]
+  },
+  {
+    "id": "bullies",
+    "name": "Bullying the Bullies",
+    "rank": "C",
+    "reward": "Sample reward",
+    "needs": [
+      "requests/ex-boyfriend",
+      {
+        "item": "confidants/mishima",
+        "atLeast": "2"
+      }
+    ]
+  },
+  {
+    "id": "part-time",
+    "name": "Part-time Job, Full-time Hell",
+    "rank": "C",
+    "reward": "Sample reward",
+    "needs": [
+      "requests/ex-boyfriend",
+      {
+        "item": "confidants/mishima",
+        "atLeast": "3"
+      }
+    ]
+  },
+  {
+    "id": "medical-error",
+    "name": "The Doctor's Rival",
+    "rank": "B",
+    "reward": "Takemi's next rank",
+    "needs": [
+      "palaces/museum",
+      {
+        "item": "confidants/takemi",
+        "atLeast": "6"
+      }
+    ]
+  },
+  {
+    "id": "maid",
+    "name": "A Teacher's Double Shift",
+    "rank": "B",
+    "reward": "Kawakami's last rank",
+    "needs": [
+      "palaces/museum",
+      {
+        "item": "confidants/kawakami",
+        "atLeast": "9"
+      }
+    ]
+  },
+  {
+    "id": "big-score",
+    "name": "One Last Big Score",
+    "rank": "A",
+    "reward": "Sample reward",
+    "needs": [
+      "palaces/bank",
+      "requests/bullies",
+      "requests/part-time"
+    ]
+  }
+]

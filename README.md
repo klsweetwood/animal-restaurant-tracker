@@ -35,7 +35,7 @@ dashboard (format 1, one game) can still be imported.
 ### game.json
 
 - `format`: always `1`.
-- `id`, `name`, `theme.primary` (a colour).
+- `id`, `name`, and `theme`: see [Themes](#themes).
 - `images`: `{ "source": "fandom", "wiki": "name" }`. Leave it out to use full addresses.
 - `player`: numbers the player can enter, such as a star rating.
 - `lists`: each has `id`, `name`, `items` (its file), `checks` and `fields`, and optionally `title`, `description` and `ready`.
@@ -46,6 +46,21 @@ dashboard (format 1, one game) can still be imported.
   - `ready`: `{ "label": "Ready to Obtain" }` turns on the ready labels and filter.
   - `fields`: `type` is `text`, `number` or `choice`. Optional settings: `show` (`badge` or `none`), `filter`, `sort`, `options` (in order, each with an optional `tone` or `image`), `match` (`all`, `any`, `only`), `wildcard`, `emptyLabel`, `prefix`, `tone`.
   - Tones: `plain`, `slate`, `blue`, `purple`, `gold`, `pink`, `green`.
+
+### Themes
+
+`theme.primary` is the game's main colour. That alone is enough. For a full look of its own, add a stylesheet to the game's folder:
+
+```json
+"theme": { "primary": "#e60012", "css": "theme.css", "files": ["anton.woff2"] }
+```
+
+- `files` are the fonts and pictures the stylesheet uses, so they are saved for offline use too.
+- Put every rule inside `[data-theme="<id>"] { ... }`. Only `@font-face` goes outside. The app sets `data-theme` on the whole page while the game is open, and on the game's card and rows in the main dashboard.
+- Start with the colour variables at the top of `app.css`. Many themes need nothing else. For decoration on the open page only, nest under `&:root`.
+- Leave out the theme file and the game uses the app's own look, as Animal Restaurant does.
+
+`games/persona-5-royal/theme.css` is a full example. That game's entries are sample data, not checked against the game.
 
 ### Entries
 

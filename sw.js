@@ -16,7 +16,8 @@ async function saveEverything() {
   const { games } = await (await cache.match('./games/index.json')).json();
   await Promise.all(games.map(async id => {
     const game = await (await get(`./games/${id}/game.json`)).json();
-    await Promise.all(game.lists.map(l => get(`./games/${id}/${l.items}`)));
+    const files = [...game.lists.map(l => l.items), game.theme?.css, ...(game.theme?.files || [])].filter(Boolean);
+    await Promise.all(files.map(file => get(`./games/${id}/${file}`)));
   }));
 }
 

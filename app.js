@@ -29,11 +29,22 @@ async function getJson(path) {
   return res.json();
 }
 
+// A game can bring its own stylesheet. Every rule in it is limited to [data-theme="<id>"],
+// which is set on the whole page while the game is open, and on its card in the dashboard.
+// Without the file the game still works, in the app's own look.
+function loadThemeFile({ id, theme }) {
+  if (!theme?.css) return null;
+  return new Promise(done => {
+    document.head.append(h('link', { rel: 'stylesheet', href: `games/${id}/${theme.css}`, onload: done, onerror: done }));
+  });
+}
+
 // Only the game's description, which is enough to list it.
 async function loadInfo(id) {
   if (!infos.has(id)) {
     const game = await getJson(`games/${id}/game.json`);
     if (game.format !== 1) throw new Error(`${game.name || id} uses a data format this version does not know.`);
+    await loadThemeFile(game);
     infos.set(id, game);
   }
   return infos.get(id);
@@ -80,7 +91,7 @@ function wikiLink(item, game) {
     : h('span', { class: 'title' }, item.name);
 }
 
-function buildCard(item, { game, list, items, state, images, onTick }) {
+function buildCard(item, { game, list, items, state, images, pictures, onTick }) {
   const picture = (files, page, cls) => {
     const img = h('img', { class: cls, alt: '', referrerPolicy: 'no-referrer' });
     images.push({ img, files, page });
@@ -143,7 +154,7 @@ function buildCard(item, { game, list, items, state, images, onTick }) {
   const pill = list.ready && h('span', { class: 'pill', hidden: true });
   const node = h('article', { class: 'card' },
     !main.levels && h('label', { class: 'check' }, makeBox(main)),
-    h('div', { class: 'icon' }, picture(item.images || [], item.page, 'main')),
+    pictures && h('div', { class: 'icon' }, picture(item.images || [], item.page, 'main')),
     h('div', { class: 'body' },
       h('div', { class: 'title-row' },
         wikiLink(item, game),
@@ -280,13 +291,14 @@ function showList({ game, items }, list) {
   const state = loadState(game.id);
   const all = items[list.id];
   const images = [];
+  const pictures = all.some(i => i.images || i.page);
   const query = { search: '', sort: 'list', ready: '', fields: {}, modes: {}, checks: {} };
   const notice = h('div', { class: 'notice', role: 'status', hidden: true });
   const say = text => { notice.textContent = text; notice.hidden = !text; };
   const save = () => { if (!saveState(game.id, state)) say(SAVE_FAILED); };
 
   const cards = all.map(item => buildCard(item, {
-    game, list, items, state, images,
+    game, list, items, state, images, pictures,
     onTick(check, it, value) { setTick(state, list.id, check.id, it.id, value); save(); update(); },
   }));
   const byId = new Map(cards.map(c => [c.item.id, c]));
@@ -439,7 +451,8 @@ function percent(share) {
 
 const NEXT_SHOWN = 3;
 
-const theme = game => (game.theme?.primary ? `--primary: ${game.theme.primary}` : null);
+// Shows part of a page in a game's own look.
+const themed = (cls, { id, theme }) => ({ class: `${cls} themed`, 'data-theme': id, style: theme?.primary ? `--primary: ${theme.primary}` : null });
 const bar = share => h('span', { class: 'bar', 'aria-hidden': 'true' }, h('span', { style: `width: ${share * 100}%` }));
 
 // Names a button so that change() can find it again.
@@ -492,7 +505,7 @@ async function showDashboard() {
     const state = loadState(game.id);
     const share = completion(game, items, state);
     const next = whatNext(game, items, state).slice(0, NEXT_SHOWN);
-    return h('article', { class: 'game themed', style: theme(game) },
+    return h('article', themed('game', game),
       h('div', { class: 'game-top' }, h('h3', {}, h('a', { href: link(game.id) }, game.name)), pin(game)),
       h('div', { class: 'done' }, h('b', {}, percent(share)), ' complete', bar(share)),
       h('ul', { class: 'stats' }, pagesOf(game).filter(l => l.id !== 'next').map(l => {
@@ -506,13 +519,13 @@ async function showDashboard() {
 
   function gameRow({ game, items }) {
     const share = completion(game, items, loadState(game.id));
-    return h('article', { class: 'game-row themed', style: theme(game) },
+    return h('article', themed('game-row', game),
       h('h3', {}, h('a', { href: link(game.id) }, game.name)), bar(share), h('b', {}, percent(share)), pin(game));
   }
 
   function anyGameRow(game) {
     const added = isMine(settings, game.id);
-    return h('div', { class: 'game-row themed', style: theme(game) },
+    return h('div', themed('game-row', game),
       h('h3', {}, h('a', { href: link(game.id) }, game.name)),
       h('span', { class: 'lists' }, game.lists.map(l => l.name).join(', ')),
       keyed(`mine-${game.id}`, h('button', {
@@ -616,10 +629,15 @@ function setHeader(game, pageId) {
 // The menu's own content covers it, so a click on the dialog itself is on the backdrop.
 menu.addEventListener('click', e => { if (e.target === menu) menu.close(); });
 
-function applyTheme(theme) {
-  const style = document.documentElement.style;
-  if (theme?.primary) style.setProperty('--primary', theme.primary);
-  else style.removeProperty('--primary');
+// Shows the whole page in a game's look, or the app's own when there is no game.
+function applyTheme(game) {
+  const page = document.documentElement;
+  if (game) page.dataset.theme = game.id;
+  else delete page.dataset.theme;
+  if (game?.theme?.primary) page.style.setProperty('--primary', game.theme.primary);
+  else page.style.removeProperty('--primary');
+  // Phones colour their status bar to match the header.
+  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.querySelector('.site')).backgroundColor;
 }
 
 let visit = 0;
@@ -635,7 +653,7 @@ async function route() {
     }
     const data = await loadGame(gameId);
     if (mine !== visit) return;
-    applyTheme(data.game.theme);
+    applyTheme(data.game);
     const list = data.game.lists.find(l => l.id === listId);
     setHeader(data.game, listId === 'next' ? 'next' : list?.id);
     if (listId === 'next') showNext(data);
@@ -645,6 +663,7 @@ async function route() {
   } catch (error) {
     if (mine !== visit) return;
     setHeader(null);
+    applyTheme(null);
     root.replaceChildren(h('p', { class: 'none', role: 'alert' }, error.message, ' ', h('a', { href: '#/' }, 'Go to the dashboard')));
   }
 }

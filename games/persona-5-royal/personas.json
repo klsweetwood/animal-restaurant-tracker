@@ -1,0 +1,129 @@
+[
+  {
+    "id": "arsene",
+    "name": "Arsène",
+    "arcana": "Fool",
+    "level": 1,
+    "weak": [
+      "Ice",
+      "Bless"
+    ]
+  },
+  {
+    "id": "pixie",
+    "name": "Pixie",
+    "arcana": "Lovers",
+    "level": 2,
+    "weak": [
+      "Gun",
+      "Ice",
+      "Curse"
+    ]
+  },
+  {
+    "id": "jack-o-lantern",
+    "name": "Jack-o'-Lantern",
+    "arcana": "Magician",
+    "level": 2,
+    "weak": [
+      "Gun",
+      "Ice",
+      "Wind"
+    ]
+  },
+  {
+    "id": "mandrake",
+    "name": "Mandrake",
+    "arcana": "Death",
+    "level": 3,
+    "weak": [
+      "Fire"
+    ]
+  },
+  {
+    "id": "bicorn",
+    "name": "Bicorn",
+    "arcana": "Hermit",
+    "level": 4,
+    "weak": [
+      "Wind"
+    ]
+  },
+  {
+    "id": "incubus",
+    "name": "Incubus",
+    "arcana": "Devil",
+    "level": 5,
+    "weak": [
+      "Gun",
+      "Bless"
+    ]
+  },
+  {
+    "id": "silky",
+    "name": "Silky",
+    "arcana": "Priestess",
+    "level": 6,
+    "weak": [
+      "Fire",
+      "Elec"
+    ]
+  },
+  {
+    "id": "kelpie",
+    "name": "Kelpie",
+    "arcana": "Strength",
+    "level": 6,
+    "weak": [
+      "Elec"
+    ]
+  },
+  {
+    "id": "berith",
+    "name": "Berith",
+    "arcana": "Hierophant",
+    "level": 9,
+    "weak": [
+      "Ice"
+    ]
+  },
+  {
+    "id": "slime",
+    "name": "Slime",
+    "arcana": "Chariot",
+    "level": 10,
+    "weak": [
+      "Fire",
+      "Wind"
+    ]
+  },
+  {
+    "id": "jack-frost",
+    "name": "Jack Frost",
+    "arcana": "Magician",
+    "level": 11,
+    "weak": [
+      "Fire"
+    ]
+  },
+  {
+    "id": "eligor",
+    "name": "Eligor",
+    "arcana": "Emperor",
+    "level": 16,
+    "weak": [
+      "Ice",
+      "Elec"
+    ]
+  },
+  {
+    "id": "high-pixie",
+    "name": "High Pixie",
+    "arcana": "Fool",
+    "level": 16,
+    "weak": [
+      "Gun",
+      "Curse"
+    ]
+  }
+]

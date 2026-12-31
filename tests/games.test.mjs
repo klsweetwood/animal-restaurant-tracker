@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { checkGame, completion, progress, readiness, visibleItems, whatNext } from '../engine.js';
 import { checkProgress, cleanSettings, makeBackup, movePage, readBackup, sortGames, sortPages } from '../progress.js';
 
@@ -143,4 +143,21 @@ test('what next: biggest blockers first, following chains', () => {
   assert.deepEqual(next(later), ['b.have:1:ready', 'self.have:0:ready']);
   later.player.level = 5;
   assert.deepEqual(next(later), ['b.have:1:ready', 's.raise:1:ready', 'self.have:0:ready']);
+});
+
+test('theme files exist and only style their own game', () => {
+  for (const id of read('index.json').games) {
+    const { theme } = read(`${id}/game.json`);
+    for (const file of theme?.files || []) assert.ok(existsSync(new URL(`../games/${id}/${file}`, import.meta.url)), file);
+    if (!theme?.css) continue;
+    const css = readFileSync(new URL(`../games/${id}/${theme.css}`, import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+    let depth = 0;
+    let rule = '';
+    for (const c of css) {
+      if (c === '{' && depth++ === 0) assert.ok(['@font-face', `[data-theme="${id}"]`].includes(rule.trim()), `${id}: "${rule.trim()}" is not limited to this game`);
+      if (depth === 0) rule += c;
+      if (c === '}' && --depth === 0) rule = '';
+    }
+    assert.equal(depth, 0);
+  }
 });
