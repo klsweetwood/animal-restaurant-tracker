@@ -144,6 +144,22 @@ export function checkProgress(data, game, itemsByList) {
   return { state, count, skipped };
 }
 
+// Both sets of progress together. The higher level wins, and numbers the player has
+// already entered stay as they are.
+export function mergeProgress(state, added, game) {
+  const merged = { ticks: structuredClone(state.ticks), player: { ...added.player, ...state.player } };
+  for (const [listId, checks] of Object.entries(added.ticks)) {
+    for (const [checkId, ticks] of Object.entries(checks)) {
+      const levels = levelsOf(game.lists.find(l => l.id === listId).checks.find(c => c.id === checkId));
+      for (const [itemId, value] of Object.entries(ticks)) {
+        const have = merged.ticks[listId]?.[checkId]?.[itemId];
+        if (!have || (levels && levels.indexOf(value) > levels.indexOf(have))) setTick(merged, listId, checkId, itemId, value);
+      }
+    }
+  }
+  return merged;
+}
+
 // Saves everything from a backup, or nothing if the browser refuses part of it.
 export function saveBackup(states, settings) {
   const wanted = Object.entries(states).map(([id, state]) => [KEY(id), state]);

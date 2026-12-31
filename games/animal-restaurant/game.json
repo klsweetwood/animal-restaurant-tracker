@@ -343,6 +343,101 @@
       ]
     },
     {
+      "id": "recipes",
+      "name": "Recipes",
+      "description": "Freshly Made and Buffet recipes, what they cost and what they need",
+      "items": "recipes.json",
+      "checks": [
+        {
+          "id": "have",
+          "label": "Learned"
+        }
+      ],
+      "ready": {
+        "label": "Ready to learn"
+      },
+      "fields": [
+        {
+          "id": "kind",
+          "label": "Kind",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "sort": true,
+          "options": [
+            {
+              "value": "Freshly Made",
+              "tone": "green"
+            },
+            {
+              "value": "Buffet",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "id": "limited",
+          "label": "Limited dish",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "tone": "purple",
+          "emptyLabel": "Not limited"
+        },
+        {
+          "id": "confirmed",
+          "label": "Checked",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "tone": "slate",
+          "emptyLabel": "Seen in the game"
+        },
+        {
+          "id": "rating",
+          "label": "Rating",
+          "type": "number",
+          "show": "none",
+          "sort": true
+        },
+        {
+          "id": "price",
+          "label": "Price",
+          "type": "text"
+        },
+        {
+          "id": "earnings",
+          "label": "Earnings",
+          "type": "text"
+        },
+        {
+          "id": "raises",
+          "label": "Price raises",
+          "type": "text"
+        },
+        {
+          "id": "time",
+          "label": "Cook time",
+          "type": "text"
+        },
+        {
+          "id": "effect",
+          "label": "Effect",
+          "type": "text"
+        },
+        {
+          "id": "customers",
+          "label": "Customers who want it",
+          "type": "text"
+        },
+        {
+          "id": "note",
+          "label": "Sources differ",
+          "type": "text"
+        }
+      ]
+    },
+    {
       "id": "takeout-foods",
       "name": "Takeout Foods",
       "description": "The class of each takeout food, and what the next one takes",

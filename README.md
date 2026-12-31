@@ -25,6 +25,7 @@ The completion percentage counts every tick in every list equally; something wit
 
 A backup file (format 2) holds every game's progress and the settings. Files from before the
 dashboard (format 1, one game) can still be imported.
+Importing can replace the saved progress or add to it. Adding keeps every tick, the higher of two levels, and the dashboard settings.
 
 ## Adding a game
 
