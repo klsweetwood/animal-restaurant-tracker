@@ -1,0 +1,50 @@
+# Game tracker
+
+An installable checklist app that works offline. The app knows nothing about any
+particular game: each game is a folder of data files in `games/`. Animal Restaurant is the first.
+
+| File | What it does |
+| --- | --- |
+| `index.html`, `app.js`, `app.css` | The pages |
+| `engine.js` | Filters, sorting, "ready" rules, data checks |
+| `progress.js` | Saved progress and backup files |
+| `images.js` | Finds pictures, including on Fandom wikis |
+| `sw.js` | Offline use |
+| `letters.html`, `customers.html` | Forward old bookmarks |
+| `reference/` | Source spreadsheets, not published |
+
+To run it, serve the folder (`python3 -m http.server`) and open it in a browser.
+To check the code and every game's data, run `node --test tests/*.test.mjs`.
+
+## Adding a game
+
+1. Make a folder `games/<id>/` with a `game.json` and one file of entries per list.
+2. Add the id to `games/index.json`.
+3. Run the check above. It names any entry with a mistake.
+
+### game.json
+
+- `format`: always `1`.
+- `id`, `name`, `theme.primary` (a colour).
+- `images`: `{ "source": "fandom", "wiki": "name" }`. Leave it out to use full addresses.
+- `player`: numbers the player can enter, such as a star rating.
+- `lists`: each has `id`, `name`, `items` (its file), `checks` and `fields`, and optionally `title`, `description` and `ready`.
+  - `checks`: the ticks. The first is the main one. `onlyWith` limits a tick to entries that have that field.
+    For something that goes up in steps, add `levels`: a list, lowest first (`["D", "C", "B", "A", "S"]`), or a range (`{ "from": 0, "to": 24 }`). Optional with it: `levelPrefix` (`"Level "`), `noneLabel`, `haveLabel`, and `nextField`, the entry field that says what each level takes: `{ "C": { "needs": [], "needsText": "", "cost": "1,000 cod" } }`. A level is saved by name, so never rename one.
+  - A second tick is taken to come after the main one, unless the entry lists it in its own `needs`.
+  - `unconfirmed`: fields that are requirements the app cannot check, so the entry says "Check requirements".
+  - `ready`: `{ "label": "Ready to Obtain" }` turns on the ready labels and filter.
+  - `fields`: `type` is `text`, `number` or `choice`. Optional settings: `show` (`badge` or `none`), `filter`, `sort`, `options` (in order, each with an optional `tone` or `image`), `match` (`all`, `any`, `only`), `wildcard`, `emptyLabel`, `prefix`, `tone`.
+  - Tones: `plain`, `slate`, `blue`, `purple`, `gold`, `pink`, `green`.
+
+### Entries
+
+Each entry needs an `id` and a `name`. **Never change an `id`**, because progress is saved under it.
+The name can be corrected freely, and entries can be added or reordered.
+
+- `page`: its wiki page. `images`: picture names to try, in order.
+- `needs`: rules the app can check: `"letters/some-id"`, `"customers/some-id#order"` for a second tick, `{ "player": "rating", "atLeast": 6800 }`, or `{ "item": "staff/some-id", "atLeast": "9" }` for a level.
+- `needsText`: requirements the app can only show.
+
+The "What next" page is worked out from `needs`: everything obtainable now, ordered by how many
+other entries it holds up, directly or further along. The more complete the `needs`, the better the list.
