@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-import { checkGame, progress, readiness, visibleItems, whatNext } from '../engine.js';
-import { makeBackup, readBackup } from '../progress.js';
+import { existsSync, readFileSync } from 'node:fs';
+import { checkGame, completion, progress, readiness, visibleItems, whatNext } from '../engine.js';
+import { checkProgress, cleanSettings, makeBackup, movePage, readBackup, sortGames, sortPages } from '../progress.js';
 
 const read = path => JSON.parse(readFileSync(new URL(`../games/${path}`, import.meta.url)));
 
@@ -30,6 +30,7 @@ const items = {
   people: [{ id: 'ann', name: 'Ann', gift: 'Hat' }, { id: 'bob', name: 'Bob' }],
 };
 const [fish, people] = game.lists;
+const restore = (state, g = game, all = items) => checkProgress(readBackup(makeBackup({ farm: state }, cleanSettings(null))).games.farm, g, all);
 const show = (list, query, state = { ticks: {}, player: {} }) => visibleItems({ game, list, items: items[list.id], state, query, searchText: i => i.name.toLowerCase() }).map(i => i.id);
 
 test('ready rules use other lists, player numbers and unknowns', () => {
@@ -59,12 +60,43 @@ test('data mistakes are named', () => {
 
 test('backups restore exactly and reject the wrong file', () => {
   const state = { ticks: { fish: { caught: { cod: true } }, people: { gift: { ann: true } } }, player: { level: 7 } };
-  assert.deepEqual(readBackup(makeBackup('farm', state), game, items).state, state);
-  const extra = readBackup(makeBackup('farm', { ticks: { fish: { caught: { gone: true, eel: true } }, moon: { x: { y: true } } }, player: {} }), game, items);
+  assert.deepEqual(restore(state).state, state);
+  const extra = restore({ ticks: { fish: { caught: { gone: true, eel: true } }, moon: { x: { y: true } } }, player: {} });
   assert.deepEqual([extra.count, extra.skipped], [1, 2]);
-  assert.throws(() => readBackup('hello', game, items), /not a tracker backup/);
-  assert.throws(() => readBackup('null', game, items), /not a tracker backup/);
-  assert.throws(() => readBackup(makeBackup('other', state), game, items), /different game/);
+  assert.throws(() => readBackup('hello'), /not a tracker backup/);
+  assert.throws(() => readBackup('null'), /not a tracker backup/);
+  assert.throws(() => readBackup('{"type":"game-tracker-backup","format":3}'), /newer version/);
+  const old = readBackup(JSON.stringify({ type: 'game-tracker-backup', format: 1, game: 'farm', ...state }));
+  assert.equal(old.settings, null);
+  assert.deepEqual(checkProgress(old.games.farm, game, items).state, state);
+});
+
+test('settings: kept in backups, cleaned, and used to order games', () => {
+  const settings = { view: 'list', mine: { farm: true, moon: false }, pinned: ['moon'], pages: { farm: { order: ['b', 'a'], pinned: ['a'] } } };
+  assert.deepEqual(readBackup(makeBackup({}, settings)).settings, settings);
+  assert.deepEqual(cleanSettings({ view: 'x', mine: { a: 1 }, pinned: [2, 'a', 'a'], pages: { farm: null } }), { view: 'cards', mine: {}, pinned: ['a'], pages: { farm: { order: [], pinned: [] } } });
+  const games = [{ id: 'zoo', name: 'Zoo' }, { id: 'farm', name: 'Farm' }, { id: 'moon', name: 'Moon' }];
+  assert.deepEqual(sortGames(games, settings).map(g => g.id), ['moon', 'farm', 'zoo']);
+});
+
+test('pages: pinned first, moved within their group, new ones last', () => {
+  const pages = ['a', 'b', 'c', 'd'].map(id => ({ id }));
+  const order = prefs => sortPages(pages, prefs).map(p => p.id).join('');
+  assert.equal(order(undefined), 'abcd');
+  assert.equal(order({ order: ['c', 'a', 'gone'], pinned: ['d'] }), 'dcab');
+  assert.deepEqual(movePage(pages, undefined, 'b', -1), ['b', 'a', 'c', 'd']);
+  assert.equal(movePage(pages, undefined, 'a', -1), null);
+  assert.equal(movePage(pages, { order: [], pinned: ['d'] }, 'a', -1), null);
+  assert.equal(movePage(pages, { order: [], pinned: ['d'] }, 'd', 1), null);
+});
+
+test('completion counts every tick equally and levels by how far up they are', () => {
+  const g = { ...game, lists: [people, { id: 'staff', checks: [{ id: 'raise', label: 'Raise', levels: ['1', '2', '3', '4'] }] }] };
+  const all = { people: items.people, staff: [{ id: 's', name: 's' }] };
+  const share = (met, raise) => completion(g, all, { ticks: { people: { met, gift: met }, staff: { raise } } });
+  assert.equal(share({}, {}), 0);
+  assert.equal(share({ bob: true }, { s: '2' }), 1.5 / 4);
+  assert.equal(share({ ann: true, bob: true }, { s: '4' }), 1);
 });
 
 test('levels: filters, progress, needs and backups', () => {
@@ -87,8 +119,8 @@ test('levels: filters, progress, needs and backups', () => {
   assert.equal(readiness(all.jobs[0], jobs, g, at({ a: '2' })), 'blocked');
   assert.equal(readiness(all.jobs[0], jobs, g, at({})), 'blocked');
   assert.equal(checkGame(g, { ...all, jobs: [{ id: 'j', name: 'j', needs: [{ item: 'staff/a', atLeast: '13' }] }] }).length, 1);
-  assert.deepEqual(readBackup(makeBackup('farm', state), g, all).state, state);
-  assert.deepEqual(readBackup(makeBackup('farm', at({ a: '99', b: true, c: '3' })), g, all).skipped, 2);
+  assert.deepEqual(restore(state, g, all).state, state);
+  assert.deepEqual(restore(at({ a: '99', b: true, c: '3' }), g, all).skipped, 2);
 });
 
 test('what next: biggest blockers first, following chains', () => {
@@ -111,4 +143,21 @@ test('what next: biggest blockers first, following chains', () => {
   assert.deepEqual(next(later), ['b.have:1:ready', 'self.have:0:ready']);
   later.player.level = 5;
   assert.deepEqual(next(later), ['b.have:1:ready', 's.raise:1:ready', 'self.have:0:ready']);
+});
+
+test('theme files exist and only style their own game', () => {
+  for (const id of read('index.json').games) {
+    const { theme } = read(`${id}/game.json`);
+    for (const file of theme?.files || []) assert.ok(existsSync(new URL(`../games/${id}/${file}`, import.meta.url)), file);
+    if (!theme?.css) continue;
+    const css = readFileSync(new URL(`../games/${id}/${theme.css}`, import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+    let depth = 0;
+    let rule = '';
+    for (const c of css) {
+      if (c === '{' && depth++ === 0) assert.ok(['@font-face', `[data-theme="${id}"]`].includes(rule.trim()), `${id}: "${rule.trim()}" is not limited to this game`);
+      if (depth === 0) rule += c;
+      if (c === '}' && --depth === 0) rule = '';
+    }
+    assert.equal(depth, 0);
+  }
 });

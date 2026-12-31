@@ -1,0 +1,29 @@
+[
+  {
+    "id": "castle",
+    "name": "Castle of Lust",
+    "sin": "Lust",
+    "ruler": "Suguru Kamoshida",
+    "area": "Shujin Academy"
+  },
+  {
+    "id": "museum",
+    "name": "Museum of Vanity",
+    "sin": "Vanity",
+    "ruler": "Ichiryusai Madarame",
+    "area": "Shibuya",
+    "needs": [
+      "palaces/castle"
+    ]
+  },
+  {
+    "id": "bank",
+    "name": "Bank of Gluttony",
+    "sin": "Gluttony",
+    "ruler": "Junya Kaneshiro",
+    "area": "Shibuya",
+    "needs": [
+      "palaces/museum"
+    ]
+  }
+]

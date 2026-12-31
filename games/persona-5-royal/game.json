@@ -1,0 +1,248 @@
+{
+  "format": 1,
+  "id": "persona-5-royal",
+  "name": "Persona 5 Royal",
+  "theme": {
+    "primary": "#e60012",
+    "css": "theme.css",
+    "files": [
+      "anton.woff2"
+    ]
+  },
+  "lists": [
+    {
+      "id": "confidants",
+      "name": "Confidants",
+      "description": "Sample data, not checked. The rank of each confidant, and what the next one takes",
+      "items": "confidants.json",
+      "checks": [
+        {
+          "id": "rank",
+          "label": "Rank",
+          "levels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "MAX"
+          ],
+          "levelPrefix": "Rank ",
+          "noneLabel": "Not met",
+          "haveLabel": "Met",
+          "nextField": "ranks"
+        }
+      ],
+      "fields": [
+        {
+          "id": "arcana",
+          "label": "Arcana",
+          "type": "choice",
+          "show": "badge",
+          "sort": true,
+          "tone": "gold"
+        },
+        {
+          "id": "time",
+          "label": "Time",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "options": [
+            {
+              "value": "Story",
+              "tone": "plain"
+            },
+            {
+              "value": "Daytime",
+              "tone": "blue"
+            },
+            {
+              "value": "Evening",
+              "tone": "purple"
+            }
+          ]
+        },
+        {
+          "id": "area",
+          "label": "Area",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "tone": "slate"
+        },
+        {
+          "id": "perk",
+          "label": "Helps with",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "stats",
+      "name": "Social Stats",
+      "description": "Sample data, not checked. Each stat goes up to 5",
+      "items": "stats.json",
+      "checks": [
+        {
+          "id": "level",
+          "label": "Level",
+          "levels": {
+            "from": 1,
+            "to": 5
+          },
+          "levelPrefix": "Level ",
+          "noneLabel": "Not started",
+          "haveLabel": "Started"
+        }
+      ],
+      "fields": [
+        {
+          "id": "raise",
+          "label": "Raise it by",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "palaces",
+      "name": "Palaces",
+      "description": "Sample data, not checked. Steal every treasure",
+      "items": "palaces.json",
+      "checks": [
+        {
+          "id": "have",
+          "label": "Treasure stolen"
+        }
+      ],
+      "ready": {
+        "label": "Ready to infiltrate"
+      },
+      "fields": [
+        {
+          "id": "sin",
+          "label": "Sin",
+          "type": "choice",
+          "show": "badge",
+          "tone": "pink"
+        },
+        {
+          "id": "ruler",
+          "label": "Ruler",
+          "type": "text"
+        },
+        {
+          "id": "area",
+          "label": "Area",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "requests",
+      "name": "Mementos Requests",
+      "description": "Sample data, not checked. Changes of heart, one at a time",
+      "items": "requests.json",
+      "checks": [
+        {
+          "id": "have",
+          "label": "Completed"
+        }
+      ],
+      "ready": {
+        "label": "Ready to take on"
+      },
+      "fields": [
+        {
+          "id": "rank",
+          "label": "Difficulty",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "sort": true,
+          "options": [
+            {
+              "value": "D",
+              "tone": "slate"
+            },
+            {
+              "value": "C",
+              "tone": "blue"
+            },
+            {
+              "value": "B",
+              "tone": "purple"
+            },
+            {
+              "value": "A",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "id": "reward",
+          "label": "Reward",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "personas",
+      "name": "Personas",
+      "description": "Sample data, not checked. Fill the compendium",
+      "items": "personas.json",
+      "checks": [
+        {
+          "id": "have",
+          "label": "Registered"
+        }
+      ],
+      "fields": [
+        {
+          "id": "arcana",
+          "label": "Arcana",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "sort": true,
+          "tone": "gold"
+        },
+        {
+          "id": "level",
+          "label": "Level",
+          "type": "number",
+          "show": "badge",
+          "prefix": "Lv ",
+          "sort": true,
+          "tone": "slate"
+        },
+        {
+          "id": "weak",
+          "label": "Weak to",
+          "type": "choice",
+          "filter": true,
+          "match": [
+            "any",
+            "all"
+          ],
+          "options": [
+            "Phys",
+            "Gun",
+            "Fire",
+            "Ice",
+            "Elec",
+            "Wind",
+            "Psy",
+            "Nuke",
+            "Bless",
+            "Curse"
+          ]
+        }
+      ]
+    }
+  ]
+}

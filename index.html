@@ -4,16 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#d97742">
+  <meta name="theme-color" content="#3a2e25">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="AR Tracker">
+  <meta name="apple-mobile-web-app-title" content="Game tracker">
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./icon.svg">
   <link rel="stylesheet" href="./app.css">
-  <title>Tracker</title>
+  <title>Game tracker</title>
 </head>
 <body>
+  <header class="site"><div>
+    <a class="logo" href="#/" aria-label="Game tracker: all games"><img class="loaded" src="./icon.svg" alt="" width="36" height="36"></a>
+    <a id="site-title" href="#/">Game tracker</a>
+    <button type="button" id="install" hidden>Install App</button>
+    <button type="button" id="menu-button" aria-haspopup="dialog" hidden>☰ Menu</button>
+  </div></header>
+  <dialog id="menu" aria-label="Pages"></dialog>
   <main id="app"><p class="none">Loading...</p></main>
   <script type="module" src="./app.js"></script>
 </body>

@@ -1,6 +1,6 @@
 // Keeps the app and every game's data available offline. Saved copies are used
 // straight away and refreshed in the background, so changes show on the next visit.
-const SHELL_CACHE = 'tracker-shell-v1';
+const SHELL_CACHE = 'tracker-shell-v2';
 const IMAGE_CACHE = 'tracker-images-v1';
 const SHELL = ['./', './index.html', './app.css', './app.js', './engine.js', './images.js', './progress.js', './manifest.json', './icon.svg', './letters.html', './customers.html', './games/index.json'];
 
@@ -16,7 +16,8 @@ async function saveEverything() {
   const { games } = await (await cache.match('./games/index.json')).json();
   await Promise.all(games.map(async id => {
     const game = await (await get(`./games/${id}/game.json`)).json();
-    await Promise.all(game.lists.map(l => get(`./games/${id}/${l.items}`)));
+    const files = [...game.lists.map(l => l.items), game.theme?.css, ...(game.theme?.files || [])].filter(Boolean);
+    await Promise.all(files.map(file => get(`./games/${id}/${file}`)));
   }));
 }
 

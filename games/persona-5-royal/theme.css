@@ -1,0 +1,79 @@
+/* Red, black and white, with slanted shapes and cut-out lettering. All drawn in CSS. */
+@font-face { font-family: Anton; src: url("anton.woff2") format("woff2"); font-display: swap; }
+
+[data-theme="persona-5-royal"] {
+  --bg: #b8000f; --card: #0d0d0d; --field: #000; --slot: #000; --text: #fff; --muted: #c4c0c0;
+  --border: #4a4646; --stripe: #1a1818; --soft: #353131; --done: #260508; --done-text: #b9a9aa;
+  --primary-dark: var(--primary); --link: #fff; --site: #000; --on-site: #fff;
+  --good: #000; --good-bg: #fff; --good-border: #fff;
+  --warn: #000; --warn-bg: #ffe14d; --warn-border: #ffe14d;
+  --display: Anton, Impact, "Arial Narrow Bold", sans-serif;
+  --dots: radial-gradient(circle, rgb(0 0 0 / 0.16) 28%, transparent 32%) 0 0 / 11px 11px;
+  color-scheme: dark;
+
+  /* The page */
+  &:root body { background: var(--dots), repeating-linear-gradient(112deg, var(--bg) 0 150px, #8f000c 150px 190px, #d10011 190px 330px); }
+  & .site { border-bottom: 4px solid var(--primary); }
+  & #site-title { font-family: var(--display); font-weight: 400; font-size: 1.4rem; font-style: italic; letter-spacing: 0.04em; text-transform: uppercase; }
+  & #app { border: 3px solid #000; border-radius: 0; box-shadow: 0 0 0 3px #fff, 9px 11px 0 3px #000; }
+
+  /* Lettering. The first letter of each heading is a cut-out. */
+  & h1, & h2, & h3, & .title, & .menu-head b { font-family: var(--display); font-weight: 400; letter-spacing: 0.035em; line-height: 1.35; }
+  & h1, & h2 { text-transform: uppercase; font-style: italic; }
+  & h1 { font-size: 2.1rem; }
+  & h2 { font-size: 1.45rem; }
+  & h3 { font-size: 1.15rem; }
+  & .title { font-size: 1.12rem; }
+  & h1::first-letter { padding: 0 0.16em; background: #fff; color: #000; }
+  & h2::first-letter { padding: 0 0.16em; background: var(--primary); color: #fff; }
+  & .page-head { padding-bottom: 2.3rem; background: var(--dots), var(--primary); clip-path: polygon(0 0, 100% 0, 100% calc(100% - 1.4rem), 62% 100%, 58% calc(100% - 0.8rem), 0 calc(100% - 0.2rem)); }
+  & .page-head h1 { rotate: -2deg; transform-origin: left; }
+  & .progress span { border-radius: 0; background: #000; color: #fff; transform: skewX(-10deg); }
+
+  /* Buttons and boxes */
+  & button { border: 2px solid #fff; border-radius: 0; background: #fff; color: #000; font-weight: 700; transform: skewX(-8deg); }
+  & button:hover:not(:disabled) { background: var(--primary); color: #fff; }
+  & select, & input[type="search"], & input[type="number"] { border: 2px solid #8b8585; border-radius: 0; }
+  & .views button { background: #000; color: #fff; }
+  & .views [aria-pressed="true"], & dialog .main { background: var(--primary); color: #fff; }
+  & .pin[aria-pressed="false"] { background: #000; color: #fff; }
+  & .pin[aria-pressed="true"] { background: var(--warn-bg); border-color: var(--warn-border); color: #000; }
+  & :focus-visible, & .chip:has(:focus-visible) { outline: 3px solid #ffe14d; outline-offset: 2px; }
+  & input[type="checkbox"]:not(.chip input) { appearance: none; display: grid; place-items: center; width: 24px; height: 24px; border: 2px solid #fff; background: #000; transform: skewX(-8deg); }
+  & input[type="checkbox"]:not(.chip input):checked { background: var(--primary); }
+  & input[type="checkbox"]:not(.chip input):checked::before { content: "★"; color: #fff; font-size: 16px; line-height: 1; }
+  & .badge, & .pill, & .slot, & .need, & .chip, & .chips, & .icon, & .game, & .game-list, & dialog { border-radius: 0; }
+  & .chip:has(:checked) { background: var(--primary); color: #fff; }
+  & .pill { transform: skewX(-10deg) rotate(-2deg); }
+
+  /* Labels, dark versions */
+  & .tone-plain { background: #353131; color: #fff; }
+  & .tone-slate { background: #2b3038; color: #d5dce6; }
+  & .tone-blue { background: #0b3350; color: #b5e2ff; }
+  & .tone-purple { background: #39215f; color: #e0d0ff; }
+  & .tone-gold { background: #fff; color: #000; }
+  & .tone-pink { background: #6d0a2c; color: #ffd3e0; }
+  & .tone-green { background: #0d3b28; color: #b9f0d5; }
+
+  /* Entries */
+  & .card.completed { box-shadow: inset 6px 0 0 var(--primary); }
+  & .card.completed .title { text-decoration: none; }
+  & .need.met { background: #fff; }
+
+  /* Progress bars */
+  & .bar { height: 11px; border-radius: 0; transform: skewX(-24deg); }
+
+  /* The slide-out menu */
+  & #menu { background: var(--dots), var(--primary); }
+  & .menu-head { background: #000; border: 0; }
+  & #menu nav a { margin: 0.3rem 0.4rem; padding: 0.45rem 0.8rem; border-radius: 0; color: #fff; font-family: var(--display); font-size: 1.35rem; font-style: italic; font-weight: 400; letter-spacing: 0.04em; text-transform: uppercase; }
+  & #menu nav a:nth-child(odd) { rotate: -1.5deg; }
+  & #menu nav a:nth-child(even) { rotate: 1deg; }
+  & #menu nav a:hover { background: #000; }
+  & #menu nav a[aria-current] { background: #fff; color: #000; }
+
+  /* On the main dashboard, next to other games */
+  &.game { border: 3px solid #000; border-top: 12px solid var(--primary); border-radius: 0; background: linear-gradient(115deg, transparent 72%, rgb(230 0 18 / 0.28) 72.2%), var(--card); }
+  &.game h3, &.game-row h3 { font-style: italic; text-transform: uppercase; }
+  &.game h3 { font-size: 1.4rem; }
+}
