@@ -154,7 +154,7 @@ function buildCard(item, { game, list, items, state, images, pictures, onTick })
   const pill = list.ready && h('span', { class: 'pill', hidden: true });
   const node = h('article', { class: 'card' },
     !main.levels && h('label', { class: 'check' }, makeBox(main)),
-    pictures && h('div', { class: 'icon' }, picture(item.images || [], item.page, 'main')),
+    pictures && h('div', { class: 'icon' }, picture(item.images || [], item.page?.includes('#') ? null : item.page, 'main')),
     h('div', { class: 'body' },
       h('div', { class: 'title-row' },
         wikiLink(item, game),
@@ -163,8 +163,6 @@ function buildCard(item, { game, list, items, state, images, pictures, onTick })
       main.levels && makeLevels(main),
       details));
   node.dataset.id = item.id;
-
-  const text = [item.name, ...badges.map(b => b.textContent), ...details.filter(d => d.className === 'detail').map(d => d.textContent)].join(' ').toLowerCase();
 
   function refresh() {
     const value = check => valueOf(state.ticks, list.id, item.id, check.id);
@@ -183,7 +181,21 @@ function buildCard(item, { game, list, items, state, images, pictures, onTick })
       pill.textContent = status === 'ready' ? list.ready.label : 'Check requirements';
     }
   }
-  return { item, node, text, refresh };
+  return { item, node, refresh };
+}
+
+// Everything an entry's card says, for searching without building the card.
+function cardText(item, { game, list, items }) {
+  const parts = [item.name];
+  for (const field of list.fields) {
+    const raw = [].concat(item[field.id] ?? []);
+    if (!raw.length || field.show === 'none') continue;
+    const words = raw.map(v => (v === field.wildcard ? 'Any' : typeof v === 'number' ? v.toLocaleString('en') : v));
+    parts.push(field.show === 'badge' ? words.map(w => (field.prefix || '') + w).join(' ') : `${field.label}: ${words.join(' ')}`);
+  }
+  const needs = (item.needs || []).map(need => describeNeed(need, game, items));
+  if (needs.length || item.needsText) parts.push('Needs:', ...needs, item.needsText || '');
+  return parts.join(' ').toLowerCase();
 }
 
 function select(label, choices, onchange) {
@@ -211,12 +223,22 @@ const pagesOf = game => sortPages([{ id: 'next', name: 'What next' }, ...game.li
 
 const SAVE_FAILED = 'This browser is not letting the tracker save. Your changes will be lost when you close the page.';
 const SHOW_FIRST = 25;
+const SHOW_MORE = 100;
+
+// Long lists are shown a part at a time. show is given the new number to show.
+const moreButton = (shown, total, show) => shown < total && h('button', { type: 'button', class: 'more', onclick: () => show(shown + SHOW_MORE) },
+  total - shown > SHOW_MORE ? `Show ${SHOW_MORE} more of ${total.toLocaleString('en')}` : `Show all ${total.toLocaleString('en')}`);
+
+// Leaves the page alone when nothing changed, which keeps keyboard focus and is quicker.
+function setNodes(parent, nodes) {
+  if (nodes.length !== parent.childNodes.length || nodes.some((n, i) => n !== parent.childNodes[i])) parent.replaceChildren(...nodes);
+}
 
 const stepName = s => (s.check === s.list.checks[0] ? s.item.name : `${s.item.name} (${s.check.label})`);
 
 function showNext({ game, items }) {
   const state = loadState(game.id);
-  const open = new Set();
+  const open = new Map();
   const query = { list: '', sure: '' };
   const notice = h('div', { class: 'notice', role: 'status', hidden: true });
   const results = h('div');
@@ -248,17 +270,17 @@ function showNext({ game, items }) {
     return h('article', { class: 'step' },
       h('div', { class: 'body' },
         h('div', { class: 'title-row' }, wikiLink(step.item, game), step.status === 'check' && h('span', { class: 'pill check' }, 'Check requirements')),
-        h('div', {}, h('a', { href: link(game.id, step.list.id) }, step.list.name), takes && ` · Takes: ${takes}`),
+        h('div', {}, h('a', { href: link(game.id, step.list.id) }, step.list.name), step.list.groups && ` · ${step.list.groups.map(id => step.item[id]).join(' · ')}`, takes && ` · Takes: ${takes}`),
         toCheck.length > 0 && h('div', {}, h('b', {}, 'Check: '), toCheck.join(' · ')),
         names.length > 0 && h('div', { class: 'unlocks' }, h('b', {}, `Holding up ${names.length}: `), names.slice(0, 4).join(', '), names.length > 4 && ` and ${names.length - 4} more`)),
       h('button', { type: 'button', 'aria-label': `Mark ${stepName(step)} as ${action}`, onclick: () => mark(step, next ?? true) }, `✓ ${action}`));
   }
 
   function section(id, title, note, steps) {
-    const shown = open.has(id) ? steps : steps.slice(0, SHOW_FIRST);
+    const shown = steps.slice(0, open.get(id) || SHOW_FIRST);
     return steps.length > 0 && h('section', {},
       h('h2', {}, `${title} (${steps.length})`), h('p', {}, note), shown.map(row),
-      shown.length < steps.length && h('button', { type: 'button', class: 'more', onclick() { open.add(id); update(); } }, `Show all ${steps.length}`));
+      moreButton(shown.length, steps.length, count => { open.set(id, count); update(); }));
   }
 
   function update() {
@@ -267,8 +289,10 @@ function showNext({ game, items }) {
     const rest = steps.filter(s => !s.unlocks.length);
     const sections = [
       section('blockers', 'Do these first', 'Other things are waiting for these. The ones holding up the most come first.', blockers),
-      section('new', 'Also obtainable', 'Nothing is waiting for these.', rest.filter(s => !s.value)),
+      section('new', 'Also obtainable', 'Nothing is waiting for these.', rest.filter(s => !s.value && !s.list.groups)),
       section('upgrades', 'Upgrades', 'Things you have that can go up a level. Nothing is waiting for these.', rest.filter(s => s.value)),
+      // A long list would bury the others, so it comes last on its own.
+      ...game.lists.filter(l => l.groups).map(l => section(l.id, l.name, 'Nothing is waiting for these.', rest.filter(s => !s.value && s.list === l))),
     ].filter(Boolean);
     results.replaceChildren(...(sections.length ? sections : [h('p', { class: 'none' }, 'Nothing to do here right now.')]));
   }
@@ -294,14 +318,27 @@ function showList({ game, items }, list) {
   const pictures = all.some(i => i.images || i.page);
   const query = { search: '', sort: 'list', ready: '', fields: {}, modes: {}, checks: {} };
   const notice = h('div', { class: 'notice', role: 'status', hidden: true });
-  const say = text => { notice.textContent = text; notice.hidden = !text; };
+  const say = (text, ...more) => { notice.replaceChildren(text, ...more); notice.hidden = !text; };
   const save = () => { if (!saveState(game.id, state)) say(SAVE_FAILED); };
 
-  const cards = all.map(item => buildCard(item, {
-    game, list, items, state, images, pictures,
-    onTick(check, it, value) { setTick(state, list.id, check.id, it.id, value); save(); update(); },
-  }));
-  const byId = new Map(cards.map(c => [c.item.id, c]));
+  // Cards and search text are made the first time they are wanted, since a list can be very long.
+  const cards = new Map();
+  const cardFor = item => {
+    if (!cards.has(item.id)) {
+      const card = buildCard(item, {
+        game, list, items, state, images, pictures,
+        onTick(check, it, value) { setTick(state, list.id, check.id, it.id, value); save(); update(); },
+      });
+      card.refresh();
+      cards.set(item.id, card);
+    }
+    return cards.get(item.id).node;
+  };
+  const texts = new Map();
+  const searchText = item => {
+    if (!texts.has(item.id)) texts.set(item.id, cardText(item, { game, list, items }));
+    return texts.get(item.id);
+  };
 
   // Controls, all built from the game's fields.
   const search = h('input', { type: 'search', placeholder: `Search ${list.name.toLowerCase()}...`, 'aria-label': `Search ${list.name}`, oninput() { query.search = search.value; update(); } });
@@ -349,14 +386,104 @@ function showList({ game, items }, list) {
   const badges = h('div', { class: 'progress' });
   const listEl = h('div', { class: 'cards' });
   const none = h('p', { class: 'none', hidden: true }, 'Nothing matches your search and filters.');
+  const main = list.checks[0];
+  const isDone = item => isComplete(main, valueOf(state.ticks, list.id, item.id, main.id));
+
+  // Ticks everything in a group at once, with a way back.
+  function tickAll(name, wanted) {
+    const added = wanted.filter(i => !isDone(i));
+    const set = value => { for (const i of added) setTick(state, list.id, main.id, i.id, value); };
+    set(true);
+    say(`${name}: ${added.length} marked ${main.label.toLowerCase()}. `, h('button', { type: 'button', onclick() { set(false); say(''); save(); update(); } }, 'Undo'));
+    save();
+    update();
+  }
+
+  // Cards for these entries, a part at a time when there are many.
+  function pager() {
+    const el = h('div', { class: 'cards' });
+    const more = h('div');
+    const start = list.groups ? SHOW_MORE : Infinity;
+    let limit = start;
+    let asked = '';
+    const show = shown => {
+      // A new search or filter starts from the top again.
+      if (asked !== (asked = JSON.stringify(query))) limit = start;
+      setNodes(el, shown.slice(0, limit).map(cardFor));
+      more.replaceChildren(...[moreButton(Math.min(limit, shown.length), shown.length, n => { limit = n; show(shown); loadPictures(); })].filter(Boolean));
+    };
+    return { nodes: [el, more], show };
+  }
+
+  // One heading that opens. What is inside is made when it is first opened.
+  function makeGroup(name, path, own, [field, ...deeper]) {
+    const label = path.join(', ');
+    const tally = h('span', { class: 'tally' });
+    const track = bar(0);
+    const body = h('div', { class: 'group-body' });
+    const el = h('details', { class: 'group', ontoggle: () => { fill(); loadPictures(); } }, h('summary', {}, h('span', { class: 'group-name' }, name), tally, track), body);
+    let inside = null;
+    let shown = [];
+    let filtered = false;
+    function fill() {
+      if (!el.open) return;
+      if (field) {
+        inside ??= groupsBy(own, field).map(([value, members]) => makeGroup(value, [...path, value], members, deeper));
+        const visible = new Set(shown);
+        for (const g of inside) g.update(visible, filtered);
+        setNodes(body, inside.map(g => g.el));
+      } else {
+        inside ??= { ...pager(), all: !main.levels && h('button', { type: 'button', class: 'tick-all', onclick: () => tickAll(label, shown) }) };
+        if (inside.all) {
+          const left = shown.filter(i => !isDone(i)).length;
+          inside.all.hidden = !left;
+          inside.all.textContent = `✓ Mark ${left === own.length ? 'all' : filtered ? 'these' : 'the other'} ${left} as ${main.label.toLowerCase()}`;
+        }
+        setNodes(body, [inside.all, ...inside.nodes].filter(Boolean));
+        inside.show(shown);
+      }
+    }
+    return { el, update(visible, isFiltered) {
+      filtered = isFiltered;
+      shown = own.filter(i => visible.has(i));
+      const done = own.filter(isDone).length;
+      tally.textContent = `${done.toLocaleString('en')} / ${own.length.toLocaleString('en')}${filtered ? ` · ${shown.length.toLocaleString('en')} shown` : ''}`;
+      track.firstChild.style.width = `${(done / own.length) * 100}%`;
+      el.hidden = !shown.length;
+      fill();
+    } };
+  }
+  // [[value, entries]], in the order the values first appear.
+  function groupsBy(entries, id) {
+    const found = new Map();
+    for (const i of entries) found.set(i[id], [...(found.get(i[id]) || []), i]);
+    return [...found];
+  }
+
+  const flat = pager();
+  const tree = list.groups && groupsBy(all, list.groups[0]).map(([value, members]) => makeGroup(value, [value], members, list.groups.slice(1)));
 
   function update() {
-    for (const card of cards) card.refresh();
-    const shown = visibleItems({ game, list, items: all, state, query, searchText: i => byId.get(i.id).text });
-    listEl.replaceChildren(...shown.map(i => byId.get(i.id).node));
-    count.textContent = `Showing ${shown.length} of ${all.length}`;
+    for (const card of cards.values()) card.refresh();
+    const shown = visibleItems({ game, list, items: all, state, query, searchText });
+    // Headings stay while browsing and filtering. A search or a sort gives one plain list.
+    if (tree && !query.search.trim() && query.sort === 'list') {
+      const visible = new Set(shown);
+      for (const g of tree) g.update(visible, shown.length < all.length);
+      setNodes(listEl, tree.map(g => g.el));
+    } else {
+      setNodes(listEl, flat.nodes);
+      flat.show(shown);
+    }
+    count.textContent = `Showing ${shown.length.toLocaleString('en')} of ${all.length.toLocaleString('en')}`;
     none.hidden = shown.length > 0;
-    badges.replaceChildren(...progress(list, all, state).map(p => h('span', {}, `${p.done} / ${p.total} ${p.label}`)));
+    badges.replaceChildren(...progress(list, all, state).map(p => h('span', {}, `${p.done.toLocaleString('en')} / ${p.total.toLocaleString('en')} ${p.label}`)));
+    loadPictures();
+  }
+
+  // Asks only for pictures that have come onto the page since last time.
+  function loadPictures() {
+    if (images.length) loadImages(game, images.splice(0));
   }
 
   document.title = `${list.title || list.name} - ${game.name}`;
@@ -372,7 +499,6 @@ function showList({ game, items }, list) {
     notice, listEl, none,
     backupSection(() => showList({ game, items }, list), { id: game.id, state }));
   update();
-  loadImages(game, images);
   return say;
 }
 

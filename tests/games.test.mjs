@@ -56,6 +56,7 @@ test('multi-value matching and second ticks', () => {
 test('data mistakes are named', () => {
   const bad = { ...items, people: [{ id: 'ann', name: 'Ann' }, { id: 'ann', name: 'Ann' }], fish: [{ id: 'cod', name: 'Cod', needs: ['people/zed', { player: 'luck', atLeast: 1 }] }] };
   assert.equal(checkGame(game, bad).length, 3);
+  assert.match(checkGame({ ...game, lists: [{ ...fish, groups: ['pond'] }, people] }, items)[0], /no "pond" to group it by/);
 });
 
 test('backups restore exactly and reject the wrong file', () => {

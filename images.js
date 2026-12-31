@@ -4,8 +4,9 @@
 
 const BATCH = 40;
 
+// "Page_name#Section" links to a section.
 export const pageUrl = (game, page) =>
-  game.images?.source === 'fandom' ? `https://${game.images.wiki}.fandom.com/wiki/${encodeURIComponent(page)}` : page;
+  (game.images?.source === 'fandom' ? `https://${game.images.wiki}.fandom.com/wiki/${encodeURIComponent(page).replaceAll('%23', '#').replaceAll('%2F', '/')}` : page);
 
 async function askWiki(wiki, titles, props, pick) {
   const found = new Map();

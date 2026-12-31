@@ -39,11 +39,12 @@ Importing can replace the saved progress or add to it. Adding keeps every tick, 
 - `id`, `name`, and `theme`: see [Themes](#themes).
 - `images`: `{ "source": "fandom", "wiki": "name" }`. Leave it out to use full addresses.
 - `player`: numbers the player can enter, such as a star rating.
-- `lists`: each has `id`, `name`, `items` (its file), `checks` and `fields`, and optionally `title`, `description` and `ready`.
+- `lists`: each has `id`, `name`, `items` (its file), `checks` and `fields`, and optionally `title`, `description`, `ready` and `groups`.
   - `checks`: the ticks. The first is the main one. `onlyWith` limits a tick to entries that have that field.
     For something that goes up in steps, add `levels`: a list, lowest first (`["D", "C", "B", "A", "S"]`), or a range (`{ "from": 0, "to": 24 }`). Optional with it: `levelPrefix` (`"Level "`), `noneLabel`, `haveLabel`, and `nextField`, the entry field that says what each level takes: `{ "C": { "needs": [], "needsText": "", "cost": "1,000 cod" } }`. A level is saved by name, so never rename one.
   - A second tick is taken to come after the main one, unless the entry lists it in its own `needs`.
   - `unconfirmed`: fields that are requirements the app cannot check, so the entry says "Check requirements".
+  - `groups`: for a very long list, one or two choice fields every entry has, such as `["area", "place"]`. The page then shows headings that open, each with its own count, and What next lists it last.
   - `ready`: `{ "label": "Ready to Obtain" }` turns on the ready labels and filter.
   - `fields`: `type` is `text`, `number` or `choice`. Optional settings: `show` (`badge` or `none`), `filter`, `sort`, `options` (in order, each with an optional `tone` or `image`), `match` (`all`, `any`, `only`), `wildcard`, `emptyLabel`, `prefix`, `tone`.
   - Tones: `plain`, `slate`, `blue`, `purple`, `gold`, `pink`, `green`.
@@ -68,7 +69,7 @@ Importing can replace the saved progress or add to it. Adding keeps every tick, 
 Each entry needs an `id` and a `name`. **Never change an `id`**, because progress is saved under it.
 The name can be corrected freely, and entries can be added or reordered.
 
-- `page`: its wiki page. `images`: picture names to try, in order.
+- `page`: its wiki page, or `Page#Section`. `images`: picture names to try, in order.
 - `needs`: rules the app can check: `"letters/some-id"`, `"customers/some-id#order"` for a second tick, `{ "player": "rating", "atLeast": 6800 }`, or `{ "item": "staff/some-id", "atLeast": "9" }` for a level.
 - `needsText`: requirements the app can only show.
 
