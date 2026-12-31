@@ -345,7 +345,7 @@
     {
       "id": "recipes",
       "name": "Recipes",
-      "description": "Freshly Made and Buffet recipes, what they cost and what they need",
+      "description": "Freshly Made, Buffet and Food Truck recipes, and what they need",
       "items": "recipes.json",
       "checks": [
         {
@@ -372,6 +372,10 @@
             {
               "value": "Buffet",
               "tone": "blue"
+            },
+            {
+              "value": "Food Truck",
+              "tone": "gold"
             }
           ]
         },
@@ -409,6 +413,16 @@
         {
           "id": "time",
           "label": "Cook time",
+          "type": "text"
+        },
+        {
+          "id": "ingredients",
+          "label": "Ingredients",
+          "type": "text"
+        },
+        {
+          "id": "flavor",
+          "label": "Flavor",
           "type": "text"
         },
         {
