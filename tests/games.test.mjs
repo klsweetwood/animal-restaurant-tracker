@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { checkGame, completion, progress, readiness, visibleItems, whatNext } from '../engine.js';
-import { checkProgress, cleanSettings, makeBackup, readBackup, sortGames } from '../progress.js';
+import { checkProgress, cleanSettings, makeBackup, movePage, readBackup, sortGames, sortPages } from '../progress.js';
 
 const read = path => JSON.parse(readFileSync(new URL(`../games/${path}`, import.meta.url)));
 
@@ -72,11 +72,22 @@ test('backups restore exactly and reject the wrong file', () => {
 });
 
 test('settings: kept in backups, cleaned, and used to order games', () => {
-  const settings = { view: 'list', mine: { farm: true, moon: false }, pinned: ['moon'] };
+  const settings = { view: 'list', mine: { farm: true, moon: false }, pinned: ['moon'], pages: { farm: { order: ['b', 'a'], pinned: ['a'] } } };
   assert.deepEqual(readBackup(makeBackup({}, settings)).settings, settings);
-  assert.deepEqual(cleanSettings({ view: 'x', mine: { a: 1 }, pinned: [2, 'a', 'a'] }), { view: 'cards', mine: {}, pinned: ['a'] });
+  assert.deepEqual(cleanSettings({ view: 'x', mine: { a: 1 }, pinned: [2, 'a', 'a'], pages: { farm: null } }), { view: 'cards', mine: {}, pinned: ['a'], pages: { farm: { order: [], pinned: [] } } });
   const games = [{ id: 'zoo', name: 'Zoo' }, { id: 'farm', name: 'Farm' }, { id: 'moon', name: 'Moon' }];
   assert.deepEqual(sortGames(games, settings).map(g => g.id), ['moon', 'farm', 'zoo']);
+});
+
+test('pages: pinned first, moved within their group, new ones last', () => {
+  const pages = ['a', 'b', 'c', 'd'].map(id => ({ id }));
+  const order = prefs => sortPages(pages, prefs).map(p => p.id).join('');
+  assert.equal(order(undefined), 'abcd');
+  assert.equal(order({ order: ['c', 'a', 'gone'], pinned: ['d'] }), 'dcab');
+  assert.deepEqual(movePage(pages, undefined, 'b', -1), ['b', 'a', 'c', 'd']);
+  assert.equal(movePage(pages, undefined, 'a', -1), null);
+  assert.equal(movePage(pages, { order: [], pinned: ['d'] }, 'a', -1), null);
+  assert.equal(movePage(pages, { order: [], pinned: ['d'] }, 'd', 1), null);
 });
 
 test('completion counts every tick equally and levels by how far up they are', () => {

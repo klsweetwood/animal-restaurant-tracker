@@ -38,13 +38,17 @@ export function hasSaved(gameId) {
   }
 }
 
-// Settings: { view: 'cards' | 'list', mine: { gameId: true | false }, pinned: [gameId] }
+// Settings: { view: 'cards' | 'list', mine: { gameId: true | false }, pinned: [gameId],
+//             pages: { gameId: { order: [pageId], pinned: [pageId] } } }
 // Anything unusable is dropped, since this also reads settings out of backup files.
+const cleanIds = ids => (Array.isArray(ids) ? [...new Set(ids.filter(id => typeof id === 'string'))] : []);
+
 export function cleanSettings(data) {
   return {
     view: data?.view === 'list' ? 'list' : 'cards',
     mine: Object.fromEntries(Object.entries(data?.mine || {}).filter(([, v]) => typeof v === 'boolean')),
-    pinned: Array.isArray(data?.pinned) ? [...new Set(data.pinned.filter(id => typeof id === 'string'))] : [],
+    pinned: cleanIds(data?.pinned),
+    pages: Object.fromEntries(Object.entries(data?.pages || {}).map(([id, p]) => [id, { order: cleanIds(p?.order), pinned: cleanIds(p?.pinned) }])),
   };
 }
 
@@ -64,6 +68,26 @@ export const isMine = (settings, gameId) => settings.mine[gameId] ?? hasSaved(ga
 export function sortGames(games, settings) {
   const pinned = g => Number(settings.pinned.includes(g.id));
   return [...games].sort((a, b) => pinned(b) - pinned(a) || a.name.localeCompare(b.name));
+}
+
+// A game's pages in the player's order, pinned ones first. Pages the player has never
+// moved, such as ones added since, follow in the game's own order.
+export function sortPages(pages, { order = [], pinned = [] } = {}) {
+  const place = p => (order.includes(p.id) ? order.indexOf(p.id) : order.length);
+  const isPinned = p => Number(pinned.includes(p.id));
+  return [...pages].sort((a, b) => isPinned(b) - isPinned(a) || place(a) - place(b));
+}
+
+// The new order after moving a page up (-1) or down (1), or null if it cannot go that
+// way. Pinned pages stay above the others.
+export function movePage(pages, prefs, id, step) {
+  const ids = sortPages(pages, prefs).map(p => p.id);
+  const from = ids.indexOf(id);
+  const other = ids[from + step];
+  const pinned = prefs?.pinned || [];
+  if (!other || pinned.includes(id) !== pinned.includes(other)) return null;
+  [ids[from], ids[from + step]] = [other, id];
+  return ids;
 }
 
 // value: true for a tick, a level for a check with levels, or false for neither.

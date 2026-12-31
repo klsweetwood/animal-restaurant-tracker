@@ -14,7 +14,13 @@
   <title>Game tracker</title>
 </head>
 <body>
-  <header class="site"><div><a href="#/">Game tracker</a><button type="button" id="install" hidden>Install App</button></div></header>
+  <header class="site"><div>
+    <a class="logo" href="#/" aria-label="Game tracker: all games"><img class="loaded" src="./icon.svg" alt="" width="36" height="36"></a>
+    <a id="site-title" href="#/">Game tracker</a>
+    <button type="button" id="install" hidden>Install App</button>
+    <button type="button" id="menu-button" aria-haspopup="dialog" hidden>☰ Menu</button>
+  </div></header>
+  <dialog id="menu" aria-label="Pages"></dialog>
   <main id="app"><p class="none">Loading...</p></main>
   <script type="module" src="./app.js"></script>
 </body>

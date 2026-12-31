@@ -1,6 +1,6 @@
 import { appliesTo, checkGame, choicesFor, completion, findCheck, isComplete, levelName, levelsOf, needMet, nextLevel, optionValue, parseRef, progress, readiness, requirements, sortsFor, valueOf, visibleItems, whatNext } from './engine.js';
 import { loadImages, pageUrl } from './images.js';
-import { checkProgress, hasSaved, isMine, loadSettings, loadState, makeBackup, readBackup, saveBackup, saveSettings, saveState, setTick, sortGames } from './progress.js';
+import { checkProgress, hasSaved, isMine, loadSettings, loadState, makeBackup, movePage, readBackup, saveBackup, saveSettings, saveState, setTick, sortGames, sortPages } from './progress.js';
 
 const root = document.getElementById('app');
 const MATCH_LABELS = { all: 'Match ALL selected', any: 'Match ANY selected', only: 'Can make with ONLY selected' };
@@ -195,9 +195,8 @@ function playerNumbers(game, state, needs, onchange) {
 // Every need in a list: the entries' own, and those of each level.
 const allNeeds = (list, items) => items.flatMap(item => [item, ...list.checks.flatMap(c => Object.values(item[c.nextField] || {}))].flatMap(s => s.needs || []));
 
-const gameNav = (game, current) => h('div', { class: 'game-nav' },
-  h('div', { class: 'crumbs' }, h('a', { href: '#/' }, '‹ Dashboard'), h('b', {}, game.name)),
-  h('nav', { class: 'tabs', 'aria-label': `${game.name} lists` }, [{ id: 'next', name: 'What next' }, ...game.lists].map(l => h('a', { href: link(game.id, l.id), 'aria-current': l.id === current ? 'page' : null }, l.name))));
+// Every page of a game, in the player's order.
+const pagesOf = game => sortPages([{ id: 'next', name: 'What next' }, ...game.lists], settings.pages[game.id]);
 
 const SAVE_FAILED = 'This browser is not letting the tracker save. Your changes will be lost when you close the page.';
 const SHOW_FIRST = 25;
@@ -265,7 +264,6 @@ function showNext({ game, items }) {
 
   document.title = `What next - ${game.name}`;
   root.replaceChildren(
-    gameNav(game, 'next'),
     h('header', { class: 'page-head' }, h('div', {}, h('h1', {}, 'What next'), h('p', {}, 'What you can get now, with whatever is holding up the most first'))),
     h('section', { class: 'controls', 'aria-label': 'Filters' },
       h('div', { class: 'row' },
@@ -351,7 +349,6 @@ function showList({ game, items }, list) {
 
   document.title = `${list.title || list.name} - ${game.name}`;
   root.replaceChildren(
-    gameNav(game, list.id),
     h('header', { class: 'page-head' },
       h('div', {}, h('h1', {}, list.title || list.name), list.description && h('p', {}, list.description)),
       badges),
@@ -442,6 +439,33 @@ function percent(share) {
 
 const NEXT_SHOWN = 3;
 
+const theme = game => (game.theme?.primary ? `--primary: ${game.theme.primary}` : null);
+const bar = share => h('span', { class: 'bar', 'aria-hidden': 'true' }, h('span', { style: `width: ${share * 100}%` }));
+
+// Names a button so that change() can find it again.
+const keyed = (key, node) => { node.dataset.key = key; return node; };
+
+// Saves a changed setting and redraws, keeping keyboard focus on the same button.
+async function change(redraw, edit, text) {
+  edit();
+  const saved = saveSettings(settings);
+  const key = document.activeElement?.dataset?.key;
+  const tell = await redraw();
+  if (!tell) return;
+  if (!saved) tell(SAVE_FAILED);
+  else if (text) tell(text);
+  let target = key && root.querySelector(`[data-key="${CSS.escape(key)}"]`);
+  // An arrow is switched off at the end of the list, so its neighbour takes over.
+  if (target?.disabled) target = target.parentElement.querySelector('button:not(:disabled)');
+  target?.focus({ preventScroll: true });
+}
+
+const toggled = (ids, id) => (ids.includes(id) ? ids.filter(i => i !== id) : [...ids, id]);
+
+function pinButton(id, name, pinned, onclick) {
+  return keyed(`pin-${id}`, h('button', { type: 'button', class: 'pin', 'aria-pressed': String(pinned), 'aria-label': `Pin ${name} to the top`, onclick }, pinned ? '★ Pinned' : '☆ Pin'));
+}
+
 // The dashboard: the player's own games, then every game there is.
 // Returns a function that shows a message on it, or nothing if the player has moved on.
 async function showDashboard() {
@@ -455,29 +479,7 @@ async function showDashboard() {
   const notice = h('div', { class: 'notice', role: 'status', hidden: true });
   const say = text => { notice.textContent = text; notice.hidden = false; };
 
-  // Saves a changed setting and redraws, keeping keyboard focus on the same button.
-  async function change(edit, text) {
-    edit();
-    const saved = saveSettings(settings);
-    const key = document.activeElement?.dataset?.key;
-    const tell = await showDashboard();
-    if (!tell) return;
-    if (!saved) tell(SAVE_FAILED);
-    else if (text) tell(text);
-    if (key) root.querySelector(`[data-key="${CSS.escape(key)}"]`)?.focus({ preventScroll: true });
-  }
-  const keyed = (key, node) => { node.dataset.key = key; return node; };
-
-  function pinButton(game) {
-    const pinned = settings.pinned.includes(game.id);
-    return keyed(`pin-${game.id}`, h('button', {
-      type: 'button', class: 'pin', 'aria-pressed': String(pinned), 'aria-label': `Pin ${game.name} to the top`,
-      onclick: () => change(() => { settings.pinned = pinned ? settings.pinned.filter(id => id !== game.id) : [...settings.pinned, game.id]; }),
-    }, pinned ? '★ Pinned' : '☆ Pin'));
-  }
-
-  const theme = game => (game.theme?.primary ? `--primary: ${game.theme.primary}` : null);
-  const bar = share => h('span', { class: 'bar', 'aria-hidden': 'true' }, h('span', { style: `width: ${share * 100}%` }));
+  const pin = game => pinButton(game.id, game.name, settings.pinned.includes(game.id), () => change(showDashboard, () => { settings.pinned = toggled(settings.pinned, game.id); }));
 
   function objective(step) {
     const next = step.check.levels ? nextLevel(step.check, step.value) : null;
@@ -491,9 +493,9 @@ async function showDashboard() {
     const share = completion(game, items, state);
     const next = whatNext(game, items, state).slice(0, NEXT_SHOWN);
     return h('article', { class: 'game themed', style: theme(game) },
-      h('div', { class: 'game-top' }, h('h3', {}, h('a', { href: link(game.id) }, game.name)), pinButton(game)),
+      h('div', { class: 'game-top' }, h('h3', {}, h('a', { href: link(game.id) }, game.name)), pin(game)),
       h('div', { class: 'done' }, h('b', {}, percent(share)), ' complete', bar(share)),
-      h('ul', { class: 'stats' }, game.lists.map(l => {
+      h('ul', { class: 'stats' }, pagesOf(game).filter(l => l.id !== 'next').map(l => {
         const p = progress(l, items[l.id], state)[0];
         return h('li', {}, h('a', { href: link(game.id, l.id) }, h('span', {}, l.name), h('b', {}, `${p.done} / ${p.total}`)));
       })),
@@ -505,7 +507,7 @@ async function showDashboard() {
   function gameRow({ game, items }) {
     const share = completion(game, items, loadState(game.id));
     return h('article', { class: 'game-row themed', style: theme(game) },
-      h('h3', {}, h('a', { href: link(game.id) }, game.name)), bar(share), h('b', {}, percent(share)), pinButton(game));
+      h('h3', {}, h('a', { href: link(game.id) }, game.name)), bar(share), h('b', {}, percent(share)), pin(game));
   }
 
   function anyGameRow(game) {
@@ -515,7 +517,7 @@ async function showDashboard() {
       h('span', { class: 'lists' }, game.lists.map(l => l.name).join(', ')),
       keyed(`mine-${game.id}`, h('button', {
         type: 'button', 'aria-label': `${added ? 'Remove' : 'Add'} ${game.name} ${added ? 'from' : 'to'} My Games`,
-        onclick: () => change(() => {
+        onclick: () => change(showDashboard, () => {
           settings.mine[game.id] = !added;
           if (added) settings.pinned = settings.pinned.filter(id => id !== game.id);
         }, added ? `${game.name} was removed from My Games. Your progress is kept.` : `${game.name} was added to My Games.`),
@@ -523,7 +525,7 @@ async function showDashboard() {
   }
 
   const viewButton = (view, text) => keyed(`view-${view}`, h('button', {
-    type: 'button', 'aria-pressed': String(settings.view === view), onclick: () => change(() => { settings.view = view; }),
+    type: 'button', 'aria-pressed': String(settings.view === view), onclick: () => change(showDashboard, () => { settings.view = view; }),
   }, text));
 
   applyTheme(null);
@@ -545,6 +547,75 @@ async function showDashboard() {
   return say;
 }
 
+// A game's own dashboard: every page it has, to open, pin or move.
+function showGame({ game, items }, reordering = false) {
+  const state = loadState(game.id);
+  const share = completion(game, items, state);
+  const pages = pagesOf(game);
+  const notice = h('div', { class: 'notice', role: 'status', hidden: true });
+  const redraw = () => showGame({ game, items }, reordering);
+  const prefs = () => (settings.pages[game.id] ??= { order: [], pinned: [] });
+
+  function pageRow(page) {
+    const move = (step, text, arrow) => {
+      const order = movePage(pages, settings.pages[game.id], page.id, step);
+      return keyed(`${text}-${page.id}`, h('button', {
+        type: 'button', disabled: !order, 'aria-label': `Move ${page.name} ${text}`,
+        onclick: () => change(redraw, () => { prefs().order = order; }),
+      }, arrow));
+    };
+    const pinned = Boolean(settings.pages[game.id]?.pinned.includes(page.id));
+    const p = page.checks && progress(page, items[page.id], state)[0];
+    return h('div', { class: 'game-row page-row' },
+      h('div', { class: 'page-name' },
+        h('h3', {}, h('a', { href: link(game.id, page.id) }, page.name)),
+        h('span', {}, p ? `${p.done} / ${p.total} ${p.label}` : `${whatNext(game, items, state).length} things you may be able to get now`)),
+      p && bar(p.total ? p.done / p.total : 0),
+      reordering
+        ? h('div', { class: 'moves' }, move(-1, 'up', '▲'), move(1, 'down', '▼'))
+        : pinButton(page.id, page.name, pinned, () => change(redraw, () => { prefs().pinned = toggled(prefs().pinned, page.id); })));
+  }
+
+  document.title = game.name;
+  root.replaceChildren(
+    notice,
+    h('section', { class: 'dash' },
+      h('div', { class: 'done' }, h('b', {}, percent(share)), ' complete', bar(share))),
+    h('section', { class: 'dash' },
+      h('div', { class: 'dash-head' }, h('h2', {}, 'Pages'),
+        keyed('reorder', h('button', { type: 'button', onclick() {
+          showGame({ game, items }, !reordering);
+          root.querySelector('[data-key="reorder"]').focus({ preventScroll: true });
+        } }, reordering ? 'Done' : 'Reorder'))),
+      h('div', { class: 'game-list' }, pages.map(pageRow))),
+    backupSection(redraw, { id: game.id, state }));
+  return text => { notice.textContent = text; notice.hidden = false; };
+}
+
+const install = document.getElementById('install');
+const siteTitle = document.getElementById('site-title');
+const menuButton = document.getElementById('menu-button');
+const menu = document.getElementById('menu');
+
+// The header shows the open game's name and menu. With no game open it shows the app's name.
+function setHeader(game, pageId) {
+  menu.close();
+  siteTitle.textContent = game ? game.name : APP_NAME;
+  siteTitle.href = game ? link(game.id) : '#/';
+  menuButton.hidden = !game;
+  menuButton.onclick = game && (() => {
+    const item = (href, text, current) => h('a', { href, 'aria-current': current ? 'page' : null, onclick: () => menu.close() }, text);
+    menu.replaceChildren(
+      h('div', { class: 'menu-head' }, h('b', {}, game.name), h('button', { type: 'button', 'aria-label': 'Close menu', onclick: () => menu.close() }, '✕')),
+      h('nav', { 'aria-label': `${game.name} pages` },
+        item(link(game.id), 'Dashboard', !pageId),
+        pagesOf(game).map(p => item(link(game.id, p.id), p.name, p.id === pageId))));
+    menu.showModal();
+  });
+}
+// The menu's own content covers it, so a click on the dialog itself is on the backdrop.
+menu.addEventListener('click', e => { if (e.target === menu) menu.close(); });
+
 function applyTheme(theme) {
   const style = document.documentElement.style;
   if (theme?.primary) style.setProperty('--primary', theme.primary);
@@ -557,6 +628,7 @@ async function route() {
   try {
     const [gameId, listId] = location.hash.replace(/^#\/?/, '').split('/');
     if (!gameIds.includes(gameId)) {
+      setHeader(null);
       await showDashboard();
       if (mine === visit) window.scrollTo(0, 0);
       return;
@@ -564,15 +636,19 @@ async function route() {
     const data = await loadGame(gameId);
     if (mine !== visit) return;
     applyTheme(data.game.theme);
+    const list = data.game.lists.find(l => l.id === listId);
+    setHeader(data.game, listId === 'next' ? 'next' : list?.id);
     if (listId === 'next') showNext(data);
-    else showList(data, data.game.lists.find(l => l.id === listId) || data.game.lists[0]);
+    else if (list) showList(data, list);
+    else showGame(data);
     window.scrollTo(0, 0);
   } catch (error) {
-    if (mine === visit) root.replaceChildren(h('p', { class: 'none', role: 'alert' }, error.message, ' ', h('a', { href: '#/' }, 'Go to the dashboard')));
+    if (mine !== visit) return;
+    setHeader(null);
+    root.replaceChildren(h('p', { class: 'none', role: 'alert' }, error.message, ' ', h('a', { href: '#/' }, 'Go to the dashboard')));
   }
 }
 
-const install = document.getElementById('install');
 let installPrompt = null;
 const setInstallPrompt = prompt => { installPrompt = prompt; install.hidden = !prompt; };
 install.addEventListener('click', () => { const prompt = installPrompt; setInstallPrompt(null); prompt?.prompt(); });

@@ -20,6 +20,7 @@ To check the code and every game's data, run `node --test tests/*.test.mjs`.
 
 It shows when no game is open. A game is in My Games once the player adds it or starts tracking it, until
 they remove it. Which games those are, the pinned ones and the card or list view are saved as settings.
+Each game also has its own dashboard, listing its pages. Players can pin and reorder those, which also sets the order of the slide-out menu.
 The completion percentage counts every tick in every list equally; something with levels counts for how far up it is.
 
 A backup file (format 2) holds every game's progress and the settings. Files from before the

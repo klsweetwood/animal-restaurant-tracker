@@ -6,22 +6,26 @@
 * { box-sizing: border-box; margin: 0; }
 [hidden] { display: none !important; }
 body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
-.site { background: #3a2e25; color: #fff; }
-.site div { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 3.4rem; max-width: 880px; margin: 0 auto; padding: 0.4rem 1rem; }
-.site a { color: inherit; font-size: 1.15rem; font-weight: 700; text-decoration: none; }
+.site { position: sticky; top: 0; z-index: 2; background: #3a2e25; color: #fff; }
+.site div { display: flex; align-items: center; gap: 0.75rem; min-height: 3.6rem; max-width: 880px; margin: 0 auto; padding: 0.4rem 1rem; }
+.logo { display: flex; flex-shrink: 0; border-radius: 9px; }
+#site-title { flex: 1; min-width: 0; overflow-wrap: anywhere; color: inherit; font-size: 1.15rem; line-height: 1.25; font-weight: 700; text-decoration: none; }
+.site button { flex-shrink: 0; }
+#menu { position: fixed; inset: 0 0 0 auto; margin: 0; width: min(20rem, 85vw); max-width: none; height: 100dvh; max-height: none; padding: 0; border: 0; border-radius: 0; box-shadow: -6px 0 24px rgba(0, 0, 0, 0.2); translate: 100%; transition: translate 0.2s ease-out, display 0.2s allow-discrete, overlay 0.2s allow-discrete; }
+#menu[open] { translate: 0; }
+@starting-style { #menu[open] { translate: 100%; } }
+@media (prefers-reduced-motion: reduce) { #menu { transition: none; } }
+.menu-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 3.6rem; padding: 0.4rem 1rem 0.4rem 1.25rem; border-bottom: 1px solid var(--border); }
+#menu nav { padding: 0.6rem; }
+#menu nav a { display: block; padding: 0.75rem 0.8rem; border-radius: 8px; color: var(--text); font-weight: 600; text-decoration: none; }
+#menu nav a:hover { background: var(--soft); }
+#menu nav a[aria-current] { background: var(--primary-dark); color: #fff; }
 #app { width: min(880px, 100% - 1.5rem); margin: 1.25rem auto 2.5rem; background: var(--card); border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 4px 16px rgba(58, 46, 37, 0.08); overflow: hidden; }
 button, select, input { font: inherit; font-size: 0.88rem; color: var(--text); }
 button, select, input[type="search"], input[type="number"] { padding: 0.5rem 0.7rem; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
 button { background: var(--soft); color: var(--primary-dark); font-weight: 600; cursor: pointer; }
 input[type="checkbox"] { width: 19px; height: 19px; accent-color: var(--primary); cursor: pointer; }
 :focus-visible { outline: 3px solid color-mix(in srgb, var(--primary) 45%, transparent); outline-offset: 1px; }
-
-.game-nav { background: var(--soft); border-bottom: 1px solid var(--border); }
-.crumbs { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.9rem; padding: 0.6rem 1.25rem 0; }
-.crumbs a { font-size: 0.86rem; color: var(--primary-dark); }
-.tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0.45rem 0.65rem; }
-.tabs a { flex: 1 1 auto; text-align: center; padding: 0.5rem 0.65rem; border-radius: 8px; font-size: 0.86rem; font-weight: 600; text-decoration: none; color: var(--muted); }
-.tabs a[aria-current] { background: var(--primary); color: #fff; }
 
 .page-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.85rem; padding: 1.35rem 1.5rem; background: var(--primary); color: #fff; }
 h1 { font-size: 1.35rem; }
@@ -116,6 +120,11 @@ dialog .main { background: var(--primary-dark); color: #fff; }
 .bar { display: block; height: 8px; border-radius: 999px; background: var(--soft); overflow: hidden; }
 .bar span { display: block; height: 100%; background: var(--primary); }
 .game-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 0.9rem; }
+.game, .game-row { position: relative; }
+.game:hover, .game-row:hover { background: var(--stripe); }
+/* The name's link covers the whole card. Other links and buttons sit above it. */
+.game h3 a::after, .game-row h3 a::after { content: ""; position: absolute; inset: 0; }
+.game button, .game-row button, .stats, .see-all { position: relative; z-index: 1; }
 .game { display: flex; flex-direction: column; gap: 0.75rem; padding: 1rem; border: 1px solid var(--border); border-top: 4px solid var(--primary); border-radius: 12px; font-size: 0.86rem; }
 .game-top { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; }
 .done b { font-size: 1.6rem; line-height: 1.2; }
@@ -135,4 +144,8 @@ dialog .main { background: var(--primary-dark); color: #fff; }
 .game-row .bar { flex: 1 1 25%; }
 .game-row > b { min-width: 2.6rem; text-align: right; }
 .game-row .lists { flex: 2 1 40%; color: var(--muted); font-size: 0.8rem; }
-@media (max-width: 560px) { .game-row .lists { display: none; } .game-row .bar { flex-basis: 12%; } }
+.page-name { flex: 1 1 45%; min-width: 0; }
+.page-name span { color: var(--muted); font-size: 0.8rem; }
+.moves { display: flex; gap: 0.4rem; }
+button:disabled { opacity: 0.35; cursor: default; }
+@media (max-width: 560px) { .page-row .bar { display: none; } .game-row .lists { display: none; } .game-row .bar { flex-basis: 12%; } }
