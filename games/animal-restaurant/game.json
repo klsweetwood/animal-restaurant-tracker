@@ -1,0 +1,406 @@
+{
+  "format": 1,
+  "id": "animal-restaurant",
+  "name": "Animal Restaurant",
+  "theme": {
+    "primary": "#d97742"
+  },
+  "images": {
+    "source": "fandom",
+    "wiki": "animalrestaurant"
+  },
+  "player": [
+    {
+      "id": "rating",
+      "label": "Your star rating"
+    },
+    {
+      "id": "likes",
+      "label": "Your takeout likes"
+    }
+  ],
+  "lists": [
+    {
+      "id": "takeout",
+      "name": "Takeout Reviews",
+      "title": "Takeout Photo Reviews",
+      "description": "Track unlocked photo reviews by customer and required item",
+      "items": "takeout.json",
+      "checks": [
+        {
+          "id": "have",
+          "label": "Collected"
+        }
+      ],
+      "fields": [
+        {
+          "id": "customer",
+          "label": "Customer",
+          "type": "text"
+        },
+        {
+          "id": "item",
+          "label": "Required item",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "letters",
+      "name": "Letters",
+      "title": "Letter Tracking",
+      "description": "Rarity, combinations, prerequisites and what is ready to obtain",
+      "items": "letters.json",
+      "checks": [
+        {
+          "id": "have",
+          "label": "Collected"
+        }
+      ],
+      "ready": {
+        "label": "Ready to Obtain"
+      },
+      "unconfirmed": [
+        "event"
+      ],
+      "fields": [
+        {
+          "id": "category",
+          "label": "Category",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "sort": true
+        },
+        {
+          "id": "rarity",
+          "label": "Rarity",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "sort": true,
+          "options": [
+            {
+              "value": "Common Letter",
+              "tone": "slate"
+            },
+            {
+              "value": "Uncommon Letter",
+              "tone": "blue"
+            },
+            {
+              "value": "Rare Letter",
+              "tone": "purple"
+            },
+            {
+              "value": "Very Rare Letter",
+              "tone": "gold"
+            },
+            {
+              "value": "Event / Special",
+              "tone": "pink"
+            }
+          ]
+        },
+        {
+          "id": "bonus",
+          "label": "Bonus",
+          "type": "number",
+          "show": "badge",
+          "prefix": "★ +",
+          "sort": true,
+          "tone": "gold"
+        },
+        {
+          "id": "obtain",
+          "label": "Obtain via",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "tone": "green"
+        },
+        {
+          "id": "event",
+          "label": "Event",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "emptyLabel": "None (Permanent)",
+          "tone": "purple"
+        },
+        {
+          "id": "combination",
+          "label": "Combination",
+          "type": "choice",
+          "filter": true,
+          "match": [
+            "all",
+            "any",
+            "only"
+          ],
+          "wildcard": "*",
+          "options": [
+            {
+              "value": "Daisy",
+              "image": "Daisy4flower.png"
+            },
+            {
+              "value": "Red Rose",
+              "image": "Rose4.png"
+            },
+            {
+              "value": "Bluebell",
+              "image": "Bluebell4.png"
+            },
+            {
+              "value": "Sunflower",
+              "image": "Sunflower4.png"
+            },
+            {
+              "value": "Clover",
+              "image": "Clover4.png"
+            },
+            {
+              "value": "Sakura",
+              "image": "Sakura4.png"
+            },
+            {
+              "value": "Maple Leaf",
+              "image": "Maple4.png"
+            },
+            {
+              "value": "Snowflake",
+              "image": "Snowflake4.png"
+            },
+            {
+              "value": "White Rose",
+              "image": "Wrose4.png"
+            },
+            {
+              "value": "Iron Can",
+              "image": "Iron_Watering_Can.png"
+            },
+            {
+              "value": "Copper Can",
+              "image": "Copper_Watering_Can.png"
+            },
+            {
+              "value": "Gold Can",
+              "image": "Gold_Watering_Can.png"
+            },
+            {
+              "value": "Seed",
+              "image": "Seeds.png"
+            }
+          ]
+        },
+        {
+          "id": "unlocks",
+          "label": "Unlocks",
+          "type": "text"
+        },
+        {
+          "id": "note",
+          "label": "Obtain note",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "name": "Customers",
+      "title": "Customers",
+      "description": "Requirements, unlocks, orders and abilities",
+      "items": "customers.json",
+      "checks": [
+        {
+          "id": "have",
+          "label": "Unlocked"
+        },
+        {
+          "id": "order",
+          "label": "Order completed",
+          "onlyWith": "order"
+        }
+      ],
+      "ready": {
+        "label": "Ready to unlock"
+      },
+      "unconfirmed": [
+        "recipes",
+        "facilities",
+        "promo",
+        "flowers"
+      ],
+      "fields": [
+        {
+          "id": "type",
+          "label": "Type",
+          "type": "choice",
+          "show": "badge",
+          "filter": true
+        },
+        {
+          "id": "ability",
+          "label": "Ability",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "tone": "purple",
+          "emptyLabel": "Standard"
+        },
+        {
+          "id": "promo",
+          "label": "Promo",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "tone": "blue"
+        },
+        {
+          "id": "flowers",
+          "label": "Flower",
+          "type": "choice",
+          "show": "badge",
+          "filter": true,
+          "tone": "pink",
+          "options": [
+            {
+              "value": "Daisy",
+              "image": "Daisy4flower.png"
+            },
+            {
+              "value": "Red Rose",
+              "image": "Rose4.png"
+            },
+            {
+              "value": "Bluebell",
+              "image": "Bluebell4.png"
+            },
+            {
+              "value": "Sunflower",
+              "image": "Sunflower4.png"
+            },
+            {
+              "value": "Clover",
+              "image": "Clover4.png"
+            },
+            {
+              "value": "Sakura",
+              "image": "Sakura4.png"
+            },
+            {
+              "value": "Maple Leaf",
+              "image": "Maple4.png"
+            },
+            {
+              "value": "Snowflake",
+              "image": "Snowflake4.png"
+            },
+            {
+              "value": "White Rose",
+              "image": "Wrose4.png"
+            }
+          ]
+        },
+        {
+          "id": "rating",
+          "label": "Rating",
+          "type": "number",
+          "show": "none",
+          "sort": true
+        },
+        {
+          "id": "recipes",
+          "label": "Recipes",
+          "type": "text"
+        },
+        {
+          "id": "facilities",
+          "label": "Facilities",
+          "type": "text"
+        },
+        {
+          "id": "order",
+          "label": "Order",
+          "type": "text"
+        },
+        {
+          "id": "orderReward",
+          "label": "Order reward",
+          "type": "text"
+        },
+        {
+          "id": "unlocks",
+          "label": "Unlocks",
+          "type": "text"
+        },
+        {
+          "id": "notes",
+          "label": "Notes",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "takeout-foods",
+      "name": "Takeout Foods",
+      "description": "The class of each takeout food, and what the next one takes",
+      "items": "takeout-foods.json",
+      "checks": [
+        {
+          "id": "class",
+          "label": "Class",
+          "levels": [
+            "D",
+            "C",
+            "B",
+            "A",
+            "S"
+          ],
+          "levelPrefix": "Class ",
+          "nextField": "upgrades"
+        }
+      ],
+      "fields": [
+        {
+          "id": "earnings",
+          "label": "Earnings",
+          "type": "text"
+        },
+        {
+          "id": "description",
+          "label": "Description",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "staff",
+      "name": "Staff",
+      "description": "The raise level of each employee, and what the next raise costs",
+      "items": "staff.json",
+      "checks": [
+        {
+          "id": "level",
+          "label": "Raise",
+          "levels": {
+            "from": 0,
+            "to": 24
+          },
+          "levelPrefix": "Level ",
+          "noneLabel": "Not hired",
+          "haveLabel": "Hired",
+          "nextField": "upgrades"
+        }
+      ],
+      "fields": [
+        {
+          "id": "description",
+          "label": "Description",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

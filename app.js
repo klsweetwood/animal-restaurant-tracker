@@ -1,0 +1,458 @@
+import { appliesTo, checkGame, choicesFor, findCheck, isComplete, levelName, levelsOf, needMet, nextLevel, optionValue, parseRef, progress, readiness, requirements, sortsFor, valueOf, visibleItems, whatNext } from './engine.js';
+import { loadImages, pageUrl } from './images.js';
+import { loadState, makeBackup, readBackup, saveState, setTick } from './progress.js';
+
+const root = document.getElementById('app');
+const MATCH_LABELS = { all: 'Match ALL selected', any: 'Match ANY selected', only: 'Can make with ONLY selected' };
+const loaded = new Map();
+let gameIds = [];
+let installPrompt = null;
+let onInstallChange = () => {};
+
+// h('div', { class: 'x', onclick: fn }, 'text', node)
+function h(tag, props = {}, ...children) {
+  const node = document.createElement(tag);
+  for (const [key, value] of Object.entries(props)) {
+    if (value == null || value === false) continue;
+    if (key.startsWith('on')) node.addEventListener(key.slice(2), value);
+    else if (key in node && !['class', 'list'].includes(key)) node[key] = value;
+    else node.setAttribute(key, value);
+  }
+  node.append(...children.flat().filter(c => c != null && c !== false));
+  return node;
+}
+
+async function getJson(path) {
+  const res = await fetch(path);
+  if (!res.ok) throw new Error(`${path} could not be loaded.`);
+  return res.json();
+}
+
+async function loadGame(id) {
+  if (!loaded.has(id)) {
+    const game = await getJson(`games/${id}/game.json`);
+    if (game.format !== 1) throw new Error(`${game.name || id} uses a data format this version does not know.`);
+    const files = await Promise.all(game.lists.map(l => getJson(`games/${id}/${l.items}`)));
+    const items = Object.fromEntries(game.lists.map((l, i) => [l.id, files[i]]));
+    const problems = checkGame(game, items);
+    if (problems.length) throw new Error(`The data for ${game.name} has a mistake. ${problems[0]}`);
+    loaded.set(id, { game, items });
+  }
+  return loaded.get(id);
+}
+
+const link = (...parts) => `#/${parts.join('/')}`;
+
+function describeNeed(need, game, items) {
+  if (need.item) return `${describeNeed(need.item, game, items)}: ${levelName(findCheck(game, parseRef(need.item).list, parseRef(need.item).check), need.atLeast)}`;
+  if (typeof need !== 'string') return `${game.player.find(p => p.id === need.player).label}: ${need.atLeast.toLocaleString('en')}`;
+  const ref = parseRef(need);
+  const list = game.lists.find(l => l.id === ref.list);
+  const item = items[ref.list].find(i => i.id === ref.item);
+  const check = list.checks.find(c => c.id === ref.check);
+  if (check?.onlyWith) return item[check.onlyWith];
+  return check ? `${item.name} (${check.label})` : item.name;
+}
+
+const needText = (need, game, items) => (typeof need === 'object' && need.player
+  ? `${need.atLeast.toLocaleString('en')} ${game.player.find(p => p.id === need.player).unit || need.player}`
+  : describeNeed(need, game, items));
+
+// "20,000 rating, 30,000 cod": everything the next step takes, in words.
+function takesText(step, game, items) {
+  const { needs, needsText, cost } = requirements(step.item, step.check, step.list, step.value);
+  return [...needs.map(n => needText(n, game, items)), needsText, cost].filter(Boolean).join(', ');
+}
+
+function wikiLink(item, game) {
+  return item.page
+    ? h('a', { class: 'title', href: pageUrl(game, item.page), target: '_blank', rel: 'noopener noreferrer' }, item.name)
+    : h('span', { class: 'title' }, item.name);
+}
+
+function buildCard(item, { game, list, items, state, images, onTick }) {
+  const picture = (files, page, cls) => {
+    const img = h('img', { class: cls, alt: '', referrerPolicy: 'no-referrer' });
+    images.push({ img, files, page });
+    return img;
+  };
+  const option = (field, value) => (field.options || []).find(o => optionValue(o) === value);
+  const main = list.checks[0];
+  const controls = [];
+  const makeBox = check => {
+    const box = h('input', { type: 'checkbox', 'aria-label': `${item.name}: ${check.label}`, onchange: () => onTick(check, item, box.checked) });
+    controls.push({ check, refresh: value => { box.checked = Boolean(value); } });
+    return box;
+  };
+  // A level picker, a button that goes up one, and what the next level takes if the entry says.
+  const makeLevels = check => {
+    const levels = levelsOf(check);
+    const picker = select(`${item.name}: ${check.label}`, [['', check.noneLabel || 'Not unlocked'], ...levels.map(l => [l, levelName(check, l)])], () => onTick(check, item, picker.value));
+    const up = h('button', { type: 'button', onclick: () => onTick(check, item, nextLevel(check, picker.value)) });
+    const hint = h('span', { class: 'next' });
+    controls.push({ check, refresh(value) {
+      picker.value = value || '';
+      const next = nextLevel(check, value);
+      up.hidden = next === null;
+      up.textContent = next === null ? '' : `▲ ${levelName(check, next)}`;
+      up.setAttribute('aria-label', next === null ? '' : `Set ${item.name} to ${levelName(check, next)}`);
+      const takes = next !== null && takesText({ list, item: { [check.nextField]: item[check.nextField] }, check, value }, game, items);
+      hint.textContent = takes ? `Next: ${takes}` : '';
+    } });
+    return h('div', { class: 'levels' }, h('b', {}, `${check.label}:`), picker, up, hint);
+  };
+
+  const badges = [];
+  const details = [];
+  for (const field of list.fields) {
+    const raw = [].concat(item[field.id] ?? []);
+    if (!raw.length || field.show === 'none') continue;
+    if (field.show === 'badge') {
+      for (const v of raw) {
+        const text = (field.prefix || '') + (typeof v === 'number' ? v.toLocaleString('en') : v);
+        badges.push(h('span', { class: `badge tone-${option(field, v)?.tone || field.tone || 'plain'}`, title: field.label }, text));
+      }
+    } else if (field.type === 'choice') {
+      details.push(h('div', { class: 'detail' }, h('b', {}, `${field.label}:`), raw.map(v => (v === field.wildcard
+        ? h('span', { class: 'slot any' }, 'Any')
+        : h('span', { class: 'slot' }, option(field, v)?.image && picture([option(field, v).image], null, 'mini'), v)))));
+    } else {
+      details.push(h('div', { class: 'detail' }, h('b', {}, `${field.label}:`), h('span', {}, String(item[field.id]))));
+    }
+  }
+
+  const needs = (item.needs || []).map(need => ({ need, node: h('span', { class: 'need' }, describeNeed(need, game, items)) }));
+  if (needs.length || item.needsText) {
+    details.push(h('div', { class: 'detail' }, h('b', {}, 'Needs:'), needs.map(n => n.node), item.needsText && h('span', { class: 'need unknown' }, item.needsText)));
+  }
+  for (const check of list.checks.slice(1)) {
+    if (!appliesTo(check, item)) continue;
+    details.push(check.levels ? makeLevels(check) : h('label', { class: 'extra-check' }, makeBox(check), check.label));
+  }
+
+  const pill = list.ready && h('span', { class: 'pill', hidden: true });
+  const node = h('article', { class: 'card' },
+    !main.levels && h('label', { class: 'check' }, makeBox(main)),
+    h('div', { class: 'icon' }, picture(item.images || [], item.page, 'main')),
+    h('div', { class: 'body' },
+      h('div', { class: 'title-row' },
+        wikiLink(item, game),
+        pill),
+      badges.length > 0 && h('div', { class: 'badges' }, badges),
+      main.levels && makeLevels(main),
+      details));
+  node.dataset.id = item.id;
+
+  const text = [item.name, ...badges.map(b => b.textContent), ...details.filter(d => d.className === 'detail').map(d => d.textContent)].join(' ').toLowerCase();
+
+  function refresh() {
+    const value = check => valueOf(state.ticks, list.id, item.id, check.id);
+    for (const control of controls) control.refresh(value(control.check));
+    node.classList.toggle('completed', isComplete(main, value(main)));
+    for (const { need, node: n } of needs) {
+      const met = needMet(need, game, state);
+      n.classList.toggle('met', met === true);
+      n.classList.toggle('unmet', met === false);
+      n.classList.toggle('unknown', met === null);
+    }
+    if (pill) {
+      const status = readiness(item, list, game, state);
+      pill.hidden = !['ready', 'check'].includes(status);
+      pill.className = `pill ${status}`;
+      pill.textContent = status === 'ready' ? list.ready.label : 'Check requirements';
+    }
+  }
+  return { item, node, text, refresh };
+}
+
+function select(label, choices, onchange) {
+  return h('select', { 'aria-label': label, onchange }, choices.map(([value, text]) => h('option', { value }, text)));
+}
+
+// Boxes for the numbers a player enters, such as a star rating.
+function playerNumbers(game, state, needs, onchange) {
+  const used = new Set(needs.filter(n => typeof n === 'object').map(n => n.player));
+  return (game.player || []).filter(p => used.has(p.id)).map(p => h('label', { class: 'player' }, p.label, h('input', {
+    type: 'number', min: '0', inputMode: 'numeric', placeholder: 'Not set', value: state.player[p.id] ?? '',
+    oninput(e) {
+      if (e.target.value === '') delete state.player[p.id];
+      else state.player[p.id] = Number(e.target.value);
+      onchange();
+    },
+  })));
+}
+
+// Every need in a list: the entries' own, and those of each level.
+const allNeeds = (list, items) => items.flatMap(item => [item, ...list.checks.flatMap(c => Object.values(item[c.nextField] || {}))].flatMap(s => s.needs || []));
+
+const tabs = (game, current) => h('nav', { class: 'tabs', 'aria-label': 'Lists' },
+  gameIds.length > 1 && h('a', { href: '#/' }, 'All games'),
+  [{ id: 'next', name: 'What next' }, ...game.lists].map(l => h('a', { href: link(game.id, l.id), 'aria-current': l.id === current ? 'page' : null }, l.name)));
+
+const SAVE_FAILED = 'This browser is not letting the tracker save. Your changes will be lost when you close the page.';
+const SHOW_FIRST = 25;
+
+function showNext({ game, items }) {
+  const state = loadState(game.id);
+  const open = new Set();
+  const query = { list: '', sure: '' };
+  const notice = h('div', { class: 'notice', role: 'status', hidden: true });
+  const results = h('div');
+  const save = () => { if (!saveState(game.id, state)) { notice.textContent = SAVE_FAILED; notice.hidden = false; } };
+
+  function mark(step, value) {
+    setTick(state, step.list.id, step.check.id, step.item.id, value);
+    const undo = h('button', { type: 'button', onclick() {
+      setTick(state, step.list.id, step.check.id, step.item.id, step.value);
+      notice.hidden = true;
+      save();
+      update();
+    } }, 'Undo');
+    notice.replaceChildren(`${step.item.name}: ${step.check.levels ? levelName(step.check, value) : step.check.label}. `, undo);
+    notice.hidden = false;
+    save();
+    update();
+  }
+
+  const stepName = s => (s.check === s.list.checks[0] ? s.item.name : `${s.item.name} (${s.check.label})`);
+
+  function row(step) {
+    const next = step.check.levels ? nextLevel(step.check, step.value) : null;
+    const action = next === null ? step.check.label : levelName(step.check, next);
+    const takes = takesText(step, game, items);
+    const toCheck = step.status === 'check' && step.check === step.list.checks[0] && !step.value
+      ? step.list.fields.filter(f => step.list.unconfirmed?.includes(f.id) && step.item[f.id]?.length).map(f => `${f.label}: ${[].concat(step.item[f.id]).join(', ')}`)
+      : [];
+    const direct = new Set(step.waiting);
+    const names = [...step.waiting, ...step.unlocks.filter(s => !direct.has(s))].map(stepName);
+    return h('article', { class: 'step' },
+      h('div', { class: 'body' },
+        h('div', { class: 'title-row' }, wikiLink(step.item, game), step.status === 'check' && h('span', { class: 'pill check' }, 'Check requirements')),
+        h('div', {}, h('a', { href: link(game.id, step.list.id) }, step.list.name), takes && ` · Takes: ${takes}`),
+        toCheck.length > 0 && h('div', {}, h('b', {}, 'Check: '), toCheck.join(' · ')),
+        names.length > 0 && h('div', { class: 'unlocks' }, h('b', {}, `Holding up ${names.length}: `), names.slice(0, 4).join(', '), names.length > 4 && ` and ${names.length - 4} more`)),
+      h('button', { type: 'button', 'aria-label': `Mark ${stepName(step)} as ${action}`, onclick: () => mark(step, next ?? true) }, `✓ ${action}`));
+  }
+
+  function section(id, title, note, steps) {
+    const shown = open.has(id) ? steps : steps.slice(0, SHOW_FIRST);
+    return steps.length > 0 && h('section', {},
+      h('h2', {}, `${title} (${steps.length})`), h('p', {}, note), shown.map(row),
+      shown.length < steps.length && h('button', { type: 'button', class: 'more', onclick() { open.add(id); update(); } }, `Show all ${steps.length}`));
+  }
+
+  function update() {
+    const steps = whatNext(game, items, state).filter(s => (!query.list || s.list.id === query.list) && (!query.sure || s.status === 'ready'));
+    const blockers = steps.filter(s => s.unlocks.length);
+    const rest = steps.filter(s => !s.unlocks.length);
+    const sections = [
+      section('blockers', 'Do these first', 'Other things are waiting for these. The ones holding up the most come first.', blockers),
+      section('new', 'Also obtainable', 'Nothing is waiting for these.', rest.filter(s => !s.value)),
+      section('upgrades', 'Upgrades', 'Things you have that can go up a level. Nothing is waiting for these.', rest.filter(s => s.value)),
+    ].filter(Boolean);
+    results.replaceChildren(...(sections.length ? sections : [h('p', { class: 'none' }, 'Nothing to do here right now.')]));
+  }
+
+  document.title = `What next - ${game.name}`;
+  root.replaceChildren(
+    tabs(game, 'next'),
+    h('header', {}, h('div', {}, h('h1', {}, 'What next'), h('p', {}, 'What you can get now, with whatever is holding up the most first'))),
+    h('section', { class: 'controls', 'aria-label': 'Filters' },
+      h('div', { class: 'row' },
+        playerNumbers(game, state, game.lists.flatMap(l => allNeeds(l, items[l.id])), () => { save(); update(); }),
+        select('List', [['', 'All lists'], ...game.lists.map(l => [l.id, l.name])], e => { query.list = e.target.value; update(); }),
+        select('Certainty', [['', 'Include ones to check'], ['ready', 'Only sure ones']], e => { query.sure = e.target.value; update(); }))),
+    notice, results,
+    backupSection(game, items, state, () => showNext({ game, items })));
+  update();
+  return text => { notice.textContent = text; notice.hidden = false; };
+}
+
+function showList({ game, items }, list) {
+  const state = loadState(game.id);
+  const all = items[list.id];
+  const images = [];
+  const query = { search: '', sort: 'list', ready: '', fields: {}, modes: {}, checks: {} };
+  const notice = h('div', { class: 'notice', role: 'status', hidden: true });
+  const say = text => { notice.textContent = text; notice.hidden = !text; };
+  const save = () => { if (!saveState(game.id, state)) say(SAVE_FAILED); };
+
+  const cards = all.map(item => buildCard(item, {
+    game, list, items, state, images,
+    onTick(check, it, value) { setTick(state, list.id, check.id, it.id, value); save(); update(); },
+  }));
+  const byId = new Map(cards.map(c => [c.item.id, c]));
+
+  // Controls, all built from the game's fields.
+  const search = h('input', { type: 'search', placeholder: `Search ${list.name.toLowerCase()}...`, 'aria-label': `Search ${list.name}`, oninput() { query.search = search.value; update(); } });
+  const filters = list.checks.map((check, i) => select(check.label, check.levels ? [
+    ['', `${check.label}: All`],
+    ['none', check.noneLabel || 'Not unlocked'],
+    ['todo', `Below ${levelName(check, levelsOf(check).at(-1))}`],
+    ...levelsOf(check).map(l => [`level:${l}`, levelName(check, l)]),
+  ] : [
+    ['', `${check.label}: All`],
+    ...(i && check.onlyWith ? [['has', `${check.label}: Any with one`]] : []),
+    ['todo', `${check.label}: No`],
+    ['done', `${check.label}: Yes`],
+  ], e => { query.checks[check.id] = e.target.value; update(); }));
+  if (list.ready) {
+    filters.push(select('Ready', [['', 'Ready: All'], ['ready', list.ready.label], ['check', 'Check requirements'], ['blocked', 'Not yet']], e => { query.ready = e.target.value; update(); }));
+  }
+  const chipBoxes = [];
+  for (const field of list.fields.filter(f => f.filter)) {
+    const choices = choicesFor(field, all);
+    if (field.match) {
+      const chips = choices.map(value => {
+        const image = (field.options || []).find(o => optionValue(o) === value)?.image;
+        const img = image && h('img', { class: 'mini', alt: '', referrerPolicy: 'no-referrer' });
+        if (img) images.push({ img, files: [image] });
+        const box = h('input', { type: 'checkbox', value, onchange() { query.fields[field.id] = chips.map(c => c.firstChild).filter(b => b.checked).map(b => b.value); update(); } });
+        return h('label', { class: 'chip' }, box, img, value);
+      });
+      query.modes[field.id] = field.match[0];
+      chipBoxes.push(h('fieldset', { class: 'chips' },
+        h('legend', {}, `Filter by ${field.label.toLowerCase()}`),
+        select(`${field.label} match`, field.match.map(m => [m, MATCH_LABELS[m]]), e => { query.modes[field.id] = e.target.value; update(); }),
+        chips));
+    } else {
+      // Values are held by position so that a real value can never clash with "all" or "none".
+      const options = [undefined, ...(field.emptyLabel ? [null] : []), ...choices];
+      filters.push(select(field.label, options.map((v, i) => [String(i), v === undefined ? `${field.label}: All` : `${v === null ? field.emptyLabel : v}`]), e => { query.fields[field.id] = options[Number(e.target.value)]; update(); }));
+    }
+  }
+  filters.push(select('Sort', sortsFor(list).map(s => [s.id, `Sort: ${s.label}`]), e => { query.sort = e.target.value; update(); }));
+
+  const numbers = playerNumbers(game, state, allNeeds(list, all), () => { save(); update(); });
+
+  const count = h('span', { role: 'status' });
+  const badges = h('div', { class: 'progress' });
+  const listEl = h('div', { class: 'cards' });
+  const none = h('p', { class: 'none', hidden: true }, 'Nothing matches your search and filters.');
+
+  function update() {
+    for (const card of cards) card.refresh();
+    const shown = visibleItems({ game, list, items: all, state, query, searchText: i => byId.get(i.id).text });
+    listEl.replaceChildren(...shown.map(i => byId.get(i.id).node));
+    count.textContent = `Showing ${shown.length} of ${all.length}`;
+    none.hidden = shown.length > 0;
+    badges.replaceChildren(...progress(list, all, state).map(p => h('span', {}, `${p.done} / ${p.total} ${p.label}`)));
+  }
+
+  const install = h('button', { type: 'button', hidden: !installPrompt, async onclick() {
+    const prompt = installPrompt;
+    installPrompt = null;
+    install.hidden = true;
+    await prompt?.prompt();
+  } }, 'Install App');
+  onInstallChange = () => { install.hidden = !installPrompt; };
+
+  document.title = `${list.title || list.name} - ${game.name}`;
+  root.replaceChildren(
+    tabs(game, list.id),
+    h('header', {},
+      h('div', {}, h('h1', {}, list.title || list.name), list.description && h('p', {}, list.description)),
+      h('div', { class: 'header-side' }, install, badges)),
+    h('section', { class: 'controls', 'aria-label': 'Search and filters' },
+      h('div', { class: 'row' }, search, numbers, h('button', { type: 'button', onclick: () => showList({ game, items }, list) }, 'Reset filters')),
+      chipBoxes,
+      h('div', { class: 'filters' }, filters),
+      count),
+    notice, listEl, none,
+    backupSection(game, items, state, () => showList({ game, items }, list)));
+  update();
+  loadImages(game, images);
+  return say;
+}
+
+function backupSection(game, items, state, redraw) {
+  const message = h('p', { role: 'status' });
+  const dialogText = h('p');
+  const dialog = h('dialog', {}, dialogText, h('form', { method: 'dialog' }, h('button', { value: 'cancel' }, 'Cancel'), h('button', { value: 'ok', class: 'main' }, 'Replace my progress')));
+  const file = h('input', { type: 'file', accept: '.json,application/json', hidden: true, async onchange() {
+    const picked = file.files[0];
+    file.value = '';
+    if (!picked) return;
+    try {
+      const backup = readBackup(await picked.text(), game, items);
+      const when = backup.savedAt ? ` from ${new Date(backup.savedAt).toLocaleString()}` : '';
+      dialogText.textContent = `Import ${backup.count} saved entries${when}? This replaces all your ${game.name} progress in this browser.`
+        + (backup.skipped ? ` ${backup.skipped} saved entries do not match this version and will be left out.` : '');
+      dialog.returnValue = '';
+      dialog.onclose = () => {
+        if (dialog.returnValue !== 'ok') return;
+        if (!saveState(game.id, backup.state)) { message.textContent = 'This browser is not letting the tracker save, so nothing was imported.'; return; }
+        redraw()(`Imported ${backup.count} saved entries.`);
+        window.scrollTo(0, 0);
+      };
+      dialog.showModal();
+    } catch (error) {
+      message.textContent = error.message;
+    }
+  } });
+  return h('section', { class: 'backup' },
+    h('h2', {}, 'Import and export'),
+    h('p', {}, `Your progress is saved only in this browser. To move to a new device, export a file here, open the tracker there and import it. The file holds all your ${game.name} lists and is also a backup.`),
+    h('button', { type: 'button', onclick() {
+      const url = URL.createObjectURL(new Blob([makeBackup(game.id, state)], { type: 'application/json' }));
+      h('a', { href: url, download: `${game.id}-backup-${new Date().toISOString().slice(0, 10)}.json` }).click();
+      setTimeout(() => URL.revokeObjectURL(url), 10000);
+      message.textContent = 'Exported. Look for the file in your downloads.';
+    } }, 'Export progress'),
+    h('button', { type: 'button', onclick: () => file.click() }, 'Import progress'),
+    file, message, dialog);
+}
+
+async function showGames() {
+  const games = await Promise.all(gameIds.map(loadGame));
+  document.title = 'Choose a game';
+  root.replaceChildren(
+    h('header', {}, h('h1', {}, 'Choose a game')),
+    h('div', { class: 'games' }, games.map(({ game, items }) => {
+      const state = loadState(game.id);
+      return h('a', { href: link(game.id) }, h('b', {}, game.name), game.lists.map(l => {
+        const p = progress(l, items[l.id], state)[0];
+        return h('span', {}, `${l.name}: ${p.done} / ${p.total}`);
+      }));
+    })));
+}
+
+function applyTheme(theme) {
+  const style = document.documentElement.style;
+  if (theme?.primary) style.setProperty('--primary', theme.primary);
+  else style.removeProperty('--primary');
+}
+
+let visit = 0;
+async function route() {
+  const mine = ++visit;
+  try {
+    const [gameId, listId] = location.hash.replace(/^#\/?/, '').split('/');
+    const id = gameIds.includes(gameId) ? gameId : gameIds.length === 1 ? gameIds[0] : null;
+    if (!id) {
+      applyTheme(null);
+      await showGames();
+      return;
+    }
+    const data = await loadGame(id);
+    if (mine !== visit) return;
+    applyTheme(data.game.theme);
+    if (listId === 'next') showNext(data);
+    else showList(data, data.game.lists.find(l => l.id === listId) || data.game.lists[0]);
+    window.scrollTo(0, 0);
+  } catch (error) {
+    root.replaceChildren(h('p', { class: 'none', role: 'alert' }, error.message));
+  }
+}
+
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installPrompt = e; onInstallChange(); });
+window.addEventListener('appinstalled', () => { installPrompt = null; onInstallChange(); });
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
+
+try {
+  gameIds = (await getJson('games/index.json')).games;
+  window.addEventListener('hashchange', route);
+  await route();
+} catch (error) {
+  root.replaceChildren(h('p', { class: 'none', role: 'alert' }, error.message));
+}

@@ -1,64 +1,55 @@
-const CACHE_NAME = 'ar-tracker-pwa-v6';
-const APP_SHELL = [
-  './',
-  './index.html',
-  './letters.html',
-  './customers.html',
-  './manifest.json',
-  './icon.svg'
-];
+// Keeps the app and every game's data available offline. Saved copies are used
+// straight away and refreshed in the background, so changes show on the next visit.
+const SHELL_CACHE = 'tracker-shell-v1';
+const IMAGE_CACHE = 'tracker-images-v1';
+const SHELL = ['./', './index.html', './app.css', './app.js', './engine.js', './images.js', './progress.js', './manifest.json', './icon.svg', './letters.html', './customers.html', './games/index.json'];
+
+async function saveEverything() {
+  const cache = await caches.open(SHELL_CACHE);
+  const get = async path => {
+    const res = await fetch(path, { cache: 'no-cache' });
+    if (!res.ok) throw new Error(path);
+    await cache.put(path, res.clone());
+    return res;
+  };
+  await Promise.all(SHELL.map(get));
+  const { games } = await (await cache.match('./games/index.json')).json();
+  await Promise.all(games.map(async id => {
+    const game = await (await get(`./games/${id}/game.json`)).json();
+    await Promise.all(game.lists.map(l => get(`./games/${id}/${l.items}`)));
+  }));
+}
 
 self.addEventListener('install', event => {
-  event.waitUntil(
-    caches.open(CACHE_NAME)
-      .then(cache => cache.addAll(APP_SHELL))
-      .then(() => self.skipWaiting())
-  );
+  event.waitUntil(saveEverything().then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', event => {
-  event.waitUntil(
-    caches.keys().then(keys =>
-      Promise.all(
-        keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key))
-      )
-    ).then(() => self.clients.claim())
-  );
+  const old = key => key.startsWith('ar-tracker-pwa-') || (key.startsWith('tracker-') && ![SHELL_CACHE, IMAGE_CACHE].includes(key));
+  event.waitUntil(caches.keys()
+    .then(keys => Promise.all(keys.filter(old).map(key => caches.delete(key))))
+    .then(() => self.clients.claim()));
 });
 
 self.addEventListener('fetch', event => {
   const { request } = event;
   if (request.method !== 'GET') return;
+  const { origin, hostname } = new URL(request.url);
 
-  const url = new URL(request.url);
-
-  if (url.origin === self.location.origin) {
-    event.respondWith(
-      caches.match(request).then(cached => {
-        return cached || fetch(request).then(response => {
-          if (response && response.status === 200) {
-            const copy = response.clone();
-            caches.open(CACHE_NAME).then(cache => cache.put(request, copy));
-          }
-          return response;
-        });
-      })
-    );
-    return;
-  }
-
-  if (url.hostname.includes('wikia.nocookie.net') || url.hostname.includes('fandom.com')) {
-    event.respondWith(
-      caches.match(request).then(cached => {
-        if (cached) return cached;
-        return fetch(request).then(response => {
-          if (response && (response.status === 200 || response.type === 'opaque')) {
-            const copy = response.clone();
-            caches.open(CACHE_NAME).then(cache => cache.put(request, copy));
-          }
-          return response;
-        }).catch(() => cached);
-      })
-    );
+  if (origin === self.location.origin) {
+    const fresh = fetch(request.url, { cache: 'no-cache' }).then(async res => {
+      if (res.ok) await (await caches.open(SHELL_CACHE)).put(request.url, res.clone());
+      return res;
+    });
+    event.waitUntil(fresh.catch(() => {}));
+    event.respondWith(caches.open(SHELL_CACHE).then(c => c.match(request.url, { ignoreSearch: true })).then(saved => saved || fresh));
+  } else if (hostname.endsWith('.fandom.com') || hostname.endsWith('.nocookie.net')) {
+    event.respondWith(caches.open(IMAGE_CACHE).then(async cache => {
+      const saved = await cache.match(request);
+      if (saved) return saved;
+      const res = await fetch(request);
+      if (res.ok || res.type === 'opaque') await cache.put(request, res.clone()).catch(() => {});
+      return res;
+    }));
   }
 });
